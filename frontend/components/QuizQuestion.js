@@ -56,19 +56,14 @@ window.QuizQuestion = {
         </span>
       </div>
 
-      <!-- Media / Image area -->
-      <div class="quiz-card__media">
+      <!-- Media / Image area: only shown when the question has a working image -->
+      <div v-if="imageUrl && !imageFailed" class="quiz-card__media">
         <img
-          v-if="imageUrl && !imageFailed"
           :src="imageUrl"
           :alt="'Question ' + questionNumber + ' image'"
           class="quiz-card__image"
           @error="imageFailed = true"
         />
-        <div v-else class="quiz-card__image-placeholder" aria-hidden="true">
-          <span class="quiz-card__image-icon">🖼️</span>
-          <span class="quiz-card__image-hint">{{ imageUrl ? 'Image unavailable' : 'No image for this question' }}</span>
-        </div>
       </div>
 
       <!-- Question text -->
@@ -76,19 +71,20 @@ window.QuizQuestion = {
 
       <!-- Answer area -->
       <div class="quiz-card__answer">
-        <label for="answer-input" class="quiz-card__label">Your answer</label>
-        <div class="quiz-card__input-row">
-          <input
-            type="text"
-            id="answer-input"
-            :value="userAnswer"
-            @input="$emit('update:userAnswer', $event.target.value)"
-            @keyup.enter="handleSubmit"
-            placeholder="Type your answer…"
-            class="quiz-card__input"
+        <!-- Multiple choice -->
+        <div v-if="hasOptions" class="quiz-card__options" role="radiogroup" aria-label="Answer choices">
+          <button
+            v-for="opt in options"
+            :key="opt"
+            type="button"
+            role="radio"
+            :aria-checked="userAnswer === opt"
+            :class="['quiz-card__option', { 'is-selected': userAnswer === opt }]"
             :disabled="isSubmitted"
-            autocomplete="off"
-          />
+            @click="$emit('update:userAnswer', opt)"
+          >
+            {{ opt }}
+          </button>
           <button
             @click="handleSubmit"
             class="quiz-card__submit"
@@ -97,6 +93,31 @@ window.QuizQuestion = {
             {{ submitButtonText }}
           </button>
         </div>
+
+        <!-- Free text -->
+        <template v-else>
+          <label for="answer-input" class="quiz-card__label">Your answer</label>
+          <div class="quiz-card__input-row">
+            <input
+              type="text"
+              id="answer-input"
+              :value="userAnswer"
+              @input="$emit('update:userAnswer', $event.target.value)"
+              @keyup.enter="handleSubmit"
+              placeholder="Type your answer…"
+              class="quiz-card__input"
+              :disabled="isSubmitted"
+              autocomplete="off"
+            />
+            <button
+              @click="handleSubmit"
+              class="quiz-card__submit"
+              :disabled="!canSubmit"
+            >
+              {{ submitButtonText }}
+            </button>
+          </div>
+        </template>
 
         <!-- Result feedback -->
         <transition name="result-fade">
@@ -127,6 +148,14 @@ window.QuizQuestion = {
 
     imageUrl() {
       return this.question.image || this.question.imageSrc || this.question.image_src || '';
+    },
+
+    options() {
+      return Array.isArray(this.question.options) ? this.question.options : [];
+    },
+
+    hasOptions() {
+      return this.options.length > 0;
     },
 
     canSubmit() {

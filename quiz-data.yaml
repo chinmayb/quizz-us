@@ -4043,3 +4043,14 @@
   tags:
   - history
   - medium
+- question: Which planet is known as the Red Planet?
+  answer: Mars
+  options:
+  - Venus
+  - Mars
+  - Mercury
+  - Neptune
+  tags:
+  - science
+  - astronomy
+  - planets

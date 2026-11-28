@@ -381,6 +381,7 @@
                             question: command.question,
                             questionTime: command.question_time,
                             image: command.image_src || '', // Optional image URL from backend
+                            options: command.options || [], // Optional multiple-choice options
                             correctAnswer: command.correct_answer // Backend sends this; will hide in UI
                         };
                         

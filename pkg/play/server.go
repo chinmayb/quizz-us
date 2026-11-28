@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"io"
 	log "log/slog"
+	"math/rand"
 	"strings"
 	"time"
 
@@ -26,6 +27,17 @@ func imageSrcString(q *data.QuizData) string {
 		return ""
 	}
 	return q.ImageSrc.String()
+}
+
+// shuffledOptions returns a shuffled copy of the question's options so the
+// correct answer isn't always in the same position. Nil if there are none.
+func shuffledOptions(q *data.QuizData) []string {
+	if q == nil || len(q.Options) == 0 {
+		return nil
+	}
+	opts := append([]string(nil), q.Options...)
+	rand.Shuffle(len(opts), func(i, j int) { opts[i], opts[j] = opts[j], opts[i] })
+	return opts
 }
 
 // validateRequest ensures the inbound message carries the required identifiers.
@@ -51,6 +63,7 @@ func buildQuestionGamePlay(playerID, code string, q *data.QuizData) *pb.GamePlay
 			Question:     q.Question,
 			QuestionTime: timestamppb.Now(),
 			ImageSrc:     imageSrcString(q),
+			Options:      shuffledOptions(q),
 		}},
 	}
 }

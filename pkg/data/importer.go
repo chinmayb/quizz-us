@@ -15,7 +15,10 @@ type QuizData struct {
 	Answer   string   `yaml:answer`
 	ImageSrc *url.URL `yaml:imageSrc`
 	Tags     []string `yaml:tags`
-	Hints    []string `yaml:hints`
+	// Options are optional multiple-choice choices; one must equal Answer.
+	// Empty means the question is answered as free text.
+	Options []string `yaml:"options"`
+	Hints   []string `yaml:hints`
 }
 
 // RefinedQUizdata groups by tags and serial

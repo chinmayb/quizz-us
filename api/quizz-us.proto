@@ -156,6 +156,9 @@ message GamePlayCommand {
 
   // optional image URL associated with the question
   string image_src = 6;
+
+  // optional multiple-choice options; empty means free-text answer
+  repeated string options = 7;
 }
 
 message GamePlay {
