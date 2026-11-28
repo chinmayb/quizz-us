@@ -6,7 +6,6 @@ import (
 	"strconv"
 
 	"github.com/spf13/cobra"
-	"github.com/spf13/pflag"
 )
 
 var (
@@ -24,14 +23,13 @@ func defaultHTTPPort() int {
 	return 8080
 }
 
-func setConfig(cmd *cobra.Command) {
-	// Define flags before parsing
-	port = pflag.Int("port", defaultHTTPPort(), "http port (default: $PORT or 8080)")
-	grpcPort = pflag.Int("grpc-port", 9090, "grpc port")
-	logLevel = pflag.String("log-level", "info", "log level (debug, info, warn, error)")
-	
-	cmd.HasPersistentFlags()
-	pflag.Parse()
+// registerFlags defines the serve command's flags. It must run before cobra
+// parses the command line (i.e. from init), otherwise cobra reports
+// "unknown flag" for --port and friends.
+func registerFlags(cmd *cobra.Command) {
+	port = cmd.Flags().Int("port", defaultHTTPPort(), "http port (default: $PORT or 8080)")
+	grpcPort = cmd.Flags().Int("grpc-port", 9090, "grpc port")
+	logLevel = cmd.Flags().String("log-level", "info", "log level (debug, info, warn, error)")
 }
 
 func logParser(level string) log.Leveler {

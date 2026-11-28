@@ -22,3 +22,12 @@ func TestDefaultHTTPPort(t *testing.T) {
 		})
 	}
 }
+
+func TestServeFlagsParse(t *testing.T) {
+	if err := serveCmd.ParseFlags([]string{"--port", "1234", "--grpc-port", "5678"}); err != nil {
+		t.Fatalf("ParseFlags: %v", err)
+	}
+	if *port != 1234 || *grpcPort != 5678 {
+		t.Fatalf("got port=%d grpcPort=%d, want 1234/5678", *port, *grpcPort)
+	}
+}

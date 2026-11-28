@@ -38,13 +38,13 @@ to quickly create a Cobra application.`,
 			log.Error("error parsing data", "reason", err.Error())
 			os.Exit(1)
 		}
-		setConfig(cmd)
 		spawnServer()
 	},
 }
 
 func init() {
 	rootCmd.AddCommand(serveCmd)
+	registerFlags(serveCmd)
 
 	// Here you will define your flags and configuration settings.
 
