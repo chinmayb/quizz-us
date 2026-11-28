@@ -6,6 +6,6 @@
   "outputDirectory": "frontend",
   "rewrites": [
     { "source": "/games", "destination": "https://api.chinmaya.fyi/games" },
-    { "source": "/((?!.*\\.[a-zA-Z0-9]+$).*)", "destination": "/index-modular.html" }
+    { "source": "/(.*)", "destination": "/index-modular.html" }
   ]
 }
