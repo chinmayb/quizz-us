@@ -5,6 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>QuizUS - Multiplayer Quiz Platform</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script>
+        // Set the theme before first paint to avoid a flash. A saved choice wins;
+        // otherwise follow the OS setting.
+        (function () {
+            var theme = null;
+            try { theme = localStorage.getItem('theme'); } catch (e) {}
+            if (theme !== 'light' && theme !== 'dark') {
+                theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+            }
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
     <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
     <link rel="stylesheet" href="home-styles.css">
     <!-- Optional deployment config: sets window.QUIZ_API_URL (e.g. wss://api.example.com) -->
@@ -16,6 +28,27 @@
 </head>
 
 <body>
+    <button type="button" id="theme-toggle" class="theme-toggle"></button>
+    <script>
+        (function () {
+            var root = document.documentElement;
+            var btn = document.getElementById('theme-toggle');
+            function render() {
+                var light = root.getAttribute('data-theme') === 'light';
+                btn.textContent = light ? '🌙' : '☀️';
+                var label = light ? 'Switch to night mode' : 'Switch to day mode';
+                btn.setAttribute('aria-label', label);
+                btn.title = label;
+            }
+            btn.addEventListener('click', function () {
+                var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+                root.setAttribute('data-theme', next);
+                try { localStorage.setItem('theme', next); } catch (e) {}
+                render();
+            });
+            render();
+        })();
+    </script>
     <div id="app">
         <!-- Home Page View -->
         <div v-if="currentView === 'home'" class="app-container">
