@@ -31,7 +31,7 @@ window.QuizQuestion = {
     }
   },
   
-  emits: ['update:userAnswer', 'submit-answer', 'next-question'],
+  emits: ['update:userAnswer', 'submit-answer'],
 
   data() {
     return {
@@ -79,7 +79,7 @@ window.QuizQuestion = {
             type="button"
             role="radio"
             :aria-checked="userAnswer === opt"
-            :class="['quiz-card__option', { 'is-selected': userAnswer === opt }]"
+            :class="optionClass(opt)"
             :disabled="isSubmitted"
             @click="$emit('update:userAnswer', opt)"
           >
@@ -127,16 +127,7 @@ window.QuizQuestion = {
           </div>
         </transition>
 
-        <!-- Next question -->
-        <transition name="button-fade">
-          <button
-            v-if="showResult"
-            @click="$emit('next-question')"
-            class="quiz-card__next"
-          >
-            Next Question →
-          </button>
-        </transition>
+        <p v-if="showResult" class="quiz-card__next-hint">Next question coming up…</p>
       </div>
     </div>
   `,
@@ -168,8 +159,9 @@ window.QuizQuestion = {
 
     resultMessage() {
       if (!this.showResult) return '';
-      if (this.isCorrect) return 'Correct! Well done!';
       const correctAnswer = this.question.correctAnswer || this.question.answer;
+      if (this.isCorrect) return correctAnswer ? `Correct! The answer is ${correctAnswer}` : 'Correct!';
+      if (!this.userAnswer.trim()) return correctAnswer ? `Time's up. The answer is ${correctAnswer}` : "Time's up";
       return correctAnswer ? `The correct answer is: ${correctAnswer}` : 'Incorrect';
     },
 
@@ -184,6 +176,19 @@ window.QuizQuestion = {
   },
   
   methods: {
+    optionClass(opt) {
+      const correct = this.question.correctAnswer || '';
+      const isRight = this.showResult && correct && opt.toLowerCase() === correct.toLowerCase();
+      return [
+        'quiz-card__option',
+        {
+          'is-selected': this.userAnswer === opt,
+          'is-correct': isRight,
+          'is-wrong': this.showResult && this.userAnswer === opt && !isRight
+        }
+      ];
+    },
+
     handleSubmit() {
       if (this.canSubmit) {
         this.$emit('submit-answer');

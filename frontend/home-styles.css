@@ -1,8 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap');
 
 :root {
-    --bg:      #0C0C0C;
-    --surface: #141414;
+    /* One typeface across the whole app. ABC Diatype is a licensed font
+       (Dinamo); add an @font-face named 'ABC Diatype' to use it. Until then
+       Instrument Sans is the closest free match. */
+    --font: 'ABC Diatype', 'Instrument Sans', -apple-system, 'Segoe UI', sans-serif;
+    --bg:      #0B0B0C;
+    --surface: #151516;
     --border:  #262626;
     --text:    #F0EDE6;
     --muted:   #5A5A5A;
@@ -10,29 +14,23 @@
     --error:   #FF4444;
     --success: #4CAF50;
     --warning: #FF9800;
-    --glow-1:  rgba(242, 224, 64, 0.16);
-    --glow-2:  rgba(120, 90, 255, 0.20);
-    --glow-3:  rgba(0, 200, 170, 0.14);
-    --grain-opacity: 0.07;
+    --speckle: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='420'><filter id='n' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.94  0 0 0 0 0.94  0 0 0 0 0.94  40 0 0 0 -32.0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='600'><filter id='n' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='0.45' numOctaves='2' seed='9' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.94  0 0 0 0 0.94  0 0 0 0 0.94  40 0 0 0 -33.0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
     color-scheme: dark;
 }
 
 /* Day mode. Applied when the user picks it, or when they have not chosen
    and the OS prefers light (see the inline script in index-modular.html). */
 :root[data-theme="light"] {
-    --bg:      #F7F4EC;
-    --surface: #ECE8DC;
-    --border:  #D4CFC0;
+    --bg:      #FDFDFB;
+    --surface: #F3F2EC;
+    --border:  #D9D6CB;
     --text:    #161616;
     --muted:   #6B675C;
     --accent:  #7A6C00;
     --error:   #C62828;
     --success: #2E7D32;
     --warning: #B26A00;
-    --glow-1:  rgba(255, 196, 0, 0.30);
-    --glow-2:  rgba(255, 110, 150, 0.22);
-    --glow-3:  rgba(80, 150, 255, 0.22);
-    --grain-opacity: 0.10;
+    --speckle: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='420'><filter id='n' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.07  0 0 0 0 0.07  0 0 0 0 0.07  40 0 0 0 -32.0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='600'><filter id='n' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='0.45' numOctaves='2' seed='9' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.07  0 0 0 0 0.07  0 0 0 0 0.07  40 0 0 0 -33.0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
     color-scheme: light;
 }
 
@@ -67,8 +65,15 @@
     box-sizing: border-box;
 }
 
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
 body {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     background: var(--bg);
     color: var(--text);
     min-height: 100vh;
@@ -76,41 +81,16 @@ body {
     -moz-osx-font-smoothing: grayscale;
 }
 
-/* ─── Background: drifting colour glows + film grain ───── */
+/* ─── Background: paper with ink speckles ─────────────────
+   Fine flecks of "ink" on a flat ground. Night mode inverts it. */
 
-body::before,
-body::after {
+body::before {
     content: "";
     position: fixed;
     inset: 0;
     pointer-events: none;
     z-index: -1;
-}
-
-body::before {
-    inset: -20%;
-    background:
-        radial-gradient(40% 40% at 20% 25%, var(--glow-1), transparent 70%),
-        radial-gradient(45% 45% at 80% 30%, var(--glow-2), transparent 70%),
-        radial-gradient(50% 50% at 55% 85%, var(--glow-3), transparent 70%);
-    filter: blur(30px);
-    animation: glow-drift 28s ease-in-out infinite alternate;
-}
-
-body::after {
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-    opacity: var(--grain-opacity);
-    mix-blend-mode: overlay;
-}
-
-@keyframes glow-drift {
-    0%   { transform: translate3d(-4%, -3%, 0) rotate(0deg) scale(1); }
-    50%  { transform: translate3d(5%, 4%, 0) rotate(8deg) scale(1.12); }
-    100% { transform: translate3d(-2%, 6%, 0) rotate(-6deg) scale(1.05); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    body::before { animation: none; }
+    background-image: var(--speckle);
 }
 
 /* ─── Home Page ──────────────────────────────────── */
@@ -138,12 +118,12 @@ body::after {
 }
 
 .main-title {
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: clamp(5.5rem, 22vw, 15rem);
-    line-height: 0.88;
-    letter-spacing: 0.01em;
+    font-family: var(--font);
+    font-size: clamp(4rem, 17vw, 11rem);
+    line-height: 0.9;
+    letter-spacing: -0.02em;
     color: var(--text);
-    font-weight: 400;
+    font-weight: 600;
 }
 
 .main-title .accent-dot {
@@ -151,7 +131,7 @@ body::after {
 }
 
 .subtitle {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 0.65rem;
     font-weight: 300;
     color: var(--muted);
@@ -174,7 +154,7 @@ body::after {
 }
 
 .btn {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 0.7rem;
     font-weight: 500;
     letter-spacing: 0.18em;
@@ -281,7 +261,7 @@ body::after {
 }
 
 .form-title {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 0.65rem;
     font-weight: 500;
     letter-spacing: 0.2em;
@@ -338,7 +318,7 @@ body::after {
     border: none;
     border-bottom: 1px solid var(--border);
     color: var(--text);
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 0.875rem;
     font-weight: 400;
     transition: border-color 0.15s ease;
@@ -389,7 +369,7 @@ body::after {
 }
 
 .btn-tertiary {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 0.65rem;
     letter-spacing: 0.15em;
     text-transform: uppercase;
@@ -426,7 +406,7 @@ body::after {
 }
 
 .game-header h2 {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 0.7rem;
     font-weight: 500;
     letter-spacing: 0.2em;
@@ -660,9 +640,10 @@ body::after {
 }
 
 .quiz-card__badge {
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 1.1rem;
-    letter-spacing: 0.05em;
+    font-family: var(--font);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
     color: var(--bg);
     background: var(--accent);
     padding: 0.15rem 0.7rem;
@@ -699,7 +680,7 @@ body::after {
 .quiz-card__question {
     /* ABC Diatype is a licensed font (Dinamo). Add @font-face for it to use it;
        until then Instrument Sans is the closest free match. */
-    font-family: 'ABC Diatype', 'Instrument Sans', 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     letter-spacing: -0.01em;
     font-size: 1.15rem;
     font-weight: 500;
@@ -732,7 +713,7 @@ body::after {
     background: var(--bg);
     border: 1px solid var(--border);
     color: var(--text);
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 0.9rem;
     padding: 0.85rem 1rem;
     outline: none;
@@ -757,7 +738,7 @@ body::after {
     background: var(--bg);
     border: 1px solid var(--border);
     color: var(--text);
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 0.9rem;
     text-align: left;
     padding: 0.85rem 1rem;
@@ -774,7 +755,27 @@ body::after {
     background: var(--surface);
 }
 
-.quiz-card__option:disabled:not(.is-selected) {
+.quiz-card__option.is-correct {
+    border-color: var(--success);
+    background: color-mix(in srgb, var(--success) 22%, transparent);
+    opacity: 1;
+}
+
+.quiz-card__option.is-wrong {
+    border-color: var(--error);
+    background: color-mix(in srgb, var(--error) 18%, transparent);
+    opacity: 1;
+}
+
+.quiz-card__next-hint {
+    margin-top: 0.9rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.quiz-card__option:disabled:not(.is-selected):not(.is-correct) {
     opacity: 0.6;
     cursor: not-allowed;
 }
@@ -793,7 +794,7 @@ body::after {
     background: var(--accent);
     color: var(--bg);
     border: 1px solid var(--accent);
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 0.7rem;
     font-weight: 500;
     letter-spacing: 0.15em;
@@ -846,7 +847,7 @@ body::after {
     background: transparent;
     color: var(--text);
     border: 1px solid var(--border);
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font);
     font-size: 0.7rem;
     font-weight: 500;
     letter-spacing: 0.15em;

@@ -310,8 +310,7 @@ func (g *Game) Play(ctx context.Context, code string) error {
 		select {
 		case <-ticker.C:
 			log.Info("sending the next question")
-			broadCastAnswerReveal(ctx, code, currentQuestion)
-			currentQuestion, err = broadCastQuestion(ctx, code, quizengine)
+			currentQuestion, err = g.revealThenNextQuestion(ctx, code, currentQuestion, quizengine)
 			if err != nil {
 				return err
 			}
@@ -335,8 +334,7 @@ func (g *Game) Play(ctx context.Context, code string) error {
 			}
 
 		case <-g.GamePro.areAllAnsweredRight:
-			broadCastAnswerReveal(ctx, code, currentQuestion)
-			currentQuestion, err = broadCastQuestion(ctx, code, quizengine)
+			currentQuestion, err = g.revealThenNextQuestion(ctx, code, currentQuestion, quizengine)
 			if err != nil {
 				return err
 			}
@@ -352,6 +350,22 @@ func (g *Game) Play(ctx context.Context, code string) error {
 			return nil
 		}
 	}
+}
+
+// revealPause is how long players see the correct answer before the next
+// question is sent. A variable so tests can shorten it.
+var revealPause = 4 * time.Second
+
+// revealThenNextQuestion shows the answer to the current question, waits
+// revealPause so players can read it, then broadcasts the next question.
+func (g *Game) revealThenNextQuestion(ctx context.Context, code string, current *data.QuizData, q QuizEnginer) (*data.QuizData, error) {
+	broadCastAnswerReveal(ctx, code, current)
+	select {
+	case <-time.After(revealPause):
+	case <-ctx.Done():
+		return current, nil
+	}
+	return broadCastQuestion(ctx, code, q)
 }
 
 func broadCastQuestion(ctx context.Context, code string, q QuizEnginer) (*data.QuizData, error) {

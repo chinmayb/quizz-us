@@ -119,9 +119,9 @@
                         :question-number="currentQuestionNumber"
                         :total-questions="totalQuestions"
                         v-model:user-answer="userAnswer"
-                        :is-submitted="false"
-                        :show-result="false"
-                        :is-correct="false"
+                        :is-submitted="isSubmitted"
+                        :show-result="showResult"
+                        :is-correct="isCorrect"
                         @submit-answer="handleSubmitAnswer"
                     ></quiz-question>
                 </div>
@@ -188,6 +188,9 @@
                     
                     // Current question data
                     currentQuestion: null,
+                    isSubmitted: false,   // player has sent an answer (or the answer was revealed)
+                    showResult: false,    // server revealed the correct answer
+                    isCorrect: false,
                     currentQuestionNumber: 1,
                     totalQuestions: 10,
                     userAnswer: '',
@@ -407,7 +410,8 @@
                 handleGameCommand(command) {
                     console.log('Game command received:', command);
                     
-                    // Update game state and store question
+                    // A command with a question is the next question. A command with only
+                    // a correct_answer is the server revealing the answer to the current one.
                     if (command.question) {
                         this.currentQuestion = {
                             id: command.id,
@@ -415,14 +419,27 @@
                             questionTime: command.question_time,
                             image: command.image_src || '', // Optional image URL from backend
                             options: command.options || [], // Optional multiple-choice options
-                            correctAnswer: command.correct_answer // Backend sends this; will hide in UI
+                            correctAnswer: ''
                         };
-                        
+
                         // Transition to playing state
                         this.gameState = 'playing';
                         this.userAnswer = '';
-                        
+                        this.isSubmitted = false;
+                        this.showResult = false;
+                        this.isCorrect = false;
+
                         console.log('Question loaded, transitioning to playing state:', this.currentQuestion);
+                    } else if (command.correct_answer && this.currentQuestion
+                               && command.id === this.currentQuestion.id) {
+                        this.currentQuestion = {
+                            ...this.currentQuestion,
+                            correctAnswer: command.correct_answer
+                        };
+                        this.isCorrect = this.userAnswer.trim().toLowerCase()
+                            === command.correct_answer.trim().toLowerCase();
+                        this.isSubmitted = true;
+                        this.showResult = true;
                     }
                 },
                 
@@ -608,6 +625,7 @@
                     
                     this.websocket.send(JSON.stringify(gamePlay));
                     console.log('Sent answer command:', gamePlay);
+                    this.isSubmitted = true;
                     
                     this.showToast('info', 'Answer submitted!', '📝');
                 },
