@@ -66,6 +66,80 @@ Edit `quiz-data.yaml` to add your own questions:
 - [Requirements](./docs/requirements.md)
 - [Frontend](./frontend/README.md)
 
+## Architecture
+
+Quizz-Us is a Go backend plus a static Vue 3 frontend (no build step). Games live in memory; there is no database.
+
+### Production topology
+
+```mermaid
+flowchart LR
+    B[Browser]
+    subgraph Vercel["Vercel - quiz.chinmaya.fyi"]
+        S["Static frontend<br/>index-modular.html, components/, config.js"]
+    end
+    subgraph Render["Render - api.chinmaya.fyi (single instance)"]
+        H["HTTP server :$PORT<br/>/playws, /games, /healthz"]
+        G["gRPC server :9090 (localhost)<br/>Games service"]
+        E["Game engine<br/>GameRegistry + per-game processor"]
+        Q[("quiz-data.yaml<br/>loaded into memory")]
+        H --> G --> E
+        Q -.-> E
+    end
+    B -- "1. page + assets" --> S
+    B -- "2. POST /games (Vercel rewrite proxies it)" --> H
+    B -- "3. wss://api.../playws (direct, Vercel cannot proxy WebSockets)" --> H
+```
+
+Cloudflare only provides DNS: `quiz` is a CNAME to Vercel and `api` is a CNAME to Render, both DNS-only.
+
+### Request flow
+
+1. **Load the app.** The browser fetches the static frontend from Vercel. `config.js` sets `window.QUIZ_API_URL` to the backend's `wss://` URL.
+2. **Create a game (host).** The frontend `POST`s `/games`. Vercel rewrites this to the backend, where the gRPC-gateway turns it into the `CreateGame` RPC and the server generates a game code, registers the game and the host in the in-memory `GameRegistry`, and returns the code. Locally, `frontend/server.js` proxies this call instead.
+3. **Play.** The browser opens a WebSocket to `/playws` (`pkg/transport/ws`). The WebSocket bridge checks the `Origin` header against the allowlist (`ALLOWED_ORIGINS` plus the built-in defaults), then proxies JSON messages to and from the `Play` bidirectional gRPC stream (`pkg/play/server.go`).
+4. **Join and begin.** A JOIN adds the player to the game. The host's BEGIN starts the game processor goroutine (`pkg/gameengine/quiz`). A player who reconnects is restored with their score and current question.
+5. **Questions and scoring.** The processor picks a random question from the data loaded from `quiz-data.yaml`, broadcasts it to each player's channel, and compares answers case-insensitively. Scores and results go back down each player's stream to the browser.
+
+```mermaid
+sequenceDiagram
+    participant H as Host browser
+    participant P as Player browser
+    participant V as Vercel (static + /games rewrite)
+    participant W as Backend /playws
+    participant G as gRPC Play stream
+    participant E as Game engine
+    H->>V: GET / (static app)
+    H->>V: POST /games
+    V->>W: proxied to api.chinmaya.fyi/games
+    W->>E: CreateGame, returns game code
+    H->>W: WebSocket /playws, JOIN
+    P->>W: WebSocket /playws, JOIN with game code
+    W->>G: JSON mapped to GamePlay messages
+    G->>E: register players
+    H->>W: BEGIN
+    E-->>P: question
+    E-->>H: question
+    P->>W: answer
+    E-->>P: result and scores
+    E-->>H: result and scores
+```
+
+### Backend components
+
+| Component | Location | Role |
+|---|---|---|
+| CLI | `cmd/` | Cobra `serve` (HTTP + gRPC servers) and `client` (test client); flags `--port` (default `$PORT` or 8080), `--grpc-port`, `--log-level` |
+| WebSocket bridge | `pkg/transport/ws/` | Upgrades HTTP to WebSocket, enforces the origin allowlist, maps JSON to the `GamePlay` protobuf, serves `/healthz` |
+| gRPC server | `pkg/play/server.go` | `Games` service: `CreateGame` and the bidirectional `Play` stream; one goroutine per player |
+| Game engine | `pkg/gameengine/quiz/` | `GameRegistry` is the source of truth for live games; each game runs a processor goroutine |
+| Quiz data | `pkg/data/`, `quiz-data.yaml` | Parsed at startup into in-memory maps; the server exits if it cannot be parsed |
+| API contract | `api/quizz-us.proto` | Edit it, then run `make buf` to regenerate `gen/go/api/` |
+
+### Local development
+
+`make run-backend` serves HTTP/WebSocket on `:8080` and gRPC on `:9090`. `make run-frontend` serves the frontend on `:3001` with live reload and proxies `/games` to the backend. With no `QUIZ_API_URL` set, the frontend connects to `ws://127.0.0.1:8080/playws`.
+
 ## Deployment (Vercel frontend + Render backend)
 
 Vercel cannot run the Go backend (long-lived WebSocket/gRPC streams and in-memory game state), so the two halves are hosted separately:
