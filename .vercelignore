@@ -1,0 +1,10 @@
+frontend/node_modules
+frontend/server.js
+frontend/package.json
+frontend/package-lock.json
+cmd
+pkg
+gen
+api
+client
+docs

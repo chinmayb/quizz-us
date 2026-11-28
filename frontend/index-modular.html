@@ -7,6 +7,12 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
     <link rel="stylesheet" href="home-styles.css">
+    <!-- Optional deployment config: sets window.QUIZ_API_URL (e.g. wss://api.example.com) -->
+    <script src="config.js"></script>
+    <style>
+        .attribution { text-align: center; font-size: 12px; opacity: 0.7; padding: 8px 16px; }
+        .attribution a { color: inherit; }
+    </style>
 </head>
 
 <body>
@@ -96,6 +102,11 @@
         </div>
     </div>
 
+    <footer class="attribution">
+        Questions from <a href="https://opentdb.com" target="_blank" rel="noopener">Open Trivia DB</a>,
+        licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
+    </footer>
+
     <!-- Component Scripts -->
     <script src="components/HomePage.js"></script>
     <script src="components/JoinGameForm.js"></script>
@@ -122,7 +133,7 @@
                     
                     // WebSocket configuration
                     wsConfig: {
-                        serverUrl: null, // Auto-detect or set manually
+                        serverUrl: window.QUIZ_API_URL || null, // Set via config.js, else auto-detect
                         endpoint: '/playws'
                     },
                     
@@ -184,8 +195,6 @@
                     
                     if (hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '') {
                         return `${wsProtocol}//127.0.0.1:8080${this.wsConfig.endpoint}`;
-                    } else if (hostname.includes('github.io') || hostname.includes('netlify')) {
-                        return `${wsProtocol}//your-api-server.com${this.wsConfig.endpoint}`;
                     } else {
                         const port = window.location.port ? `:${window.location.port}` : '';
                         return `${wsProtocol}//${hostname}${port}${this.wsConfig.endpoint}`;

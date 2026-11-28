@@ -6,6 +6,7 @@ import (
 	"errors"
 	log "log/slog"
 	"net/http"
+	"os"
 	"strings"
 
 	"github.com/gorilla/websocket"
@@ -14,24 +15,49 @@ import (
 	"google.golang.org/protobuf/encoding/protojson"
 )
 
+// defaultAllowedOrigins are always accepted (local development and the
+// original production frontend). Extra origins come from ALLOWED_ORIGINS.
+var defaultAllowedOrigins = []string{
+	"http://localhost:8090", // dev frontend
+	"http://localhost:8080", // server port
+	"http://localhost:3001", // frontend dev server
+	"http://127.0.0.1:8080", // server IP
+	"http://127.0.0.1:3001", // frontend dev server
+	"https://quizz.us",      // production frontend
+}
+
+// allowedOrigins builds the origin allowlist from the defaults plus a
+// comma-separated list (typically the ALLOWED_ORIGINS env var).
+func allowedOrigins(extra string) map[string]bool {
+	allowed := make(map[string]bool, len(defaultAllowedOrigins))
+	for _, o := range defaultAllowedOrigins {
+		allowed[o] = true
+	}
+	for _, o := range strings.Split(extra, ",") {
+		if o = strings.TrimRight(strings.TrimSpace(o), "/"); o != "" {
+			allowed[o] = true
+		}
+	}
+	return allowed
+}
+
+// checkOrigin reports whether a WebSocket upgrade from the request's Origin is
+// permitted by the allowlist.
+func checkOrigin(allowed map[string]bool, r *http.Request) bool {
+	origin := r.Header.Get("Origin")
+	if origin == "" { // Allow file:// origins (when opening HTML files directly)
+		return true
+	}
+	if allowed[origin] {
+		return true
+	}
+	// For development, allow requests made directly against the local server
+	return r.Host == "127.0.0.1:8080" || r.Host == "localhost:8080"
+}
+
 var upgrader = websocket.Upgrader{
 	CheckOrigin: func(r *http.Request) bool {
-		origin := r.Header.Get("Origin")
-		switch origin {
-		case "http://localhost:8090", // dev frontend
-			"http://localhost:8080", // server port
-			"http://127.0.0.1:8080", // server IP
-			"https://quizz.us":      // production frontend
-			return true
-		case "": // Allow file:// origins (when opening HTML files directly)
-			return true
-		default:
-			// For development, allow localhost and 127.0.0.1 with any port
-			if r.Host == "127.0.0.1:8080" || r.Host == "localhost:8080" {
-				return true
-			}
-			return false
-		}
+		return checkOrigin(allowedOrigins(os.Getenv("ALLOWED_ORIGINS")), r)
 	},
 }
 
@@ -39,7 +65,12 @@ var upgrader = websocket.Upgrader{
 // this interacts with the grpc stream backend to return the question & answer from the user
 func WSHandler(ctx context.Context, log log.Logger, client pb.GamesClient) *http.ServeMux {
 	httpMux := http.NewServeMux()
-	httpMux.HandleFunc("/playws", func(w http.ResponseWriter, r *http.Request) {
+	// Health check for hosting platforms (e.g. Render) and keep-warm pings
+	httpMux.HandleFunc("/healthz", func(w http.ResponseWriter, _ *http.Request) {
+		w.WriteHeader(http.StatusOK)
+		_, _ = w.Write([]byte("ok"))
+	})
+	httpMux.HandleFunc("/playws",func(w http.ResponseWriter, r *http.Request) {
 		// Upgrade HTTP connection to WebSocket
 		ws, err := upgrader.Upgrade(w, r, nil)
 		if err != nil {
