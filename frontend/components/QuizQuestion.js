@@ -28,6 +28,16 @@ window.QuizQuestion = {
     isCorrect: {
       type: Boolean,
       default: false
+    },
+    // Wrong answers this player already tried on the current question
+    wrongAnswers: {
+      type: Array,
+      default: () => []
+    },
+    // Outcome of the player's latest attempt, before the reveal: '', 'wrong' or 'correct'
+    attemptResult: {
+      type: String,
+      default: ''
     }
   },
   
@@ -80,7 +90,7 @@ window.QuizQuestion = {
             role="radio"
             :aria-checked="userAnswer === opt"
             :class="optionClass(opt)"
-            :disabled="isSubmitted"
+            :disabled="isSubmitted || wrongAnswers.includes(opt)"
             @click="$emit('update:userAnswer', opt)"
           >
             {{ opt }}
@@ -118,6 +128,12 @@ window.QuizQuestion = {
             </button>
           </div>
         </template>
+
+        <!-- Immediate feedback on the latest attempt (before the answer is revealed) -->
+        <div v-if="!showResult && attemptResult" :class="['quiz-card__result', attemptResult === 'correct' ? 'is-correct' : 'is-incorrect']">
+          <span class="quiz-card__result-icon">{{ attemptResult === 'correct' ? '🎉' : '❌' }}</span>
+          <span class="quiz-card__result-text">{{ attemptMessage }}</span>
+        </div>
 
         <!-- Result feedback -->
         <transition name="result-fade">
@@ -157,11 +173,17 @@ window.QuizQuestion = {
       return this.isSubmitted ? '✓ Submitted' : 'Submit';
     },
 
+    attemptMessage() {
+      if (this.attemptResult === 'correct') return 'Correct! Waiting for the answer reveal…';
+      const last = this.wrongAnswers[this.wrongAnswers.length - 1];
+      return last ? `"${last}" is not right. Try again!` : 'Not right. Try again!';
+    },
+
     resultMessage() {
       if (!this.showResult) return '';
       const correctAnswer = this.question.correctAnswer || this.question.answer;
       if (this.isCorrect) return correctAnswer ? `Correct! The answer is ${correctAnswer}` : 'Correct!';
-      if (!this.userAnswer.trim()) return correctAnswer ? `Time's up. The answer is ${correctAnswer}` : "Time's up";
+      if (!this.userAnswer.trim() && this.wrongAnswers.length === 0) return correctAnswer ? `Time's up. The answer is ${correctAnswer}` : "Time's up";
       return correctAnswer ? `The correct answer is: ${correctAnswer}` : 'Incorrect';
     },
 
@@ -184,7 +206,7 @@ window.QuizQuestion = {
         {
           'is-selected': this.userAnswer === opt,
           'is-correct': isRight,
-          'is-wrong': this.showResult && this.userAnswer === opt && !isRight
+          'is-wrong': this.wrongAnswers.includes(opt) || (this.showResult && this.userAnswer === opt && !isRight)
         }
       ];
     },

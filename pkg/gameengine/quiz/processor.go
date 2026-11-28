@@ -172,6 +172,25 @@ func updatePlayerScore(gameID string, playerID string, score int32) {
 	}
 }
 
+// incrementPlayerScore adds a point to the registry's player and returns the
+// new score. The player object that arrives with an answer is only a stub
+// carrying the ID, so the score must be changed on the registry copy.
+func incrementPlayerScore(gameID string, playerID string) (int32, bool) {
+	GameRegistry.mu.Lock()
+	defer GameRegistry.mu.Unlock()
+
+	game, ok := GameRegistry.games[gameID]
+	if !ok {
+		return 0, false
+	}
+	p, ok := game.players[playerID]
+	if !ok {
+		return 0, false
+	}
+	p.Player.Score++
+	return p.Player.Score, true
+}
+
 func AddPlayerToRegistry(gameID string, playerObj *PlayerObj) {
 	if playerObj == nil {
 		return
@@ -317,15 +336,27 @@ func (g *Game) Play(ctx context.Context, code string) error {
 			answeredCorrectly = make(map[string]bool)
 
 		case playerobj := <-g.GamePro.AnswerChan:
-			log.Info("received", "answer", playerobj.AnswerFromPlayer, "player", playerobj.Player)
-			if !quizengine.ValidateAnswer(ctx, playerobj.AnswerFromPlayer) {
-				log.Info("Wrong answer")
+			ans := playerobj.AnswerFromPlayer
+			pid := playerobj.Player.Id
+			log.Info("received", "answer", ans, "player", pid)
+			// Ignore answers to a question that is no longer current.
+			if currentQuestion == nil || ans == nil || ans.Id != currentQuestion.Id {
 				continue
 			}
-			log.Info("Right answer from player", "player", playerobj.Player.Id)
-			playerobj.Player.Score++
-			updatePlayerScore(g.Code, playerobj.Player.Id, playerobj.Player.Score)
-			answeredCorrectly[playerobj.Player.Id] = true
+			correct := quizengine.ValidateAnswer(ctx, ans)
+			// Tell the player right away so a wrong answer can be retried.
+			sendAnswerFeedback(code, pid, ans, correct)
+			if !correct {
+				log.Info("Wrong answer", "player", pid)
+				continue
+			}
+			if answeredCorrectly[pid] {
+				continue // already scored for this question
+			}
+			log.Info("Right answer from player", "player", pid)
+			incrementPlayerScore(g.Code, pid)
+			answeredCorrectly[pid] = true
+			broadCastScores(code)
 			if players, err := GetAllPlayers(code); err == nil && len(players) > 0 && len(answeredCorrectly) >= len(players) {
 				select {
 				case g.GamePro.areAllAnsweredRight <- true:
@@ -444,6 +475,57 @@ func broadCastAnswerReveal(_ context.Context, code string, question *data.QuizDa
 		go func(pl *PlayerObj) {
 			pl.Result <- reveal
 		}(p)
+	}
+}
+
+// sendAnswerFeedback tells one player whether their answer was right.
+func sendAnswerFeedback(code, playerID string, ans *data.QuizData, correct bool) {
+	player, err := GetPlayer(code, playerID)
+	if err != nil || player == nil || player.Result == nil {
+		return
+	}
+	ch := player.Result
+	msg := &pb.GamePlay{
+		Id:   playerID,
+		Code: code,
+		Cmd: &pb.GamePlay_Command{Command: &pb.GamePlayCommand{
+			Id:           ans.Id,
+			PlayerAnswer: ans.Answer,
+			Correct:      correct,
+		}},
+	}
+	go func() {
+		select {
+		case ch <- msg:
+		case <-time.After(2 * time.Second):
+		}
+	}()
+}
+
+// broadCastScores sends every player the current scoreboard.
+func broadCastScores(code string) {
+	players, _ := GetAllPlayers(code)
+	list := make([]*pb.Player, 0, len(players))
+	for _, p := range players {
+		list = append(list, &pb.Player{Id: p.Player.Id, Name: p.Player.Name, Score: p.Player.Score})
+	}
+	msg := &pb.GamePlay{
+		Cmd: &pb.GamePlay_Summary{Summary: &pb.GameSummary{
+			Players: list,
+			Status:  pb.GamePlayStatus_ON_GOING,
+		}},
+	}
+	for _, player := range players {
+		if player.Player.Status == pb.PlayerStatus_DISCONNECTED {
+			continue
+		}
+		ch := player.Result
+		go func() {
+			select {
+			case ch <- msg:
+			case <-time.After(2 * time.Second):
+			}
+		}()
 	}
 }
 

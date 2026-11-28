@@ -159,6 +159,10 @@ message GamePlayCommand {
 
   // optional multiple-choice options; empty means free-text answer
   repeated string options = 7;
+
+  // set on the per-answer feedback sent back to the player who answered:
+  // whether player_answer was right. Absent (false) on questions and reveals.
+  bool correct = 8;
 }
 
 message GamePlay {

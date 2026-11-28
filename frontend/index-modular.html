@@ -122,8 +122,38 @@
                         :is-submitted="isSubmitted"
                         :show-result="showResult"
                         :is-correct="isCorrect"
+                        :wrong-answers="wrongAnswers"
+                        :attempt-result="attemptResult"
                         @submit-answer="handleSubmitAnswer"
                     ></quiz-question>
+
+                    <!-- Live scoreboard -->
+                    <div v-if="scoreboard.length" class="scoreboard">
+                        <h4 class="scoreboard__title">Scores</h4>
+                        <ol class="scoreboard__list">
+                            <li v-for="(p, i) in scoreboard" :key="p.id"
+                                :class="['scoreboard__item', { 'is-you': p.id === playerId }]">
+                                <span class="scoreboard__rank">{{ i + 1 }}</span>
+                                <span class="scoreboard__name">{{ p.name }}<em v-if="p.id === playerId"> (you)</em></span>
+                                <span class="scoreboard__score">{{ p.score || 0 }}</span>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Final standings -->
+                <div v-if="gameState === 'finished'" class="game-finished">
+                    <h3 class="game-finished__title">Game over</h3>
+                    <div class="scoreboard">
+                        <ol class="scoreboard__list">
+                            <li v-for="(p, i) in scoreboard" :key="p.id"
+                                :class="['scoreboard__item', { 'is-you': p.id === playerId }]">
+                                <span class="scoreboard__rank">{{ i + 1 }}</span>
+                                <span class="scoreboard__name">{{ p.name }}<em v-if="p.id === playerId"> (you)</em></span>
+                                <span class="scoreboard__score">{{ p.score || 0 }}</span>
+                            </li>
+                        </ol>
+                    </div>
                 </div>
             </div>
         </div>
@@ -191,6 +221,8 @@
                     isSubmitted: false,   // player has sent an answer (or the answer was revealed)
                     showResult: false,    // server revealed the correct answer
                     isCorrect: false,
+                    wrongAnswers: [],     // wrong tries on the current question
+                    attemptResult: '',    // latest attempt: '', 'wrong' or 'correct'
                     currentQuestionNumber: 1,
                     totalQuestions: 10,
                     userAnswer: '',
@@ -219,6 +251,11 @@
             },
             
             computed: {
+                scoreboard() {
+                    return [...this.players].sort((a, b) => (b.score || 0) - (a.score || 0)
+                        || String(a.name).localeCompare(String(b.name)));
+                },
+
                 wsUrl() {
                     const wsProtocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
                     
@@ -428,16 +465,30 @@
                         this.isSubmitted = false;
                         this.showResult = false;
                         this.isCorrect = false;
+                        this.wrongAnswers = [];
+                        this.attemptResult = '';
 
                         console.log('Question loaded, transitioning to playing state:', this.currentQuestion);
+                    } else if (command.player_answer && this.currentQuestion
+                               && command.id === this.currentQuestion.id) {
+                        // Immediate feedback on an answer this player just sent
+                        if (command.correct) {
+                            this.attemptResult = 'correct';
+                            this.isCorrect = true;
+                            this.isSubmitted = true;   // nothing more to answer
+                        } else {
+                            this.wrongAnswers = [...this.wrongAnswers, command.player_answer];
+                            this.attemptResult = 'wrong';
+                            this.isSubmitted = false;  // let them try again
+                            this.userAnswer = '';
+                        }
                     } else if (command.correct_answer && this.currentQuestion
                                && command.id === this.currentQuestion.id) {
+                        // Server reveals the answer before moving on
                         this.currentQuestion = {
                             ...this.currentQuestion,
                             correctAnswer: command.correct_answer
                         };
-                        this.isCorrect = this.userAnswer.trim().toLowerCase()
-                            === command.correct_answer.trim().toLowerCase();
                         this.isSubmitted = true;
                         this.showResult = true;
                     }
@@ -625,9 +676,8 @@
                     
                     this.websocket.send(JSON.stringify(gamePlay));
                     console.log('Sent answer command:', gamePlay);
-                    this.isSubmitted = true;
+                    this.isSubmitted = true;   // wait for the server's verdict
                     
-                    this.showToast('info', 'Answer submitted!', '📝');
                 },
                 
                 // Toast Notifications

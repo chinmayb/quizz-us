@@ -36,8 +36,8 @@
 
 .theme-toggle {
     position: fixed;
-    top: 0.75rem;
-    right: 0.75rem;
+    bottom: 1rem;
+    right: 1rem;
     z-index: 1000;
     width: 2.5rem;
     height: 2.5rem;
@@ -155,9 +155,9 @@ body::before {
 
 .btn {
     font-family: var(--font);
-    font-size: 0.7rem;
-    font-weight: 500;
-    letter-spacing: 0.18em;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     padding: 0.9rem 2.75rem;
     border-radius: 0;
@@ -262,11 +262,11 @@ body::before {
 
 .form-title {
     font-family: var(--font);
-    font-size: 0.65rem;
-    font-weight: 500;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--muted);
+    font-size: 1.6rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    text-transform: none;
+    color: var(--text);
 }
 
 .close-btn {
@@ -296,9 +296,9 @@ body::before {
 
 .form-label {
     display: block;
-    font-size: 0.6rem;
+    font-size: 0.7rem;
     font-weight: 500;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--muted);
     margin-bottom: 0.6rem;
@@ -319,7 +319,7 @@ body::before {
     border-bottom: 1px solid var(--border);
     color: var(--text);
     font-family: var(--font);
-    font-size: 0.875rem;
+    font-size: 1rem;
     font-weight: 400;
     transition: border-color 0.15s ease;
     outline: none;
@@ -354,8 +354,8 @@ body::before {
 
 .form-hint {
     color: var(--muted);
-    font-size: 0.6rem;
-    letter-spacing: 0.08em;
+    font-size: 0.75rem;
+    letter-spacing: 0.02em;
     margin-top: 0.5rem;
 }
 
@@ -466,9 +466,9 @@ body::before {
 }
 
 .players-list h4 {
-    font-size: 0.6rem;
+    font-size: 0.7rem;
     font-weight: 500;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--muted);
     padding: 0.9rem 1.25rem;
@@ -487,7 +487,7 @@ body::before {
     gap: 0.75rem;
     padding: 0.75rem 1.25rem;
     border-bottom: 1px solid var(--border);
-    font-size: 0.8rem;
+    font-size: 0.95rem;
 }
 
 .player-item:last-child {
@@ -613,11 +613,6 @@ body::before {
 }
 
 /* ─── Quiz Card (Question Screen) ─────────────────── */
-
-.game-playing {
-    display: flex;
-    justify-content: center;
-}
 
 .quiz-card {
     width: 100%;
@@ -891,4 +886,93 @@ body::before {
     .quiz-card__submit {
         padding: 0.85rem;
     }
+}
+
+/* ─── Scoreboard ─────────────────────────────────── */
+
+.game-playing {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.scoreboard {
+    width: 100%;
+    background: color-mix(in srgb, var(--surface) 78%, transparent);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border: 1px solid var(--border);
+    text-align: left;
+}
+
+.scoreboard__title {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 0.9rem 1.25rem 0.5rem;
+}
+
+.scoreboard__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.scoreboard__item {
+    display: flex;
+    align-items: baseline;
+    gap: 0.9rem;
+    padding: 0.65rem 1.25rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.95rem;
+    color: var(--text);
+}
+
+.scoreboard__item.is-you {
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    font-weight: 600;
+}
+
+.scoreboard__rank {
+    width: 1.2rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.scoreboard__name {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.scoreboard__name em {
+    font-style: normal;
+    color: var(--muted);
+    font-weight: 400;
+}
+
+.scoreboard__score {
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+}
+
+.game-finished {
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.game-finished__title {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.25rem;
+    color: var(--text);
 }
