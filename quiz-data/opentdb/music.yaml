@@ -11,6 +11,11 @@
   tags:
   - music
   - easy
+  options:
+  - Men Without Hats
+  - Crash Test Dummies
+  - The Tragically Hip
+  - Broken Social Scene
 - question: Who released the song "Photograph" in 2005?
   answer: Nickelback
   tags:
@@ -21,16 +26,31 @@
   tags:
   - music
   - easy
+  options:
+  - Jazz
+  - Rock and Roll
+  - Death Metal
+  - Folk
 - question: How many strings are there on a cello?
   answer: "4"
   tags:
   - music
   - easy
+  options:
+  - "4"
+  - "5"
+  - "6"
+  - "8"
 - question: Which Canadian reggae musician had a 1993 hit with the song 'Informer'?
   answer: Snow
   tags:
   - music
   - easy
+  options:
+  - Snow
+  - Rain
+  - Hail
+  - Sleet
 - question: How many studio albums have the duo Daft Punk released?
   answer: "4"
   tags:
@@ -51,11 +71,21 @@
   tags:
   - music
   - easy
+  options:
+  - Sara Bareilles
+  - Taylor Swift
+  - Katy Perry
+  - Sarah Silverman
 - question: Which Daft Punk album is the song "Harder, Better, Faster, Stronger" from?
   answer: Discovery
   tags:
   - music
   - easy
+  options:
+  - Discovery
+  - Homework
+  - Random Access Memories
+  - Human After All
 - question: Which term best describes the connection of two sections of a musical
     piece through a transitional passage?
   answer: Bridge
@@ -67,6 +97,11 @@
   tags:
   - music
   - easy
+  options:
+  - Homework
+  - Discovery
+  - Random Access Memories
+  - Human After All
 - question: Which English guitarist has the nickname "Slowhand"?
   answer: Eric Clapton
   tags:
@@ -77,11 +112,21 @@
   tags:
   - music
   - easy
+  options:
+  - Toto
+  - Foreigner
+  - Steely Dan
+  - Journey
 - question: What is the name of Death Grips Front Man, MC Ride?
   answer: Stefan Burnett
   tags:
   - music
   - easy
+  options:
+  - Stefan Burnett
+  - Zach Hill
+  - Andy Morin
+  - Stanley Burrell
 - question: Which rap group released the album "Straight Outta Compton"?
   answer: N.W.A
   tags:
@@ -107,6 +152,11 @@
   tags:
   - music
   - easy
+  options:
+  - Tuba
+  - Trombone
+  - Contrabass
+  - Bassoon
 - question: Who is the lead singer of the band Coldplay?
   answer: Chris Martin
   tags:
@@ -117,11 +167,21 @@
   tags:
   - music
   - easy
+  options:
+  - Duran Duran
+  - The Cure
+  - New Order
+  - Depeche Mode
 - question: Who was the most streamed artist on Spotify in 2019?
   answer: Post Malone
   tags:
   - music
   - easy
+  options:
+  - Post Malone
+  - Billie Eilish
+  - Ariana Grande
+  - Drake
 - question: Sting, the lead vocalist of The Police, primarily plays what instrument?
   answer: Bass Guitar
   tags:
@@ -132,6 +192,11 @@
   tags:
   - music
   - easy
+  options:
+  - Kyoko Ito
+  - Yoko Ono
+  - Kyary Pamyu Pamyu
+  - LiSA
 - question: A classic 1976 song by Blue Oyster Cult features the advice “Don’t Fear
     The” what?
   answer: Reaper
@@ -143,11 +208,21 @@
   tags:
   - music
   - easy
+  options:
+  - E string
+  - C string
+  - B string
+  - F string
 - question: Whose signature guitar technique is called the "windmill"?
   answer: Pete Townshend
   tags:
   - music
   - easy
+  options:
+  - Pete Townshend
+  - Jimmy Page
+  - Eddie Van Halen
+  - Jimi Hendrix
 - question: The Rush song "YYZ" derives its name from the IATA aiport identification
     code for which city?
   answer: Toronto
@@ -159,17 +234,32 @@
   tags:
   - music
   - easy
+  options:
+  - Taylor Swift
+  - MF DOOM
+  - Beyonce
+  - Beck
 - question: The 2016 song "Starboy" by Canadian singer The Weeknd features which prominent
     electronic artist?
   answer: Daft Punk
   tags:
   - music
   - easy
+  options:
+  - Daft Punk
+  - deadmau5
+  - Disclosure
+  - DJ Shadow
 - question: Who is the frontman of the band 30 Seconds to Mars?
   answer: Jared Leto
   tags:
   - music
   - easy
+  options:
+  - Jared Leto
+  - Gerard Way
+  - Matthew Bellamy
+  - Mike Shinoda
 - question: Which country does the band Rammstein hail from?
   answer: Germany
   tags:
@@ -180,12 +270,22 @@
   tags:
   - music
   - easy
+  options:
+  - Blondie
+  - Paramore
+  - Coldplay
+  - The Police
 - question: Which singer was featured in Jack Ü (Skrillex & Diplo)'s 2015 song 'Where
     Are Ü Now'?
   answer: Justin Bieber
   tags:
   - music
   - easy
+  options:
+  - Justin Bieber
+  - Selena Gomez
+  - Ellie Goulding
+  - The Weeknd
 - question: In the words of his 1973 song, Bob Dylan is "knock, knock, knockin" on
     which door?
   answer: Heaven's
@@ -197,6 +297,11 @@
   tags:
   - music
   - easy
+  options:
+  - '*NSYNC'
+  - Backstreet Boys
+  - Westlife
+  - Boyzone
 - question: The song "Feel Good Inc." by British band Gorillaz features which hip
     hop group?
   answer: De La Soul
@@ -208,11 +313,21 @@
   tags:
   - music
   - medium
+  options:
+  - Vienna
+  - Berlin
+  - Paris
+  - Brussels
 - question: '''74–''75 is a 1993 single from the album Ring by what American band?'
   answer: The Connells
   tags:
   - music
   - medium
+  options:
+  - The Connells
+  - R.E.M.
+  - The Ocean Blue
+  - The Bangles
 - question: Who is the artist of the recent new album the Uncanny Valley?
   answer: Perturbator
   tags:
@@ -223,6 +338,11 @@
   tags:
   - music
   - medium
+  options:
+  - "1997"
+  - "1995"
+  - "2000"
+  - "1993"
 - question: Who wrote the musical composition, "Rhapsody In Blue"?
   answer: George Gershwin
   tags:
@@ -255,6 +375,11 @@
   tags:
   - music
   - medium
+  options:
+  - Wales
+  - America
+  - England
+  - Canada
 - question: According to their 1974 hit, what were Brownsville Station doing "In The
     Boys' Room"?
   answer: Smokin'
@@ -353,6 +478,11 @@
   tags:
   - music
   - medium
+  options:
+  - Radiohead
+  - R.E.M.
+  - Nirvana
+  - Coldplay
 - question: Which rapper had an album that went double platinum with no features?
   answer: J. Cole
   tags:
@@ -379,6 +509,11 @@
   tags:
   - music
   - medium
+  options:
+  - Eleanor Rigby
+  - Loretta Martin
+  - Molly Jones
+  - Lady Madonna
 - question: Cryoshell, known for "Creeping in My Soul" did the advertising music for
     what Lego Theme?
   answer: Bionicle
@@ -418,3 +553,512 @@
   tags:
   - music
   - medium
+- question: Which famous rapper is featured in Jack Ü (Skrillex and Diplo)'s 2015
+    single called "Febreze"?
+  answer: 2 Chainz
+  tags:
+  - music
+  - easy
+  options:
+  - 2 Chainz
+  - Kendrick Lamar
+  - Future
+  - Fatman Scoop
+- question: What was the name of singer Frank Ocean's second studio album, which was
+    released on August 20, 2016?
+  answer: Blonde
+  tags:
+  - music
+  - easy
+  options:
+  - Blonde
+  - Brunette
+  - Black
+  - Burgundy
+- question: What album did The Lumineers release in 2016?
+  answer: Cleopatra
+  tags:
+  - music
+  - easy
+  options:
+  - Cleopatra
+  - Winter
+  - The Lumineers
+  - Tracks From The Attic
+- question: Swedish DJ Tim Bergling, who produced songs such as "Levels" and "Wake
+    Me Up", is better known under what alias?
+  answer: Avicii
+  tags:
+  - music
+  - easy
+  options:
+  - Avicii
+  - deadmau5
+  - Alesso
+  - Skrillex
+- question: Which brass instrument has the lowest pitch in an orchestra?
+  answer: Tuba
+  tags:
+  - music
+  - easy
+  options:
+  - Tuba
+  - Trumpet
+  - Saxophone
+  - Trombone
+- question: What kind of instrument is a "Mandolin"?
+  answer: String
+  tags:
+  - music
+  - easy
+  options:
+  - String
+  - Brass
+  - Percussion
+  - Woodwind
+- question: Which former boy-band star released hit solo single "Angels" in 1997?
+  answer: Robbie Williams
+  tags:
+  - music
+  - easy
+  options:
+  - Robbie Williams
+  - Justin Timberlake
+  - Harry Styles
+  - Gary Barlow
+- question: In the  Rossini opera, what was the name of 'The Barber of Seville'?
+  answer: Figaro
+  tags:
+  - music
+  - easy
+  options:
+  - Figaro
+  - Angelo
+  - Fernando
+  - Dave
+- question: Kanye West's "Gold Digger" featured which Oscar-winning actor?
+  answer: Jamie Foxx
+  tags:
+  - music
+  - easy
+  options:
+  - Jamie Foxx
+  - Alec Baldwin
+  - Dwayne Johnson
+  - Bruce Willis
+- question: Where does the Mac part of the name Fleetwood Mac come from?
+  answer: John McVie
+  tags:
+  - music
+  - easy
+  options:
+  - John McVie
+  - Christine McVie
+  - Mac McAnally
+  - David Tennant
+- question: From which country did the song "Gangnam Style" originate from?
+  answer: South Korea
+  tags:
+  - music
+  - easy
+  options:
+  - South Korea
+  - Japan
+  - North Korea
+  - China
+- question: Which artist released the 2012 single "Harlem Shake", which was used in
+    numerous YouTube videos in 2013?
+  answer: Baauer
+  tags:
+  - music
+  - easy
+  options:
+  - Baauer
+  - RL Grime
+  - NGHTMRE
+  - Flosstradamus
+- question: Which Disney character sings the song "A Dream is a Wish Your Heart Makes"?
+  answer: Cinderella
+  tags:
+  - music
+  - easy
+  options:
+  - Cinderella
+  - Belle
+  - Snow White
+  - Pocahontas
+- question: How many albums did King Gizzard & the Lizard Wizard release in 2017?
+  answer: "5"
+  tags:
+  - music
+  - easy
+  options:
+  - "5"
+  - "3"
+  - "6"
+  - "2"
+- question: Which member of the Foo Fighters was previously the drummer for Nirvana?
+  answer: Dave Grohl
+  tags:
+  - music
+  - easy
+  options:
+  - Dave Grohl
+  - Taylor Hawkins
+  - Nate Mendel
+  - Chris Shiflett
+- question: The band Muse released their first album, Showbiz, in what year?
+  answer: "1999"
+  tags:
+  - music
+  - easy
+  options:
+  - "1999"
+  - "1998"
+  - "2000"
+  - "2001"
+- question: What band featured Sting, Stewart Copeland and Andy Summers?
+  answer: The Police
+  tags:
+  - music
+  - easy
+  options:
+  - The Police
+  - Def Leppard
+  - The Cure
+  - Bon Jovi
+- question: What is the stage name of English female rapper Mathangi Arulpragasam,
+    who is known for the song "Paper Planes"?
+  answer: M.I.A.
+  tags:
+  - music
+  - easy
+  options:
+  - M.I.A.
+  - K.I.A.
+  - C.I.A.
+  - A.I.A.
+- question: In what year was Avril Lavigne’s first studio album, “Let Go”, released?
+  answer: "2002"
+  tags:
+  - music
+  - easy
+  options:
+  - "2002"
+  - "2001"
+  - "2004"
+  - "2005"
+- question: According to a song by Belinda Carlisle, Heaven is a place on what?
+  answer: Earth
+  tags:
+  - music
+  - easy
+  options:
+  - Earth
+  - Venus
+  - Mars
+  - Uranus
+- question: Who is the lead singer of Foo Fighters?
+  answer: Dave Grohl
+  tags:
+  - music
+  - easy
+  options:
+  - Dave Grohl
+  - Dave Mustaine
+  - James Hetfield
+  - Little Red Riding Hood
+- question: What is the best selling album of all time from 1976 to 2018?
+  answer: Thriller
+  tags:
+  - music
+  - easy
+  options:
+  - Thriller
+  - Back in Black
+  - Abbey Road
+  - The Dark Side of the Moon
+- question: In what film was the Michael Jackson song "Will You Be There" featured?
+  answer: Free Willy
+  tags:
+  - music
+  - medium
+  options:
+  - Free Willy
+  - Sleepless in Seattle
+  - Men in Black
+  - Bad Boys
+- question: What was George Michael's chart-topping 1987 debut studio album?
+  answer: Faith
+  tags:
+  - music
+  - medium
+  options:
+  - Faith
+  - Songs from the Last Century
+  - Patience
+  - Older
+- question: Rick Astley's hit song "Never Gonna Give You Up" was released in what
+    year?
+  answer: "1987"
+  tags:
+  - music
+  - medium
+  options:
+  - "1987"
+  - "1985"
+  - "1986"
+  - "1988"
+- question: Which famous 90's rap album is commonly referred to as "The Bible of Hip
+    Hop"?
+  answer: Illmatic
+  tags:
+  - music
+  - medium
+  options:
+  - Illmatic
+  - The Low End Theory
+  - The Chronic
+  - Enter The Wu-Tang (36 Chambers)
+- question: Iconic cartoon character Mickey Mouse made his onscreen debut in what
+    year?
+  answer: "1928"
+  tags:
+  - music
+  - medium
+  options:
+  - "1928"
+  - "1929"
+  - "1922"
+  - "1932"
+- question: Which rock band released the album "The Bends" in March 1995?
+  answer: Radiohead
+  tags:
+  - music
+  - medium
+  options:
+  - Radiohead
+  - Nirvana
+  - Coldplay
+  - U2
+- question: When did The Beatles release the LP "Please Please Me"?
+  answer: "1963"
+  tags:
+  - music
+  - medium
+  options:
+  - "1963"
+  - "1970"
+  - "1960"
+  - "1969"
+- question: Prior to going solo in 1982, Lionel Richie was a member of which Motown
+    group?
+  answer: The Commodores
+  tags:
+  - music
+  - medium
+  options:
+  - The Commodores
+  - The Temptations
+  - The Miracles
+  - The Supremes
+- question: In 2015, David Hasselhof released a single called...
+  answer: True Survivor
+  tags:
+  - music
+  - medium
+  options:
+  - True Survivor
+  - True Fighter
+  - Real Kung-Fury
+  - Real Warrior
+- question: '''I''m never gonna dance again, guilty feet have got no rhythm'' were
+    lyrics from which Wham! hit single?'
+  answer: Careless Whisper
+  tags:
+  - music
+  - medium
+  options:
+  - Careless Whisper
+  - Wake Me Up Before You Go-Go
+  - Last Christmas
+  - Everything She Wants
+- question: Who is the bassist of the British rock band Queen?
+  answer: John Deacon
+  tags:
+  - music
+  - medium
+  options:
+  - John Deacon
+  - John Major
+  - John Barrowman
+  - John Mayer
+- question: '''We Built This City'' was a number one hit for which American rock band
+    in 1985?'
+  answer: Starship
+  tags:
+  - music
+  - medium
+  options:
+  - Starship
+  - Kansas
+  - Jefferson Airplane
+  - Aerosmith
+- question: Typically, how many keys are on a piano?
+  answer: "88"
+  tags:
+  - music
+  - medium
+  options:
+  - "88"
+  - "24"
+  - "12"
+  - "96"
+- question: '"The Genius" is the original and secondary name of which Wu-Tang Clan
+    member?'
+  answer: GZA
+  tags:
+  - music
+  - medium
+  options:
+  - GZA
+  - Ghostface Killah
+  - Ol' Dirty Bastard
+  - Raekwon the Chef
+- question: Irish musician Hozier released a music track in 2013 titled, "Take Me
+    to ______"
+  answer: Church
+  tags:
+  - music
+  - medium
+  options:
+  - Church
+  - Mosque
+  - Synagogue
+  - Temple
+- question: Who had a US and UK number 1 hit in 1962 with the instrumental, 'Telstar'?
+  answer: The Tornados
+  tags:
+  - music
+  - medium
+  options:
+  - The Tornados
+  - The Ventures
+  - The Spotnicks
+  - The Tremeloes
+- question: Who had a 1973 hit with the song 'Hocus Pocus'?
+  answer: Focus
+  tags:
+  - music
+  - medium
+  options:
+  - Focus
+  - Pilot
+  - Rush
+  - AC/DC
+- question: 'Which chain restaurant increased sales after it was mentioned in the
+    2016 Beyoncé song: "Formation"?'
+  answer: Red Lobster
+  tags:
+  - music
+  - medium
+  options:
+  - Red Lobster
+  - Outback Steakhouse
+  - TGI Fridays
+  - Applebee's
+- question: EDM record label Monstercat is based in which country?
+  answer: Canada
+  tags:
+  - music
+  - medium
+  options:
+  - Canada
+  - United States
+  - Australia
+  - United Kingdom
+- question: Which Toronto landmark was featured on the cover art of Canadian rapper
+    Drake's 2016 album "Views"?
+  answer: CN Tower
+  tags:
+  - music
+  - medium
+  options:
+  - CN Tower
+  - Allan Gardens
+  - Union Station
+  - Prince of Wales Theatre
+- question: Who is the lead singer of Silverchair?
+  answer: Daniel Johns
+  tags:
+  - music
+  - medium
+  options:
+  - Daniel Johns
+  - Ben Gillies
+  - Chris Joannou
+  - George Costanza
+- question: What is the real name of rapper, The Notorious B.I.G?
+  answer: Christopher Wallace
+  tags:
+  - music
+  - medium
+  options:
+  - Christopher Wallace
+  - Calvin Cordozar Broadus Jr.
+  - O'Shea Jackson
+  - Eric Lynn Wright
+- question: Pearl Jam was originally named after which sports figure?
+  answer: Mookie Blaylock
+  tags:
+  - music
+  - medium
+  options:
+  - Mookie Blaylock
+  - Oil Can Boyd
+  - Danger Fourpence
+  - Blue Moon Odom
+- question: Which artist collaborated with American DJ Dillon Francis to release the
+    song 2016 "Need You"?
+  answer: NGHTMRE
+  tags:
+  - music
+  - medium
+  options:
+  - NGHTMRE
+  - LOUDPVCK
+  - KRNE
+  - DVBBS
+- question: Which song by Swedish electronic musician Avicii samples the song "Something's
+    Got A Hold On Me" by Etta James?
+  answer: Levels
+  tags:
+  - music
+  - medium
+  options:
+  - Levels
+  - Fade Into Darkness
+  - Silhouettes
+  - Seek Bromance
+- question: Who had hits in the 70s with the songs "Lonely Boy" and "Never Let Her
+    Slip Away"?
+  answer: Andrew Gold
+  tags:
+  - music
+  - medium
+  options:
+  - Andrew Gold
+  - Elton John
+  - Leo Sayer
+  - Barry White
+- question: In Prokofiev's 'Peter and the Wolf', the wolf itself is represented by
+    a trio of which musical instrument?
+  answer: French horn
+  tags:
+  - music
+  - medium
+  options:
+  - French horn
+  - Oboe
+  - Clarinet
+  - Cello

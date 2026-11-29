@@ -27,9 +27,26 @@ type quizengine struct {
 }
 
 // newQuizEnginerFor returns an engine that only draws questions tagged with
-// one of the given categories; with none, it draws from every question.
-func newQuizEnginerFor(categories []string) QuizEnginer {
-	return &quizengine{ids: candidateQuestionIDs(categories)}
+// one of the given categories; with none, it draws from every question. With
+// multipleChoice it further keeps only questions that have options.
+func newQuizEnginerFor(categories []string, multipleChoice bool) QuizEnginer {
+	return &quizengine{ids: CandidateQuestionIDs(categories, multipleChoice)}
+}
+
+// CandidateQuestionIDs is the pool of question IDs a game with these settings
+// draws from. Callers use it to reject a game that would have no questions.
+func CandidateQuestionIDs(categories []string, multipleChoice bool) []string {
+	ids := candidateQuestionIDs(categories)
+	if !multipleChoice {
+		return ids
+	}
+	withOptions := ids[:0:0]
+	for _, id := range ids {
+		if len(data.QuizDataRefined[id].Options) > 0 {
+			withOptions = append(withOptions, id)
+		}
+	}
+	return withOptions
 }
 
 // candidateQuestionIDs returns the IDs of questions tagged with any of the

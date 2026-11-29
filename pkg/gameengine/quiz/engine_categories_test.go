@@ -58,7 +58,7 @@ func TestCandidateQuestionIDs(t *testing.T) {
 
 func TestProduceQuestions_OnlyReturnsSelectedCategories(t *testing.T) {
 	loadSampleQuestions(t)
-	engine := newQuizEnginerFor([]string{"history"})
+	engine := newQuizEnginerFor([]string{"history"}, false)
 
 	seen := map[string]bool{}
 	for i := 0; i < 60; i++ {
@@ -85,7 +85,7 @@ func TestProduceQuestions_NoQuestionsReturnsError(t *testing.T) {
 	t.Cleanup(func() { data.QuizDataRefined, data.QuizDataByTag = prevRefined, prevByTag })
 	data.PopulateRefinedData(nil)
 
-	_, errs := newQuizEnginerFor(nil).ProduceQuestions(context.Background(), nil)
+	_, errs := newQuizEnginerFor(nil, false).ProduceQuestions(context.Background(), nil)
 	select {
 	case err := <-errs:
 		if err == nil {
@@ -98,7 +98,7 @@ func TestProduceQuestions_NoQuestionsReturnsError(t *testing.T) {
 	// broadCastQuestion must surface the error instead of blocking forever.
 	done := make(chan error, 1)
 	go func() {
-		_, err := broadCastQuestion(context.Background(), "NO-SUCH-GAME", newQuizEnginerFor(nil))
+		_, err := broadCastQuestion(context.Background(), "NO-SUCH-GAME", newQuizEnginerFor(nil, false))
 		done <- err
 	}()
 	select {

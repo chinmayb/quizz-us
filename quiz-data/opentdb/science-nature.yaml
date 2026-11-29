@@ -6,11 +6,21 @@
   tags:
   - science & nature
   - easy
+  options:
+  - Carbon
+  - Nitrogen
+  - Oxygen
+  - Hydrogen
 - question: What is the primary addictive substance found in tobacco?
   answer: Nicotine
   tags:
   - science & nature
   - easy
+  options:
+  - Nicotine
+  - Cathinone
+  - Ephedrine
+  - Glaucine
 - question: Stars consist mainly of hydrogen and which other gas?
   answer: Helium
   tags:
@@ -26,6 +36,11 @@
   tags:
   - science & nature
   - easy
+  options:
+  - A black hole
+  - A wormhole
+  - A supernova
+  - A quasar
 - question: Which element has the chemical symbol 'Fe'?
   answer: Iron
   tags:
@@ -36,6 +51,11 @@
   tags:
   - science & nature
   - easy
+  options:
+  - "206"
+  - "203"
+  - "209"
+  - "200"
 - question: What is the official name of the star located closest to the North Celestial
     Pole?
   answer: Polaris
@@ -47,6 +67,11 @@
   tags:
   - science & nature
   - easy
+  options:
+  - "23"
+  - "21"
+  - "22"
+  - "24"
 - question: How many moons does Pluto have?
   answer: Five
   tags:
@@ -57,26 +82,51 @@
   tags:
   - science & nature
   - easy
+  options:
+  - "4"
+  - "2"
+  - "6"
+  - "3"
 - question: What is the unit of electrical resistance?
   answer: Ohm
   tags:
   - science & nature
   - easy
+  options:
+  - Ohm
+  - Mho
+  - Tesla
+  - Joule
 - question: Which is the longest bone in the human body?
   answer: Femur
   tags:
   - science & nature
   - easy
+  options:
+  - Femur
+  - Scapula
+  - Fibula
+  - Ulna
 - question: 71% of the Earth's surface is made up of
   answer: Water
   tags:
   - science & nature
   - easy
+  options:
+  - Water
+  - Deserts
+  - Continents
+  - Forests
 - question: What organelle aids in synthesis of DNA in cells?
   answer: Ribosomes
   tags:
   - science & nature
   - easy
+  options:
+  - Ribosomes
+  - Nuclei
+  - Lysosomes
+  - Mitochondria
 - question: What is the powerhouse of the cell?
   answer: Mitochondria
   tags:
@@ -87,6 +137,11 @@
   tags:
   - science & nature
   - easy
+  options:
+  - Nose
+  - Ears
+  - Chin
+  - Neck
 - question: What did Gregory Mendel use to test genetic crossovers?
   answer: Peas
   tags:
@@ -97,32 +152,62 @@
   tags:
   - science & nature
   - easy
+  options:
+  - Metamorphic
+  - Sedimentary
+  - Igneous
+  - Diamond
 - question: What was the name of the first artificial Earth satellite, launched by
     the Soviet Union in 1957?
   answer: Sputnik 1
   tags:
   - science & nature
   - easy
+  options:
+  - Sputnik 1
+  - Soyuz 7K-OK
+  - Zenit-2
+  - Voskhod 3KV
 - question: What is the standard atomic weight of a Plutonium nucleus?
   answer: "244"
   tags:
   - science & nature
   - easy
+  options:
+  - "244"
+  - "94"
+  - "481"
+  - "128"
 - question: What animal takes part in Schrödinger's most famous thought experiment?
   answer: Cat
   tags:
   - science & nature
   - easy
+  options:
+  - Cat
+  - Dog
+  - Bat
+  - Butterfly
 - question: What is the common name of the chemical compound "dihydrogen monoxide"?
   answer: Water
   tags:
   - science & nature
   - easy
+  options:
+  - Water
+  - Methane
+  - Ammonia
+  - Laughing Gas
 - question: What is the standard SI unit for mass?
   answer: Kilogram
   tags:
   - science & nature
   - easy
+  options:
+  - Kilogram
+  - Tonne
+  - Pound
+  - Gram
 - question: Which element has the highest melting point?
   answer: Carbon
   tags:
@@ -133,16 +218,31 @@
   tags:
   - science & nature
   - easy
+  options:
+  - Venus
+  - Mars
+  - Mercury
+  - Jupiter
 - question: What is the standard SI unit for distance?
   answer: Metre
   tags:
   - science & nature
   - easy
+  options:
+  - Metre
+  - Angstrom
+  - Foot
+  - Fathom
 - question: Who discovered the Law of Gravity?
   answer: Sir Isaac Newton
   tags:
   - science & nature
   - easy
+  options:
+  - Sir Isaac Newton
+  - Galileo Galilei
+  - Charles Darwin
+  - Albert Einstein
 - question: What is the largest animal currently on Earth?
   answer: Blue Whale
   tags:
@@ -158,21 +258,41 @@
   tags:
   - science & nature
   - easy
+  options:
+  - Brain
+  - Lungs
+  - Skin
+  - Heart
 - question: What does DNA stand for?
   answer: Deoxyribonucleic Acid
   tags:
   - science & nature
   - easy
+  options:
+  - Deoxyribonucleic Acid
+  - Deoxyribogenetic Acid
+  - Deoxyribogenetic Atoms
+  - Detoxic Acid
 - question: How many laws of thermodynamics are there?
   answer: Four
   tags:
   - science & nature
   - easy
+  options:
+  - Four
+  - Three
+  - Two
+  - Five
 - question: Which noble gas has the lowest atomic number?
   answer: Helium
   tags:
   - science & nature
   - easy
+  options:
+  - Helium
+  - Neon
+  - Argon
+  - Krypton
 - question: What is the standard SI unit for temperature?
   answer: Kelvin
   tags:
@@ -188,31 +308,61 @@
   tags:
   - science & nature
   - easy
+  options:
+  - Hydrogen
+  - Helium
+  - Oxygen
+  - Lithium
 - question: Which Apollo mission was the first one to land on the Moon?
   answer: Apollo 11
   tags:
   - science & nature
   - easy
+  options:
+  - Apollo 11
+  - Apollo 10
+  - Apollo 9
+  - Apollo 13
 - question: Which gas forms about 78% of the Earth’s atmosphere?
   answer: Nitrogen
   tags:
   - science & nature
   - easy
+  options:
+  - Nitrogen
+  - Oxygen
+  - Argon
+  - Carbon Dioxide
 - question: About what percentage of the Earth's surface is water?
   answer: 70%
   tags:
   - science & nature
   - easy
+  options:
+  - 70%
+  - 30%
+  - 50%
+  - 90%
 - question: Human cells typically have how many copies of each gene?
   answer: "2"
   tags:
   - science & nature
   - easy
+  options:
+  - "2"
+  - "1"
+  - "4"
+  - "3"
 - question: How many planets make up our Solar System?
   answer: "8"
   tags:
   - science & nature
   - easy
+  options:
+  - "8"
+  - "7"
+  - "9"
+  - "6"
 - question: How many officially recognized dwarf planets in the solar system are named
     after Polynesian deities?
   answer: "2"
@@ -224,6 +374,11 @@
   tags:
   - science & nature
   - medium
+  options:
+  - 703,800,000 years
+  - 4,300,400,000 years
+  - 1,260,900,000 years
+  - Uranium-235 is a stable isotope
 - question: In human biology, a circadium rhythm relates to a period of roughly how
     many hours?
   answer: "24"
@@ -260,11 +415,21 @@
   tags:
   - science & nature
   - medium
+  options:
+  - Farad
+  - Gauss
+  - Henry
+  - Watt
 - question: The moons, Miranda, Ariel, Umbriel, Titania and Oberon orbit which planet?
   answer: Uranus
   tags:
   - science & nature
   - medium
+  options:
+  - Uranus
+  - Jupiter
+  - Venus
+  - Neptune
 - question: What does the yellow diamond on the NFPA 704 fire diamond represent?
   answer: Reactivity
   tags:
@@ -285,6 +450,11 @@
   tags:
   - science & nature
   - medium
+  options:
+  - Honey Fungus
+  - Blue Whale
+  - Redwood Tree
+  - The Coral Reef
 - question: What is the name of the Supermassive Black Hole in the centre of the Milky
     Way?
   answer: Sagittarius A*
@@ -306,27 +476,52 @@
   tags:
   - science & nature
   - medium
+  options:
+  - "38"
+  - "73"
+  - "47"
+  - "11"
 - question: Which desert is the only desert in the world where the "Saguaro" cactus
     grows indigenously?
   answer: The Sonoran Desert
   tags:
   - science & nature
   - medium
+  options:
+  - The Sonoran Desert
+  - The Gobi Desert
+  - The Yuma Desert
+  - The Arabian Desert
 - question: What is the lowest layer of the Earth's atmosphere named?
   answer: Troposphere
   tags:
   - science & nature
   - medium
+  options:
+  - Troposphere
+  - Stratosphere
+  - Mesosphere
+  - Thermosphere
 - question: The medial meniscus forms which part of what joint in the human body?
   answer: Knee
   tags:
   - science & nature
   - medium
+  options:
+  - Knee
+  - Elbow
+  - Ankle
+  - Shoulder
 - question: What is the scientific term for 'taste'?
   answer: Gustatory Perception
   tags:
   - science & nature
   - medium
+  options:
+  - Gustatory Perception
+  - Olfaction
+  - Somatosensation
+  - Auditory Perception
 - question: What is the standard SI unit for electric current?
   answer: Ampere
   tags:
@@ -343,6 +538,11 @@
   tags:
   - science & nature
   - medium
+  options:
+  - Esteem
+  - Love
+  - Safety
+  - Physiological
 - question: In aeronautics, flaps and slats are used to control what on an aircraft?
   answer: Lift
   tags:
@@ -353,11 +553,21 @@
   tags:
   - science & nature
   - medium
+  options:
+  - "3"
+  - "4"
+  - "2"
+  - "1"
 - question: What is the study of the cells and tissues of plants and animals?
   answer: Histology
   tags:
   - science & nature
   - medium
+  options:
+  - Histology
+  - Microbiology
+  - Anatomy
+  - Biochemistry
 - question: Which planet did the "Viking 1" spacecraft send surface images of, starting
     in 1976?
   answer: Mars
@@ -369,6 +579,11 @@
   tags:
   - science & nature
   - medium
+  options:
+  - "1996"
+  - "2009"
+  - "1999"
+  - "1985"
 - question: A positron is an antiparticle of a what?
   answer: Electron
   tags:
@@ -389,11 +604,21 @@
   tags:
   - science & nature
   - medium
+  options:
+  - 4.5 Billion Years
+  - 3.5 Billion Years
+  - 2.5 Billion Years
+  - 5.5 Billion Years
 - question: Which part of the body does glaucoma affect?
   answer: Eyes
   tags:
   - science & nature
   - medium
+  options:
+  - Eyes
+  - Throat
+  - Stomach
+  - Blood
 - question: Along with Oxygen, which element is primarily responsible for the sky
     appearing blue?
   answer: Nitrogen
@@ -405,6 +630,11 @@
   tags:
   - science & nature
   - medium
+  options:
+  - 84 Earth years
+  - 47 Earth years
+  - 62 Earth years
+  - 109 Earth years
 - question: What is the colour of unoxidized blood?
   answer: Red
   tags:
@@ -420,3 +650,333 @@
   tags:
   - science & nature
   - medium
+  options:
+  - Hydrogen
+  - Nitrogen
+  - Helium
+  - Neon
+- question: What is an example of a bacterial pathogen?
+  answer: Cholera
+  tags:
+  - science & nature
+  - easy
+  options:
+  - Cholera
+  - Measles
+  - AIDS
+  - Ringworm
+- question: What is the elemental symbol for mercury?
+  answer: Hg
+  tags:
+  - science & nature
+  - easy
+  options:
+  - Hg
+  - Me
+  - Mc
+  - Hy
+- question: What is the thin, outermost layer of the Earth?
+  answer: Crust
+  tags:
+  - science & nature
+  - easy
+  options:
+  - Crust
+  - Exosphere
+  - Mantle
+  - Outer Core
+- question: What does the letter 'S' stand for in 'NASA'?
+  answer: Space
+  tags:
+  - science & nature
+  - easy
+  options:
+  - Space
+  - Science
+  - Society
+  - Star
+- question: How many moons does the Earth have?
+  answer: "1"
+  tags:
+  - science & nature
+  - easy
+  options:
+  - "1"
+  - "0"
+  - "2"
+  - "3"
+- question: What is the standard SI unit for time?
+  answer: Second
+  tags:
+  - science & nature
+  - easy
+  options:
+  - Second
+  - Minute
+  - Hour
+  - Day
+- question: What is the "powerhouse" of the Eukaryotic animal cell?
+  answer: Mitochondria
+  tags:
+  - science & nature
+  - easy
+  options:
+  - Mitochondria
+  - Nucleus
+  - Chloroplast
+  - Endoplasmic Reticulum
+- question: What name is given to all baby marsupials?
+  answer: Joey
+  tags:
+  - science & nature
+  - easy
+  options:
+  - Joey
+  - Calf
+  - Pup
+  - Cub
+- question: Naturally occuring uranium primarily consists of which isotope?
+  answer: "238"
+  tags:
+  - science & nature
+  - easy
+  options:
+  - "238"
+  - "235"
+  - "239"
+  - "233"
+- question: How many planets are there in the Solar System?
+  answer: "8"
+  tags:
+  - science & nature
+  - easy
+  options:
+  - "8"
+  - "9"
+  - "11"
+  - "10"
+- question: What is the chemical makeup of water?
+  answer: H20
+  tags:
+  - science & nature
+  - easy
+  options:
+  - H20
+  - C12H6O2
+  - CO2
+  - H
+- question: What is the largest planet in the Solar System?
+  answer: Jupiter
+  tags:
+  - science & nature
+  - easy
+  options:
+  - Jupiter
+  - Saturn
+  - Earth
+  - Mars
+- question: When the Falcon Heavy was launched on it's test flight, what was the only
+    part of the operation that failed?
+  answer: Center Core Landing
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Center Core Landing
+  - Side Booster Landing
+  - Deployment of Starman
+  - Ignition and Liftoff
+- question: How many baby/milk teeth does a human child have in total?
+  answer: "20"
+  tags:
+  - science & nature
+  - medium
+  options:
+  - "20"
+  - "10"
+  - "15"
+  - "25"
+- question: What was the first living creature in space?
+  answer: Fruit Flies
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Fruit Flies
+  - Monkey
+  - Dog
+  - Mouse
+- question: What is radiation measured in?
+  answer: Gray
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Gray
+  - Watt
+  - Decibel
+  - Kelvin
+- question: The medical condition osteoporosis affects which part of the body?
+  answer: Bones
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Bones
+  - Skin
+  - Brain
+  - Heart
+- question: How many teeth does the average adult mouth have (except for wisdom teeth)?
+  answer: "32"
+  tags:
+  - science & nature
+  - medium
+  options:
+  - "32"
+  - "36"
+  - "20"
+  - "28"
+- question: Which portion of the Marijuana plant produces the psychoactive substance
+    known as THC?
+  answer: Female Flower
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Female Flower
+  - Leaves
+  - Male Flower
+  - Root Ball
+- question: What mineral has the lowest number on the Mohs scale?
+  answer: Talc
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Talc
+  - Quartz
+  - Diamond
+  - Gypsum
+- question: Which continent do sweet potatoes originally come from?
+  answer: South America
+  tags:
+  - science & nature
+  - medium
+  options:
+  - South America
+  - Asia
+  - Africa
+  - Europe
+- question: 'All the following metal elements are liquids at or near room temperature
+    EXCEPT:'
+  answer: Beryllium
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Beryllium
+  - Gallium
+  - Caesium
+  - Mercury
+- question: What is the Linnean name of the domestic apple tree?
+  answer: Malus pumila
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Malus pumila
+  - Malus americana
+  - Pomus domestica
+  - Appelus delectica
+- question: On the periodic table of elements, what is the symbol for Tin?
+  answer: Sn
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Sn
+  - Ti
+  - Ni
+  - Na
+- question: What is the name of the cognitive bias wherein a person with low ability
+    in a particular skill mistake themselves as being superior?
+  answer: Dunning-Kruger effect
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Dunning-Kruger effect
+  - Meyers-Briggs effect
+  - Müller-Lyer effect
+  - Freud-Hall effect
+- question: Which element has the atomic number of 7?
+  answer: Nitrogen
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Nitrogen
+  - Oxygen
+  - Hydrogen
+  - Neon
+- question: The humerus, paired radius, and ulna come together to form what joint?
+  answer: Elbow
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Elbow
+  - Knee
+  - Sholder
+  - Ankle
+- question: Which psychological term refers to the stress of holding contrasting beliefs?
+  answer: Cognitive Dissonance
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Cognitive Dissonance
+  - Flip-Flop Syndrome
+  - Split-Brain
+  - Blind Sight
+- question: Which chemical element was originally known as Alabamine?
+  answer: Astatine
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Astatine
+  - Selenium
+  - Antimony
+  - Molybdenum
+- question: Tetsuya Fujita was a scientist that developed the scale for which natural
+    disaster?
+  answer: Tornadoes
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Tornadoes
+  - Hurricanes
+  - Earthquakes
+  - Volcanoes
+- question: What cell organelle is known as "the powerhouse of the cell?"
+  answer: Mitochondria
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Mitochondria
+  - Nucleus
+  - Golgi apparatus
+  - Endoplasmic reticulum
+- question: Where did the Great Storm of 1987 make landfall at, first?
+  answer: Cornwall
+  tags:
+  - science & nature
+  - medium
+  options:
+  - Cornwall
+  - Surrey
+  - Wales
+  - The Midlands

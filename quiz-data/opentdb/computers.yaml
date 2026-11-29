@@ -6,11 +6,21 @@
   tags:
   - computers
   - medium
+  options:
+  - Luna
+  - Neptune
+  - Whistler
+  - Bliss
 - question: .at is the top-level domain for what country?
   answer: Austria
   tags:
   - computers
   - medium
+  options:
+  - Austria
+  - Argentina
+  - Australia
+  - Angola
 - question: What did the name of the Tor Anonymity Network orignially stand for?
   answer: The Onion Router
   tags:
@@ -27,29 +37,54 @@
   tags:
   - computers
   - medium
+  options:
+  - Central Processing Unit
+  - Motherboard
+  - Graphics Processing Unit
+  - Keyboard
 - question: How many bits make up the significand portion of a single precision floating
     point number?
   answer: "23"
   tags:
   - computers
   - medium
+  options:
+  - "23"
+  - "8"
+  - "53"
+  - "15"
 - question: What is the correct term for the metal object in between the CPU and the
     CPU fan within a computer system?
   answer: Heat Sink
   tags:
   - computers
   - medium
+  options:
+  - Heat Sink
+  - CPU Vent
+  - Temperature Decipator
+  - Heat Vent
 - question: Originally used in PCM adapters, what frequency is the standard for sampling
     audio in the Compact Disc Digital Audio format?
   answer: 44.1 kHz
   tags:
   - computers
   - medium
+  options:
+  - 44.1 kHz
+  - 32.0 kHz
+  - 1.5 MHz
+  - 20.5 kHz
 - question: What does the acronym CDN stand for in terms of networking?
   answer: Content Delivery Network
   tags:
   - computers
   - medium
+  options:
+  - Content Delivery Network
+  - Content Distribution Network
+  - Computational Data Network
+  - Compressed Data Network
 - question: What does the term GPU stand for?
   answer: Graphics Processing Unit
   tags:
@@ -60,32 +95,62 @@
   tags:
   - computers
   - medium
+  options:
+  - Santa Clara
+  - Palo Alto
+  - Cupertino
+  - Mountain View
 - question: In programming, the ternary operator is mostly defined with what symbol(s)?
   answer: '?:'
   tags:
   - computers
   - medium
+  options:
+  - '?:'
+  - ??
+  - if then
+  - '?'
 - question: What was Bitcoin's block size limit in 2010?
   answer: 1 MB
   tags:
   - computers
   - medium
+  options:
+  - 1 MB
+  - 1GB
+  - 1 KB
+  - 1 TB
 - question: What is the number of keys on a standard Windows Keyboard?
   answer: "104"
   tags:
   - computers
   - medium
+  options:
+  - "104"
+  - "64"
+  - "94"
+  - "76"
 - question: The name of technology company HP stands for what?
   answer: Hewlett-Packard
   tags:
   - computers
   - medium
+  options:
+  - Hewlett-Packard
+  - Howard Packmann
+  - Husker-Pollosk
+  - Hellman-Pohl
 - question: Moore's law originally stated that the number of transistors on a microprocessor
     chip would double every...
   answer: Year
   tags:
   - computers
   - medium
+  options:
+  - Year
+  - Four Years
+  - Two Years
+  - Eight Years
 - question: Approximately how many Apple I personal computers were created?
   answer: "200"
   tags:
@@ -96,11 +161,21 @@
   tags:
   - computers
   - medium
+  options:
+  - Serbia
+  - Romania
+  - Russia
+  - Rwanda
 - question: On which day did the World Wide Web go online?
   answer: December 20, 1990
   tags:
   - computers
   - medium
+  options:
+  - December 20, 1990
+  - December 17, 1996
+  - November 12, 1990
+  - November 24, 1995
 - question: What was the name given to Android 4.3?
   answer: Jelly Bean
   tags:
@@ -112,6 +187,11 @@
   tags:
   - computers
   - medium
+  options:
+  - Disk Operating System
+  - Dumb Operating System
+  - Driver Oriented System
+  - Diskless Operating System
 - question: When was the programming language "C#" released?
   answer: "2000"
   tags:
@@ -122,26 +202,51 @@
   tags:
   - computers
   - medium
+  options:
+  - Mac OS
+  - Windows
+  - Linux
+  - OS/2
 - question: What was the first commerically available computer processor?
   answer: Intel 4004
   tags:
   - computers
   - medium
+  options:
+  - Intel 4004
+  - Intel 486SX
+  - TMS 1000
+  - AMD AM386
 - question: What was the first Android version specifically optimized for tablets?
   answer: Honeycomb
   tags:
   - computers
   - medium
+  options:
+  - Honeycomb
+  - Eclair
+  - Froyo
+  - Marshmellow
 - question: The teapot often seen in many 3D modeling applications is called what?
   answer: Utah Teapot
   tags:
   - computers
   - medium
+  options:
+  - Utah Teapot
+  - Pixar Teapot
+  - 3D Teapot
+  - Tennessee Teapot
 - question: How many cores does the Intel i7-6950X have?
   answer: "10"
   tags:
   - computers
   - medium
+  options:
+  - "10"
+  - "12"
+  - "8"
+  - "4"
 - question: While Apple was formed in California, in which western state was Microsoft
     founded?
   answer: New Mexico
@@ -153,6 +258,11 @@
   tags:
   - computers
   - medium
+  options:
+  - Java
+  - Python
+  - Solaris OS
+  - C++
 - question: The computer OEM manufacturer Clevo, known for its Sager notebook line,
     is based in which country?
   answer: Taiwan
@@ -164,24 +274,120 @@
   tags:
   - computers
   - medium
+  options:
+  - Command Line Interface
+  - Common Language Input
+  - Control Line Interface
+  - Common Language Interface
 - question: In programming, what do you call functions with the same name but different
     implementations?
   answer: Overloading
   tags:
   - computers
   - medium
+  options:
+  - Overloading
+  - Overriding
+  - Abstracting
+  - Inheriting
 - question: What does the 'S' in the RSA encryption algorithm stand for?
   answer: Shamir
   tags:
   - computers
   - medium
+  options:
+  - Shamir
+  - Secure
+  - Schottky
+  - Stable
 - question: Generally, which component of a computer draws the most power?
   answer: Video Card
   tags:
   - computers
   - medium
+  options:
+  - Video Card
+  - Hard Drive
+  - Processor
+  - Power Supply
 - question: Whistler was the codename of this Microsoft Operating System.
   answer: Windows XP
   tags:
   - computers
   - medium
+  options:
+  - Windows XP
+  - Windows 2000
+  - Windows 7
+  - Windows 95
+- question: What does AD stand for in relation to Windows Operating Systems?
+  answer: Active Directory
+  tags:
+  - computers
+  - medium
+  options:
+  - Active Directory
+  - Alternative Drive
+  - Automated Database
+  - Active Department
+- question: Which internet company began life as an online bookstore called 'Cadabra'?
+  answer: Amazon
+  tags:
+  - computers
+  - medium
+  options:
+  - Amazon
+  - eBay
+  - Overstock
+  - Shopify
+- question: What is the main CPU is the Sega Mega Drive / Sega Genesis?
+  answer: Motorola 68000
+  tags:
+  - computers
+  - medium
+  options:
+  - Motorola 68000
+  - Zilog Z80
+  - Yamaha YM2612
+  - Intel 8088
+- question: When did the online streaming service "Mixer" launch?
+  answer: "2016"
+  tags:
+  - computers
+  - medium
+  options:
+  - "2016"
+  - "2013"
+  - "2009"
+  - "2011"
+- question: How many bytes are in a single Kibibyte?
+  answer: "1024"
+  tags:
+  - computers
+  - medium
+  options:
+  - "1024"
+  - "2400"
+  - "1000"
+  - "1240"
+- question: What five letter word is the motto of the IBM Computer company?
+  answer: Think
+  tags:
+  - computers
+  - medium
+  options:
+  - Think
+  - Click
+  - Logic
+  - Pixel
+- question: What was the name of the image that features as the default background
+    wallpaper for Windows XP?
+  answer: Bliss
+  tags:
+  - computers
+  - medium
+  options:
+  - Bliss
+  - Azul
+  - Red moon desert
+  - Tulips

@@ -12,11 +12,21 @@
   tags:
   - history
   - easy
+  options:
+  - "1911"
+  - "1907"
+  - "1899"
+  - "1917"
 - question: What is widely considered to be the oldest civilization known to mankind?
   answer: Sumeria
   tags:
   - history
   - easy
+  options:
+  - Sumeria
+  - Babylon
+  - Assyria
+  - Phoenicia
 - question: Who was the Prime Minister of Japan when Japan declared war on the US?
   answer: Hideki Tojo
   tags:
@@ -27,11 +37,21 @@
   tags:
   - history
   - easy
+  options:
+  - "1453"
+  - "1299"
+  - "1353"
+  - "1498"
 - question: What was the first sport to have been played on the moon?
   answer: Golf
   tags:
   - history
   - easy
+  options:
+  - Golf
+  - Football
+  - Tennis
+  - Soccer
 - question: What year did the Titanic sink?
   answer: "1912"
   tags:
@@ -75,6 +95,11 @@
   tags:
   - history
   - easy
+  options:
+  - "1991"
+  - "1992"
+  - "1891"
+  - "1990"
 - question: How was Socrates executed?
   answer: Poison
   tags:
@@ -86,31 +111,61 @@
   tags:
   - history
   - easy
+  options:
+  - Turkey
+  - Syria
+  - Greece
+  - Egypt
 - question: Who was the first president of Kenya?
   answer: Jomo Kenyatta
   tags:
   - history
   - easy
+  options:
+  - Jomo Kenyatta
+  - Daniel Moi
+  - Tom Mboya
+  - Oginga Odinga
 - question: Who was the first president of the United States?
   answer: George Washington
   tags:
   - history
   - easy
+  options:
+  - George Washington
+  - James Madison
+  - Thomas Jefferson
+  - James K. Polk
 - question: Who was the first prime minister of Canada?
   answer: John Macdonald
   tags:
   - history
   - easy
+  options:
+  - John Macdonald
+  - John Abbott
+  - Alexander Mackenzie
+  - Robert Borden
 - question: In 1453, which important city fell?
   answer: Constantinople
   tags:
   - history
   - easy
+  options:
+  - Constantinople
+  - Rome
+  - Hamburg
+  - Athens
 - question: How long did World War II last?
   answer: 6 years
   tags:
   - history
   - easy
+  options:
+  - 6 years
+  - 4 years
+  - 5 years
+  - 7 years
 - question: Pol Pot was the former dictator of which country?
   answer: Cambodia
   tags:
@@ -132,16 +187,31 @@
   tags:
   - history
   - easy
+  options:
+  - Marie Antoinette
+  - Czar Nicholas II
+  - Elizabeth I
+  - Henry VIII
 - question: In what year did the Wall Street Crash take place?
   answer: "1929"
   tags:
   - history
   - easy
+  options:
+  - "1929"
+  - "1932"
+  - "1930"
+  - "1925"
 - question: Who was the first American in space?
   answer: Alan Shephard
   tags:
   - history
   - easy
+  options:
+  - Alan Shephard
+  - Neil Armstrong
+  - John Glenn
+  - Jim Lovell
 - question: What country joined the EU in 2013?
   answer: Croatia
   tags:
@@ -152,6 +222,11 @@
   tags:
   - history
   - easy
+  options:
+  - Spanish Civil War
+  - World War I
+  - World War II
+  - Russian Civil War
 - question: Which game was the Game of the Year in 2018?
   answer: God of War
   tags:
@@ -162,18 +237,33 @@
   tags:
   - history
   - easy
+  options:
+  - Buffalo Bill
+  - Billy the Kid
+  - Wild Bill Hickok
+  - Pawnee Bill
 - question: In 1939, Britain and France declared war on Germany after it invaded which
     country?
   answer: Poland
   tags:
   - history
   - easy
+  options:
+  - Poland
+  - Czechoslovakia
+  - Austria
+  - Hungary
 - question: In 1720, England was in massive debt and became involved in the South
     Sea Bubble. Who was the main mastermind behind it?
   answer: John Blunt
   tags:
   - history
   - easy
+  options:
+  - John Blunt
+  - Daniel Defoe
+  - Robert Harley
+  - John Churchill
 - question: In which country was the Statue of Liberty built and exported to the United
     States of America?
   answer: France
@@ -186,21 +276,41 @@
   tags:
   - history
   - easy
+  options:
+  - Silk Road
+  - Spice Road
+  - Clay Road
+  - Salt Road
 - question: What was the official German currency until 2002?
   answer: Mark
   tags:
   - history
   - easy
+  options:
+  - Mark
+  - Frank
+  - Pound sterling
+  - Reichtoken
 - question: In which year did the Invasion of Kuwait by Iraq occur?
   answer: "1990"
   tags:
   - history
   - easy
+  options:
+  - "1990"
+  - "1992"
+  - "1988"
+  - "1986"
 - question: Who was the first ruler of Haiti after the country had gained its independence?
   answer: Jean-Jacques Dessalines
   tags:
   - history
   - easy
+  options:
+  - Jean-Jacques Dessalines
+  - Toussaint Louverture
+  - Henri Christophe
+  - Alexandre Petion
 - question: What was Manfred von Richthofen's nickname?
   answer: The Red Baron
   tags:
@@ -211,16 +321,31 @@
   tags:
   - history
   - easy
+  options:
+  - Erwin Rommel
+  - Ernst Busch
+  - Wolfram Freiherr von Richthofen
+  - Wilhelm List
 - question: Abolitionist John Brown raided the arsenal in which Virginia Town?
   answer: Harper's Ferry
   tags:
   - history
   - easy
+  options:
+  - Harper's Ferry
+  - Richmond
+  - Harrisonburg
+  - Martinsburg
 - question: Which country was Josef Stalin born in?
   answer: Georgia
   tags:
   - history
   - easy
+  options:
+  - Georgia
+  - Russia
+  - Germany
+  - Poland
 - question: The Thirty Years War ended with which treaty?
   answer: Peace of Westphalia
   tags:
@@ -231,21 +356,41 @@
   tags:
   - history
   - medium
+  options:
+  - Descartes
+  - Plato
+  - Aristotle
+  - Shakespeare
 - question: The creator of the Enigma Cypher and Machine was of what nationality?
   answer: German
   tags:
   - history
   - medium
+  options:
+  - German
+  - American
+  - British
+  - Polish
 - question: When was the People's Republic of China founded?
   answer: October 1, 1949
   tags:
   - history
   - medium
+  options:
+  - October 1, 1949
+  - April 3, 1947
+  - May 7, 1945
+  - December 6, 1950
 - question: Which dictator killed the most people?
   answer: Mao Zedong
   tags:
   - history
   - medium
+  options:
+  - Mao Zedong
+  - Joseph Stalin
+  - Adolf Hitler
+  - Kim Il Sung
 - question: When was Napoleon Bonaparte crowned emperor of the French?
   answer: December 2nd 1804
   tags:
@@ -256,12 +401,22 @@
   tags:
   - history
   - medium
+  options:
+  - Jimmy Carter
+  - Ronald Reagan
+  - Lydon B. Johnson
+  - Gerald Ford
 - question: When did the United States formally declare war on Japan, entering World
     War II?
   answer: December 8, 1941
   tags:
   - history
   - medium
+  options:
+  - December 8, 1941
+  - June 6, 1944
+  - June 22, 1941
+  - September 1, 1939
 - question: Who was the only US President to be elected four times?
   answer: Franklin Roosevelt
   tags:
@@ -284,6 +439,11 @@
   tags:
   - history
   - medium
+  options:
+  - Agent Orange
+  - Phosgene
+  - Mustard Gas
+  - Hydrogen Cyanide
 - question: Which Las Vegas casino was originally constructed and operated by mobster
     Bugsy Siegel?
   answer: The Flamingo
@@ -300,6 +460,11 @@
   tags:
   - history
   - medium
+  options:
+  - "1453"
+  - "1435"
+  - "1454"
+  - "1440"
 - question: What disease crippled President Franklin D. Roosevelt and led him to help
     the nation find a cure?
   answer: Polio
@@ -322,18 +487,33 @@
   tags:
   - history
   - medium
+  options:
+  - The Mayans
+  - The Incas
+  - The Aztecs
+  - The Navajos
 - question: According to scholarly estimates, what percentage of the world population
     at the time died due to Tamerlane's conquests?
   answer: 5%
   tags:
   - history
   - medium
+  options:
+  - 5%
+  - 1%
+  - 3%
+  - <1%
 - question: On which aircraft carrier did the Doolitte Raid launch from on April 18,
     1942 during World War II?
   answer: USS Hornet
   tags:
   - history
   - medium
+  options:
+  - USS Hornet
+  - USS Enterprise
+  - USS Lexington
+  - USS Saratoga
 - question: Joseph Stalin had a criminal past doing what?
   answer: Robbing Trains
   tags:
@@ -355,11 +535,21 @@
   tags:
   - history
   - medium
+  options:
+  - Josip Broz Tito
+  - Karadjordje Petrovic
+  - Milos Obilic
+  - Aleskandar Petrovic
 - question: What year were the Marian Reforms instituted in the Roman Republic?
   answer: 107 BCE
   tags:
   - history
   - medium
+  options:
+  - 107 BCE
+  - 42 BCE
+  - 264 BCE
+  - 102 CE
 - question: Which country had an "Orange Revolution" between 2004 and 2005?
   answer: Ukraine
   tags:
@@ -370,16 +560,31 @@
   tags:
   - history
   - medium
+  options:
+  - Carthaginian general
+  - British serial killer
+  - French explorer
+  - Greek philosopher
 - question: What historical event was Tchaikovsky's 1812 Overture referencing?
   answer: The Napoleonic Wars
   tags:
   - history
   - medium
+  options:
+  - The Napoleonic Wars
+  - The American War of 1812
+  - The Russian Revolution
+  - The Charge of the Light Brigade (Crimean War)
 - question: How many years did the Hundred Years' War last?
   answer: "116"
   tags:
   - history
   - medium
+  options:
+  - "116"
+  - "100"
+  - "90"
+  - "101"
 - question: Who was the first President of the People's Republic of China?
   answer: Mao Zedong
   tags:
@@ -390,6 +595,11 @@
   tags:
   - history
   - medium
+  options:
+  - May 9th, 1945
+  - September 2nd, 1945
+  - August 9th, 1945
+  - December 11th, 1945
 - question: What year did Australia become a federation?
   answer: "1901"
   tags:
@@ -416,6 +626,11 @@
   tags:
   - history
   - medium
+  options:
+  - Soviet Union
+  - Italy
+  - Germany
+  - Japan
 - question: Who led France during the "Reign of Terror" ?
   answer: Maximilien Robespierre
   tags:
@@ -427,14 +642,431 @@
   tags:
   - history
   - medium
+  options:
+  - At the theatre
+  - On a boat
+  - On his horse
+  - In bed
 - question: What is the name of the US Navy spy ship which was attacked and captured
     by North Korean forces in 1968?
   answer: USS Pueblo
   tags:
   - history
   - medium
+  options:
+  - USS Pueblo
+  - USS North Carolina
+  - USS Constitution
+  - USS Indianapolis
 - question: What year did the Vietnam War end?
   answer: "1975"
   tags:
   - history
   - medium
+  options:
+  - "1975"
+  - "1978"
+  - "1967"
+  - "1969"
+- question: How old was Adolf Hitler when he died?
+  answer: "56"
+  tags:
+  - history
+  - easy
+  options:
+  - "56"
+  - "43"
+  - "65"
+  - "47"
+- question: The RMS Titanic sunk during her maiden voyage from Southampton, England
+    to which American city?
+  answer: New York City
+  tags:
+  - history
+  - easy
+  options:
+  - New York City
+  - Boston
+  - Philadelphia
+  - Washington
+- question: According to legend, the ancient Greeks constructed a huge wooden model
+    of which animal to gain entrance to Troy?
+  answer: Horse
+  tags:
+  - history
+  - easy
+  options:
+  - Horse
+  - Goat
+  - Elephant
+  - Wolf
+- question: Which South American country fought Great Britain over the Falkland Islands
+    in 1982?
+  answer: Argentina
+  tags:
+  - history
+  - easy
+  options:
+  - Argentina
+  - Brazil
+  - Chile
+  - Venezuela
+- question: What year did World War II end?
+  answer: "1945"
+  tags:
+  - history
+  - easy
+  options:
+  - "1945"
+  - "1943"
+  - "1947"
+  - "1950"
+- question: In what year did the Great Northern War, between Russia and Sweden, end?
+  answer: "1721"
+  tags:
+  - history
+  - easy
+  options:
+  - "1721"
+  - "1726"
+  - "1727"
+  - "1724"
+- question: 'The original Roman alphabet lacked the following letters EXCEPT:'
+  answer: X
+  tags:
+  - history
+  - easy
+  options:
+  - X
+  - W
+  - U
+  - J
+- question: What year did World War I begin?
+  answer: "1914"
+  tags:
+  - history
+  - easy
+  options:
+  - "1914"
+  - "1905"
+  - "1919"
+  - "1925"
+- question: When is the Ides of March?
+  answer: March 15
+  tags:
+  - history
+  - easy
+  options:
+  - March 15
+  - March 14
+  - March 31
+  - March 1
+- question: In which year was Nelson Mandela released from prison
+  answer: "1990"
+  tags:
+  - history
+  - easy
+  options:
+  - "1990"
+  - "1994"
+  - "1992"
+  - "1980"
+- question: The Ottoman Empire was dissolved after their loss in which war?
+  answer: World War I
+  tags:
+  - history
+  - easy
+  options:
+  - World War I
+  - Crimean War
+  - Serbian Revolution
+  - Second Balkan War
+- question: When was Google founded?
+  answer: September 4, 1998
+  tags:
+  - history
+  - easy
+  options:
+  - September 4, 1998
+  - October 9, 1997
+  - December 12, 1989
+  - Feburary 7th, 2000
+- question: A collection of Sanskrit hymns and verses known as the Vedas are sacred
+    texts in what religion?
+  answer: Hinduism
+  tags:
+  - history
+  - easy
+  options:
+  - Hinduism
+  - Judaism
+  - Islam
+  - Buddhism
+- question: Which modern country is known as "The Graveyard of Empires"?
+  answer: Afghanistan
+  tags:
+  - history
+  - easy
+  options:
+  - Afghanistan
+  - China
+  - Iraq
+  - Russia
+- question: Where did first known lesbian rights organization in the United States,
+    Daughters of Bilitis, start?
+  answer: San Francisco
+  tags:
+  - history
+  - easy
+  options:
+  - San Francisco
+  - New York
+  - Chicago
+  - Los Angeles
+- question: Which famous military commander marched an army, which included war elephants,
+    over the Alps during the Second Punic War?
+  answer: Hannibal
+  tags:
+  - history
+  - easy
+  options:
+  - Hannibal
+  - Garmanicus
+  - Alexander the Great
+  - Tiberius
+- question: When did the Battle of the Somme begin?
+  answer: July 1st, 1916
+  tags:
+  - history
+  - easy
+  options:
+  - July 1st, 1916
+  - August 1st, 1916
+  - July 2nd, 1916
+  - June 30th, 1916
+- question: What year did the Boxing Day earthquake & tsunami occur in the Indian
+    Ocean?
+  answer: "2004"
+  tags:
+  - history
+  - medium
+  options:
+  - "2004"
+  - "2006"
+  - "2008"
+  - "2002"
+- question: In what dialogue did Socrates defend himself to the court of Athens?
+  answer: The Apology
+  tags:
+  - history
+  - medium
+  options:
+  - The Apology
+  - The Euthyphro
+  - The Laws
+  - The Republic
+- question: The Tsar Bomba, the most powerful nuclear bomb ever tested, had a yield
+    of 50 megatons but theoretically had a maximum yield of how much?
+  answer: 100 Megatons
+  tags:
+  - history
+  - medium
+  options:
+  - 100 Megatons
+  - 200 Megatons
+  - 75 Megatons
+  - 150 Megatons
+- question: What year did Skoal, a smokeless Tobacco company, release their first
+    line of Pouches, known as "Skoal Bandits"?
+  answer: "1983"
+  tags:
+  - history
+  - medium
+  options:
+  - "1983"
+  - "1934"
+  - "1984"
+  - "1822"
+- question: What number does the Roman numeral "D" stand for?
+  answer: "500"
+  tags:
+  - history
+  - medium
+  options:
+  - "500"
+  - "100"
+  - "1000"
+  - "50"
+- question: The minigun was designed in 1960 by which manufacturer.
+  answer: General Electric
+  tags:
+  - history
+  - medium
+  options:
+  - General Electric
+  - Colt Firearms
+  - Heckler & Koch
+  - Sig Sauer
+- question: Who was the first explorer to sail to North America?
+  answer: Leif Erikson
+  tags:
+  - history
+  - medium
+  options:
+  - Leif Erikson
+  - Christopher Columbus
+  - Amerigo Vespucci
+  - Ferdinand Magellan
+- question: In what year did Texas secede from Mexico?
+  answer: "1836"
+  tags:
+  - history
+  - medium
+  options:
+  - "1836"
+  - "1838"
+  - "1845"
+  - "1844"
+- question: Adolf Hitler was born on which date?
+  answer: April 20, 1889
+  tags:
+  - history
+  - medium
+  options:
+  - April 20, 1889
+  - June 12, 1889
+  - February 6, 1889
+  - April 16, 1889
+- question: Who tutored Alexander the Great?
+  answer: Aristotle
+  tags:
+  - history
+  - medium
+  options:
+  - Aristotle
+  - Socrates
+  - Plato
+  - King Philip
+- question: In what year did the North American Video Game Crash occur?
+  answer: "1983"
+  tags:
+  - history
+  - medium
+  options:
+  - "1983"
+  - "1982"
+  - "1993"
+  - "1970"
+- question: Against which country did the Dutch Republic fight the Eighty Years' War?
+  answer: Spain
+  tags:
+  - history
+  - medium
+  options:
+  - Spain
+  - France
+  - England
+  - Portugal
+- question: The crown of the Empire State Building was originally built for what purpose?
+  answer: Airship Dock
+  tags:
+  - history
+  - medium
+  options:
+  - Airship Dock
+  - Lightning Rod
+  - Antennae
+  - Flag Pole
+- question: What was the unofficial name for Germany between 1919 and 1933?
+  answer: Weimar Republic
+  tags:
+  - history
+  - medium
+  options:
+  - Weimar Republic
+  - German Democratic Republic
+  - Federal Republic of Germany
+  - Oesterreich
+- question: What Russian automatic gas-operated assault rifle was developed in the
+    Soviet Union in 1947, and is still popularly used today?
+  answer: AK-47
+  tags:
+  - history
+  - medium
+  options:
+  - AK-47
+  - RPK
+  - M16
+  - MG 42
+- question: The Battle of the Somme in World War I took place in which country?
+  answer: France
+  tags:
+  - history
+  - medium
+  options:
+  - France
+  - Germany
+  - Italy
+  - Austria
+- question: Who was the leader of Sweden in the Great Northern War?
+  answer: Charles XII
+  tags:
+  - history
+  - medium
+  options:
+  - Charles XII
+  - Per Albin Hansson
+  - Peter the Great
+  - Gustavus Adolphus
+- question: What was the name of the African-American cultural explosion centered
+    in upper Manhattan during the 1920s and 1930s?
+  answer: Harlem Renaissance
+  tags:
+  - history
+  - medium
+  options:
+  - Harlem Renaissance
+  - Inwood Renaissance
+  - Bed-Stuy Renaissance
+  - Upper East Renaissance
+- question: The United States Army Air Corps became the United States Air Force on
+    what date?
+  answer: September 18, 1947
+  tags:
+  - history
+  - medium
+  options:
+  - September 18, 1947
+  - December 14, 1946
+  - October 27, 1945
+  - November 08, 1944
+- question: When was the United States National Security Agency established?
+  answer: November 4, 1952
+  tags:
+  - history
+  - medium
+  options:
+  - November 4, 1952
+  - July 26, 1908
+  - July 1, 1973
+  - November 25, 2002
+- question: When did the British hand-over sovereignty of Hong Kong back to China?
+  answer: "1997"
+  tags:
+  - history
+  - medium
+  options:
+  - "1997"
+  - "1999"
+  - "1841"
+  - "1900"
+- question: When did Jamaica receive its independence from England?
+  answer: "1962"
+  tags:
+  - history
+  - medium
+  options:
+  - "1962"
+  - "1492"
+  - "1963"
+  - "1987"

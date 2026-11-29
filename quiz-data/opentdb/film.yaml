@@ -6,6 +6,11 @@
   tags:
   - film
   - easy
+  options:
+  - Steven Spielberg
+  - Stanley Kubrick
+  - James Cameron
+  - Tim Burton
 - question: In the movie "Spaceballs", what are the Spaceballs attempting to steal
     from Planet Druidia?
   answer: Air
@@ -17,12 +22,22 @@
   tags:
   - film
   - easy
+  options:
+  - The Sixth Sense
+  - The Fifth Element
+  - Die Hard
+  - Armageddon
 - question: Who is the main antagonist of Christopher Nolan's 2012 film "The Dark
     Knight Rises"?
   answer: Bane
   tags:
   - film
   - easy
+  options:
+  - Bane
+  - The Joker
+  - CIA
+  - The Riddler
 - question: In the 1951 movie "The Day The Earth Stood Still" which US city did the
     alien spaceship land in?
   answer: Washington D.C.
@@ -34,6 +49,11 @@
   tags:
   - film
   - easy
+  options:
+  - Marty McFly
+  - Emmett "Doc" Brown
+  - Biff Tannen
+  - George McFly
 - question: What was the first feature-length computer-animated movie?
   answer: Toy Story
   tags:
@@ -44,17 +64,32 @@
   tags:
   - film
   - easy
+  options:
+  - Tommy Lee Jones
+  - Harrison Ford
+  - Harvey Keitel
+  - Martin Landau
 - question: 7-Eleven stores were temporarily converted into Kwik E-marts to promote
     the release of what movie?
   answer: The Simpsons Movie
   tags:
   - film
   - easy
+  options:
+  - The Simpsons Movie
+  - Spider-Man 3
+  - Shrek the Third
+  - Ratatouille
 - question: Who played the female lead in the 1933 film "King Kong"?
   answer: Fay Wray
   tags:
   - film
   - easy
+  options:
+  - Fay Wray
+  - Jean Harlow
+  - Vivien Leigh
+  - Mae West
 - question: What historical time period was the center of the Assassin’s Creed movie
     (2016)?
   answer: Spanish Inquisition
@@ -67,17 +102,32 @@
   tags:
   - film
   - easy
+  options:
+  - Dysentery
+  - Anemia
+  - Constipation
+  - Acid Reflux
 - question: In "Jurassic World", what is the name of the dinosaur that is a genetic
     hybrid?
   answer: Indominus Rex
   tags:
   - film
   - easy
+  options:
+  - Indominus Rex
+  - Mosasaurus
+  - Pteranodon
+  - Tyrannosaurus Rex
 - question: This movie contains the quote, "I feel the need ... the need for speed!"
   answer: Top Gun
   tags:
   - film
   - easy
+  options:
+  - Top Gun
+  - Days of Thunder
+  - The Color of Money
+  - Cocktail
 - question: Who plays Jack Burton in the movie "Big Trouble in Little China?"
   answer: Kurt Russell
   tags:
@@ -93,11 +143,21 @@
   tags:
   - film
   - easy
+  options:
+  - Harrison Ford
+  - Peter Cushing
+  - Mark Hamill
+  - Alec Guinness
 - question: What was the first James Bond film?
   answer: Dr. No
   tags:
   - film
   - easy
+  options:
+  - Dr. No
+  - Goldfinger
+  - From Russia With Love
+  - Thunderball
 - question: This movie contains the quote, "Nobody puts Baby in a corner."
   answer: Dirty Dancing
   tags:
@@ -109,6 +169,11 @@
   tags:
   - film
   - easy
+  options:
+  - Wilson
+  - Friday
+  - Jones
+  - Billy
 - question: Who directed the Kill Bill movies?
   answer: Quentin Tarantino
   tags:
@@ -134,6 +199,11 @@
   tags:
   - film
   - easy
+  options:
+  - Uma Thurman
+  - Kathy Griffin
+  - Pam Grier
+  - Bridget Fonda
 - question: 'In the Lord of the Rings: The Two Towers, where are the party of orcs
     taking the hobbits?'
   answer: Isengard
@@ -156,21 +226,41 @@
   tags:
   - film
   - easy
+  options:
+  - Replicants
+  - Cylons
+  - Synthetics
+  - Skinjobs
 - question: Who is frozen at the end of the movie "Goldeneye"?
   answer: Boris Grishenko
   tags:
   - film
   - easy
+  options:
+  - Boris Grishenko
+  - James Bond
+  - Natalya Simonova
+  - Alec Travelyan
 - question: Who starred as Bruce Wayne and Batman in Tim Burton's 1989 movie "Batman"?
   answer: Michael Keaton
   tags:
   - film
   - easy
+  options:
+  - Michael Keaton
+  - George Clooney
+  - Val Kilmer
+  - Adam West
 - question: Who directed the movies "Pulp Fiction", "Reservoir Dogs" and "Django Unchained"?
   answer: Quentin Tarantino
   tags:
   - film
   - easy
+  options:
+  - Quentin Tarantino
+  - Martin Scorcese
+  - Steven Spielberg
+  - James Cameron
 - question: Which actor plays Obi-Wan Kenobi in Star Wars Episodes I-III?
   answer: Ewan McGregor
   tags:
@@ -202,6 +292,11 @@
   tags:
   - film
   - easy
+  options:
+  - Labrador Retriever
+  - Golden Retriever
+  - Dalmatian
+  - Shiba Inu
 - question: Which film has been critically regarded as the best film of all time?
   answer: Citizen Kane
   tags:
@@ -236,6 +331,11 @@
   tags:
   - film
   - medium
+  options:
+  - 1.2 billion USD
+  - 640 million USD
+  - 456 million USD
+  - 392 million USD
 - question: What is the name of the first "Star Wars" film by release order?
   answer: A New Hope
   tags:
@@ -246,12 +346,22 @@
   tags:
   - film
   - medium
+  options:
+  - Pamela
+  - Mary
+  - Christine
+  - Angeline
 - question: In the 1971 film "Willy Wonka & the Chocolate Factory", who played Willy
     Wonka?
   answer: Gene Wilder
   tags:
   - film
   - medium
+  options:
+  - Gene Wilder
+  - Shia LeBouf
+  - Peter Ostrum
+  - Johnny Depp
 - question: Who played Sgt. Gordon Elias in 'Platoon' (1986)?
   answer: Willem Dafoe
   tags:
@@ -268,22 +378,42 @@
   tags:
   - film
   - medium
+  options:
+  - Saruman
+  - Lady Galadriel
+  - Gandalf
+  - Elrond
 - question: What does TIE stand for in reference to the TIE Fighter in "Star Wars"?
   answer: Twin Ion Engine
   tags:
   - film
   - medium
+  options:
+  - Twin Ion Engine
+  - Twin Iron Engine
+  - Twin Intercepter Engine
+  - Twin Inception Engine
 - question: In what year was the movie "Police Academy" released?
   answer: "1984"
   tags:
   - film
   - medium
+  options:
+  - "1984"
+  - "1986"
+  - "1985"
+  - "1983"
 - question: What American actor directed and co-starred alongside Emily Blunt in 2018's
     horror film "A Quiet Place"?
   answer: John Krasinski
   tags:
   - film
   - medium
+  options:
+  - John Krasinski
+  - Keanu Reeves
+  - Willem Dafoe
+  - Josh Brolin
 - question: In what year was the first Transformers movie released?
   answer: "1986"
   tags:
@@ -312,6 +442,11 @@
   tags:
   - film
   - medium
+  options:
+  - Sierra Leone
+  - Liberia
+  - Burkina Faso
+  - Central African Republic
 - question: In which 1955 film does Frank Sinatra play Nathan Detroit?
   answer: Guys and Dolls
   tags:
@@ -322,6 +457,11 @@
   tags:
   - film
   - medium
+  options:
+  - San Francisco
+  - Los Angeles
+  - Sacramento
+  - San Jose
 - question: 'Which musical artist had a prominent role in the 2017 film "Kingsman:
     The Golden Circle"?'
   answer: Elton John
@@ -333,6 +473,11 @@
   tags:
   - film
   - medium
+  options:
+  - Leonard Nimoy
+  - William Shatner
+  - George Takei
+  - James Doohan
 - question: Which director directed the movie "Pan's Labyrinth"?
   answer: Guillermo Del Toro
   tags:
@@ -344,11 +489,21 @@
   tags:
   - film
   - medium
+  options:
+  - Isla Sorna
+  - Isla Nublar
+  - Isla Pena
+  - Isla Muerta
 - question: In the 2014 film "Birdman", what is the primary instrument in the score?
   answer: Drums
   tags:
   - film
   - medium
+  options:
+  - Drums
+  - Saxophone
+  - Violin
+  - Actual Live Birds Singing
 - question: After India, which country produces the second most movies per year?
   answer: Nigeria
   tags:
@@ -365,18 +520,33 @@
   tags:
   - film
   - medium
+  options:
+  - Max Payne
+  - Alan Wake
+  - Hitman
+  - God Of War
 - question: Which actor plays the role of the main antagonist in the 2011 movie "Tower
     Heist?"
   answer: Alan Alda
   tags:
   - film
   - medium
+  options:
+  - Alan Alda
+  - Eddie Murphy
+  - Alec Baldwin
+  - Kevin Nealon
 - question: 'Which actor plays the character "Tommy Jarvis" in "Friday the 13th: The
     Final Chapter" (1984)?'
   answer: Corey Feldman
   tags:
   - film
   - medium
+  options:
+  - Corey Feldman
+  - Macaulay Culkin
+  - Mel Gibson
+  - Mark Hamill
 - question: In which movie does Robin Williams' character have to disguise themselves
     into a woman?
   answer: Mrs. Doubtfire
@@ -416,6 +586,11 @@
   tags:
   - film
   - medium
+  options:
+  - Louis Theroux
+  - Errol Morris
+  - Joe Berlinger
+  - Adam Curtis
 - question: In the movie "Back to the Future," what speed does Doc Brown's DeLorean
     need to reach in order to travel through time?
   answer: 88 mph
@@ -428,11 +603,21 @@
   tags:
   - film
   - medium
+  options:
+  - Human Torch
+  - Cyclops
+  - Iceman
+  - Daredevil
 - question: In Mulan (1998), who is the leader of the Huns?
   answer: Shan Yu
   tags:
   - film
   - medium
+  options:
+  - Shan Yu
+  - Chien-Po
+  - Li Shang
+  - Fa Zhou
 - question: In what movie does Eddie Murphy swap identities with Dan Aykroyd?
   answer: Trading Places
   tags:
@@ -443,8 +628,476 @@
   tags:
   - film
   - medium
+  options:
+  - Aphie
+  - Flik
+  - Hopper
+  - Dot
 - question: In the 2010 Nightmare on Elm Street reboot, who played Freddy Kruger?
   answer: Jackie Earle Haley
   tags:
   - film
   - medium
+- question: Daniel Radcliffe became a global star in the film industry due to his
+    performance in which film franchise?
+  answer: Harry Potter
+  tags:
+  - film
+  - easy
+  options:
+  - Harry Potter
+  - Ted
+  - Spy Kids
+  - Pirates of the Caribbean
+- question: 'In Avengers: Infinity War, where was the Soul Stone located?'
+  answer: Vormir
+  tags:
+  - film
+  - easy
+  options:
+  - Vormir
+  - Xandar
+  - Knowhere
+  - Asgard
+- question: What was the title of the first Bond movie, released in 1962?
+  answer: Dr. No
+  tags:
+  - film
+  - easy
+  options:
+  - Dr. No
+  - From Russia with Love
+  - Goldfinger
+  - Thunderball
+- question: Who plays Alice in the Resident Evil movies?
+  answer: Milla Jovovich
+  tags:
+  - film
+  - easy
+  options:
+  - Milla Jovovich
+  - Madison Derpe
+  - Milla Johnson
+  - Kim Demp
+- question: Max Schreck, a famous German silent film actor, plays a famous monster
+    in which 1922 film?
+  answer: Nosferatu
+  tags:
+  - film
+  - easy
+  options:
+  - Nosferatu
+  - Frankenstein
+  - The Headless Horseman
+  - Häxan
+- question: Which year was the first official Youtube Rewind released?
+  answer: "2010"
+  tags:
+  - film
+  - easy
+  options:
+  - "2010"
+  - "2012"
+  - "2011"
+  - "2013"
+- question: Which James Bond film had the theme song written and performed by English
+    singer-songwriter Adele?
+  answer: Skyfall
+  tags:
+  - film
+  - easy
+  options:
+  - Skyfall
+  - Casino Royale
+  - Quantum Solace
+  - Spectre
+- question: What superhero has been played in film by actors Michael Keaton, Val Kilmer,
+    George Clooney and Christian Bale?
+  answer: Batman
+  tags:
+  - film
+  - easy
+  options:
+  - Batman
+  - Superman
+  - Iron Man
+  - Spiderman
+- question: In "Mean Girls", who has breasts that tell when it's raining?
+  answer: Karen Smith
+  tags:
+  - film
+  - easy
+  options:
+  - Karen Smith
+  - Gretchen Weiners
+  - Janice Ian
+  - Cady Heron
+- question: The 2016 Disney animated film 'Moana' is based on which culture?
+  answer: Polynesian
+  tags:
+  - film
+  - easy
+  options:
+  - Polynesian
+  - Native American
+  - Japanese
+  - Nordic
+- question: What was Dorothy's surname in 'The Wizard Of Oz'?
+  answer: Gale
+  tags:
+  - film
+  - easy
+  options:
+  - Gale
+  - Perkins
+  - Day
+  - Parker
+- question: The 2002 film "28 Days Later" is mainly set in which European country?
+  answer: United Kingdom
+  tags:
+  - film
+  - easy
+  options:
+  - United Kingdom
+  - France
+  - Italy
+  - Germany
+- question: In the 1986 film "The Wraith", what concept car is used for the Turbo
+    Interceptor?
+  answer: Dodge M4S
+  tags:
+  - film
+  - easy
+  options:
+  - Dodge M4S
+  - Pontiac Banshee
+  - General Motors Firebird
+  - Dodge Copperhead
+- question: In which film does Humphrey Bogart say the famous line, "Here's looking
+    at you, kid"?
+  answer: Casablanca
+  tags:
+  - film
+  - easy
+  options:
+  - Casablanca
+  - The Maltese Falcon
+  - The Treasure of the Sierra Madre
+  - Citizen Kane
+- question: In the Super Mario Bros. Movie (2023), who plays Toad?
+  answer: Keegan-Michael Key
+  tags:
+  - film
+  - easy
+  options:
+  - Keegan-Michael Key
+  - Seth Rogan
+  - Charlie Day
+  - Jack Black
+- question: Who is the protagonist of the 2002 film "Kung Pow! Enter the Fist"?
+  answer: Chosen One
+  tags:
+  - film
+  - easy
+  options:
+  - Chosen One
+  - Dragon King
+  - Iron Monkey
+  - Master Tang
+- question: Where does the original Friday The 13th movie take place?
+  answer: Camp Crystal Lake
+  tags:
+  - film
+  - easy
+  options:
+  - Camp Crystal Lake
+  - Packanack
+  - Higgins Haven
+  - Camp Forest Green
+- question: At the end of the 2001 film "Rat Race", whose concert do the contestants
+    crash?
+  answer: Smash Mouth
+  tags:
+  - film
+  - easy
+  options:
+  - Smash Mouth
+  - Bowling for Soup
+  - Sum 41
+  - Linkin Park
+- question: Who in Pulp Fiction says "No, they got the metric system there, they wouldn't
+    know what the f*** a Quarter Pounder is."
+  answer: Vincent Vega
+  tags:
+  - film
+  - easy
+  options:
+  - Vincent Vega
+  - Jules Winnfield
+  - Jimmie Dimmick
+  - Butch Coolidge
+- question: This movie contains the quote, "Houston, we have a problem."
+  answer: Apollo 13
+  tags:
+  - film
+  - easy
+  options:
+  - Apollo 13
+  - The Right Stuff
+  - Capricorn One
+  - Marooned
+- question: Peter Jackson's film series "The Lord of the Rings" was shot entirely
+    in which country?
+  answer: New Zealand
+  tags:
+  - film
+  - medium
+  options:
+  - New Zealand
+  - Scotland
+  - Canada
+  - Iceland
+- question: Velma Kelly and Roxie Hart are the protagonists of which Oscar winning
+    movie?
+  answer: Chicago
+  tags:
+  - film
+  - medium
+  options:
+  - Chicago
+  - Dreamgirls
+  - Cabaret
+  - All That Jazz
+- question: What was another suggested name for, the 1985 film, Back to the Future?
+  answer: Spaceman From Pluto
+  tags:
+  - film
+  - medium
+  options:
+  - Spaceman From Pluto
+  - Hill Valley Time Travelers
+  - The Time Travelers
+  - The Lucky Man
+- question: Which animated film did Steven Lisberger direct in 1980 before going on
+    to direct Tron?
+  answer: Animalympics
+  tags:
+  - film
+  - medium
+  options:
+  - Animalympics
+  - The Fox and the Hound
+  - The Black Cauldron
+  - The Great Mouse Detecive
+- question: What film did James Cameron's Avatar dethrone as the highest-grossing
+    film ever?
+  answer: Titanic
+  tags:
+  - film
+  - medium
+  options:
+  - Titanic
+  - Star Wars
+  - Gone with the Wind
+  - Jaws
+- question: What is the birth name of Michael Keaton?
+  answer: Michael Douglas
+  tags:
+  - film
+  - medium
+  options:
+  - Michael Douglas
+  - Michael Fox
+  - Michael Richards
+  - Michael Kane
+- question: Brendan Fraser starred in the following movies, except which one?
+  answer: Titanic
+  tags:
+  - film
+  - medium
+  options:
+  - Titanic
+  - Monkeybone
+  - Encino Man
+  - Mrs. Winterbourne
+- question: Which 90's comedy cult classic features cameos appearances from Meat Loaf,
+    Alice Cooper and Chris Farley?
+  answer: Wayne's World
+  tags:
+  - film
+  - medium
+  options:
+  - Wayne's World
+  - Bill & Ted's Excellent Adventure
+  - Dumb and Dumber
+  - 'Austin Powers: International Man of Mystery'
+- question: This trope refers to minor characters that are killed off to show how
+    a monster works.
+  answer: Red Shirt
+  tags:
+  - film
+  - medium
+  options:
+  - Red Shirt
+  - Minions
+  - Expendables
+  - Cannon Fodder
+- question: According to the Star Wars lore, what is Han Solo's home planet?
+  answer: Corellia
+  tags:
+  - film
+  - medium
+  options:
+  - Corellia
+  - Tatooine
+  - Naboo
+  - Coruscant
+- question: Which actor and martial artist starred as Colonel Guile in the 1994 action
+    film adaptation of Street Fighter?
+  answer: Jean-Claude Van Damme
+  tags:
+  - film
+  - medium
+  options:
+  - Jean-Claude Van Damme
+  - Chuck Norris
+  - Steven Seagal
+  - Scott Adkins
+- question: What is the name of James Dean's character in the 1955 movie "Rebel Without
+    a Cause"?
+  answer: Jim Stark
+  tags:
+  - film
+  - medium
+  options:
+  - Jim Stark
+  - Ned Stark
+  - Jim Kane
+  - Frank Stark
+- question: The 1939 movie "The Wizard of Oz" contained a horse that changed color,
+    what material did they use to achieve this effect?
+  answer: Gelatin
+  tags:
+  - film
+  - medium
+  options:
+  - Gelatin
+  - Dye
+  - Paint
+  - CGI Effect
+- question: What was Marilyn Monroe`s character's first name in the film "Some Like
+    It Hot"?
+  answer: Sugar
+  tags:
+  - film
+  - medium
+  options:
+  - Sugar
+  - Honey
+  - Caramel
+  - Candy
+- question: What is the name of the character Nicolas Cage plays in the movie "National
+    Treasure?"
+  answer: Benjamin Franklin Gates
+  tags:
+  - film
+  - medium
+  options:
+  - Benjamin Franklin Gates
+  - Thomas Jefferson Walker
+  - George Washington Swanson
+  - John Quincy Beckett
+- question: What type of cheese, loved by Wallace and Gromit, had it's sale prices
+    rise after their successful short films?
+  answer: Wensleydale
+  tags:
+  - film
+  - medium
+  options:
+  - Wensleydale
+  - Cheddar
+  - Moon Cheese
+  - Edam
+- question: Who voices the main character Blu in the 2011 animated film "Rio"?
+  answer: Jesse Eisenberg
+  tags:
+  - film
+  - medium
+  options:
+  - Jesse Eisenberg
+  - Michael Cera
+  - Jonah Hill
+  - Zach Galifianakis
+- question: What mutated animals act as monsters in the movie 'Night of the Lepus'?
+  answer: Rabbits
+  tags:
+  - film
+  - medium
+  options:
+  - Rabbits
+  - Dogs
+  - Rats
+  - Bats
+- question: Who played Batman in the 1997 film "Batman and Robin"?
+  answer: George Clooney
+  tags:
+  - film
+  - medium
+  options:
+  - George Clooney
+  - Michael Keaton
+  - Val Kilmer
+  - Christian Bale
+- question: What year did the movie "Napoleon Dynamite" come out?
+  answer: "2004"
+  tags:
+  - film
+  - medium
+  options:
+  - "2004"
+  - "2002"
+  - "2003"
+  - "2005"
+- question: 'Who provided a majority of the songs and lyrics for "Spirit: Stallion
+    of the Cimarron"?'
+  answer: Bryan Adams
+  tags:
+  - film
+  - medium
+  options:
+  - Bryan Adams
+  - Smash Mouth
+  - Oasis
+  - Air Supply
+- question: Who is revealed to be the villain at the end of the first live action
+    Scooby Doo movie?
+  answer: Scrappy Doo
+  tags:
+  - film
+  - medium
+  options:
+  - Scrappy Doo
+  - Old Man Mason
+  - The Local News Team
+  - Fred
+- question: What is the correct phrase for the Latin saying "Romanes Eunt Domus" in
+    Monty Python's Life of Brian?
+  answer: Romani Ite Domum
+  tags:
+  - film
+  - medium
+  options:
+  - Romani Ite Domum
+  - Romans Go Home
+  - Roxani Ite Domum
+  - Tomate Ite Domum
+- question: Who plays the Nemesis in the Resident Evil movies?
+  answer: Matthew Taylor
+  tags:
+  - film
+  - medium
+  options:
+  - Matthew Taylor
+  - Jason Dip
+  - Eric Mabius
+  - Jimmy Matts

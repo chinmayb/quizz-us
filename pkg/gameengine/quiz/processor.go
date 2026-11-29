@@ -36,6 +36,8 @@ type GameSettings struct {
 	Categories       []string
 	QuestionDuration time.Duration
 	TargetScore      int32
+	// MultipleChoice restricts the game to questions that have options.
+	MultipleChoice bool
 }
 
 func defaultGameSettings() GameSettings {
@@ -322,7 +324,7 @@ func reachedTargetScore(score, target int32) bool {
 
 // Play runs the question loop, drawing questions from the game's categories.
 func (g *Game) Play(ctx context.Context, code string) error {
-	return g.play(ctx, code, newQuizEnginerFor(g.Settings.Categories))
+	return g.play(ctx, code, newQuizEnginerFor(g.Settings.Categories, g.Settings.MultipleChoice))
 }
 
 func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) error {

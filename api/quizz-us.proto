@@ -101,6 +101,10 @@ message CreateGameRequest {
 
   // optional max total game duration
   google.protobuf.Duration target_time = 6;
+
+  // when true, only questions that have multiple-choice options are asked;
+  // when false, questions are answered as free text
+  bool multiple_choice = 8;
 }
 
 message CreateGameResponse {

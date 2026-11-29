@@ -12,6 +12,8 @@ import (
 	pb "github.com/chinmayb/quizz-us/gen/go/api"
 	"github.com/chinmayb/quizz-us/pkg/data"
 	"github.com/chinmayb/quizz-us/pkg/gameengine/quiz"
+	"google.golang.org/grpc/codes"
+	"google.golang.org/grpc/status"
 	"google.golang.org/protobuf/types/known/durationpb"
 	"google.golang.org/protobuf/types/known/timestamppb"
 )
@@ -220,7 +222,8 @@ func buildGameSettings(req *pb.CreateGameRequest) quiz.GameSettings {
 	}
 
 	settings = quiz.GameSettings{
-		Categories: sanitizeCategories(req.GetCategories()),
+		Categories:     sanitizeCategories(req.GetCategories()),
+		MultipleChoice: req.GetMultipleChoice(),
 	}
 
 	if req.GetQuestionDuration() != nil {
@@ -259,6 +262,10 @@ func (p *PlayServer) CreateGame(ctx context.Context, in *pb.CreateGameRequest) (
 	}
 
 	settings := buildGameSettings(in)
+	if settings.MultipleChoice && len(quiz.CandidateQuestionIDs(settings.Categories, true)) == 0 {
+		return nil, status.Error(codes.InvalidArgument,
+			"no multiple-choice questions match the selected categories; pick other categories or use free text")
+	}
 	gameKindID := strings.TrimSpace(in.GetGameKindId())
 	if gameKindID == "" {
 		gameKindID = "quiz"

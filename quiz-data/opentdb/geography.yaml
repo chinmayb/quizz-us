@@ -23,11 +23,21 @@
   tags:
   - geography
   - easy
+  options:
+  - Agra
+  - Mumbai
+  - Faridabad
+  - Thane
 - question: The body of the Egyptian Sphinx was based on which animal?
   answer: Lion
   tags:
   - geography
   - easy
+  options:
+  - Lion
+  - Bull
+  - Horse
+  - Dog
 - question: What is the capital of Denmark?
   answer: Copenhagen
   tags:
@@ -43,27 +53,52 @@
   tags:
   - geography
   - easy
+  options:
+  - Washington D.C
+  - Seattle
+  - Albany
+  - Los Angeles
 - question: What is Laos?
   answer: Country
   tags:
   - geography
   - easy
+  options:
+  - Country
+  - Region
+  - River
+  - City
 - question: What is the capital of South Korea?
   answer: Seoul
   tags:
   - geography
   - easy
+  options:
+  - Seoul
+  - Pyongyang
+  - Taegu
+  - Kitakyushu
 - question: What is the largest country in the world?
   answer: Russia
   tags:
   - geography
   - easy
+  options:
+  - Russia
+  - Canada
+  - China
+  - United States
 - question: Which continent is considered the largest and most populous continent
     in the world?
   answer: Asia
   tags:
   - geography
   - easy
+  options:
+  - Asia
+  - Africa
+  - Europe
+  - North America
 - question: What is the name of the ocean that Hawaii is located in?
   answer: Pacific
   tags:
@@ -79,11 +114,21 @@
   tags:
   - geography
   - easy
+  options:
+  - South America
+  - Europe
+  - Asia
+  - Africa
 - question: In which country is the city of Rio de Janeiro?
   answer: Brazil
   tags:
   - geography
   - easy
+  options:
+  - Brazil
+  - Peru
+  - Chile
+  - Venezuela
 - question: What is the smallest country in the world?
   answer: Vatican City
   tags:
@@ -94,16 +139,31 @@
   tags:
   - geography
   - easy
+  options:
+  - Monaco
+  - Bahrain
+  - Malta
+  - Liechenstein
 - question: What is the capital of Finland?
   answer: Helsinki
   tags:
   - geography
   - easy
+  options:
+  - Helsinki
+  - Jabraltar
+  - Macedonia
+  - Oslo
 - question: The Space Needle is located in which city?
   answer: Seattle
   tags:
   - geography
   - easy
+  options:
+  - Seattle
+  - Los Angles
+  - Toronto
+  - Vancouver
 - question: What name was historically used for the Turkish city currently known as
     Istanbul?
   answer: Constantinople
@@ -141,6 +201,11 @@
   tags:
   - geography
   - easy
+  options:
+  - Transylvania
+  - Silesia
+  - Macedonia
+  - Slovakia
 - question: What is the capital of Jamaica?
   answer: Kingston
   tags:
@@ -151,11 +216,21 @@
   tags:
   - geography
   - easy
+  options:
+  - Rome, Italy
+  - Barcelona, Spain
+  - Berlin, Germany
+  - London, England
 - question: What is the largest country, by area, that has only one time zone?
   answer: China
   tags:
   - geography
   - easy
+  options:
+  - China
+  - Canada
+  - India
+  - Russia
 - question: How many countries does Mexico border?
   answer: "3"
   tags:
@@ -171,27 +246,52 @@
   tags:
   - geography
   - easy
+  options:
+  - Paris
+  - Rome
+  - London
+  - Madrid
 - question: Harvard University is located in which city?
   answer: Cambridge
   tags:
   - geography
   - easy
+  options:
+  - Cambridge
+  - Providence
+  - New York
+  - Washington D.C.
 - question: What is the name of New Zealand's indigenous people?
   answer: Maori
   tags:
   - geography
   - easy
+  options:
+  - Maori
+  - Vikings
+  - Polynesians
+  - Samoans
 - question: Vatican City, the smallest country in the world, is fully enclosed by
     which country?
   answer: Italy
   tags:
   - geography
   - easy
+  options:
+  - Italy
+  - France
+  - Spain
+  - Germany
 - question: What is the capital of Bangladesh?
   answer: Dhaka
   tags:
   - geography
   - easy
+  options:
+  - Dhaka
+  - Khulna
+  - London
+  - Lahore
 - question: What is the capital of Romania?
   answer: Bucharest
   tags:
@@ -228,6 +328,11 @@
   tags:
   - geography
   - medium
+  options:
+  - Minsk
+  - Warsaw
+  - Kiev
+  - Vilnius
 - question: How many independent countries are there within the continent of South
     America?
   answer: "12"
@@ -244,6 +349,11 @@
   tags:
   - geography
   - medium
+  options:
+  - Africa
+  - Asia
+  - South America
+  - Europe
 - question: Bikini Atoll is in which country?
   answer: Marshall Islands
   tags:
@@ -259,6 +369,11 @@
   tags:
   - geography
   - medium
+  options:
+  - Wiltshire
+  - Somerset
+  - Cumbria
+  - Herefordshire
 - question: Bridgetown is the capital of which island country in the Carribean?
   answer: Barbados
   tags:
@@ -289,11 +404,21 @@
   tags:
   - geography
   - medium
+  options:
+  - North America
+  - South America
+  - Asia
+  - Africa
 - question: What is the capital of Ecuador?
   answer: Quito
   tags:
   - geography
   - medium
+  options:
+  - Quito
+  - Bogota
+  - Santiago
+  - Santa Fé
 - question: What is the northernmost human settlement with year round inhabitants?
   answer: Alert, Canada
   tags:
@@ -304,6 +429,11 @@
   tags:
   - geography
   - medium
+  options:
+  - Lake Victoria
+  - Lake Tanganyika
+  - Lake Malawi
+  - Lake Turkana
 - question: What is the right way to spell the capital of Hungary?
   answer: Budapest
   tags:
@@ -340,6 +470,11 @@
   tags:
   - geography
   - medium
+  options:
+  - Columbia
+  - Caledonia
+  - Corinthia
+  - City
 - question: What is the capital of the State of Washington, United States?
   answer: Olympia
   tags:
@@ -350,6 +485,11 @@
   tags:
   - geography
   - medium
+  options:
+  - Bern
+  - Zürich
+  - Frankfurt
+  - Wien
 - question: Which Oceanian nation is known in Māori as Aotearoa?
   answer: New Zealand
   tags:
@@ -365,6 +505,11 @@
   tags:
   - geography
   - medium
+  options:
+  - Birmingham
+  - Venice
+  - Amsterdam
+  - Berlin
 - question: Colchester Overpass, otherwise known as "Bunny Man Bridge", is located
     where?
   answer: Fairfax County, Virginia
@@ -376,11 +521,21 @@
   tags:
   - geography
   - medium
+  options:
+  - "11"
+  - "6"
+  - "24"
+  - "16"
 - question: What is the name of the capital of Turkey?
   answer: Ankara
   tags:
   - geography
   - medium
+  options:
+  - Ankara
+  - Istanbul
+  - Izmir
+  - Bursa
 - question: 'The following Spanish provinces are located in the northern area of Spain
     except:'
   answer: Murcia
@@ -412,8 +567,467 @@
   tags:
   - geography
   - medium
+  options:
+  - Anatolia
+  - Ismuth of Ottoma
+  - Ottoma
+  - Ismuth of Anatolia
 - question: What is the capital of Peru?
   answer: Lima
   tags:
   - geography
   - medium
+- question: How many federal states does Germany have?
+  answer: "16"
+  tags:
+  - geography
+  - easy
+  options:
+  - "16"
+  - "13"
+  - "32"
+  - "25"
+- question: Which US state is nicknamed "The Golden State"?
+  answer: California
+  tags:
+  - geography
+  - easy
+  options:
+  - California
+  - Florida
+  - New Mexico
+  - Alaska
+- question: What is the capital of Scotland?
+  answer: Edinburgh
+  tags:
+  - geography
+  - easy
+  options:
+  - Edinburgh
+  - Glasgow
+  - Dundee
+  - London
+- question: Which city is the biggest in Canada?
+  answer: Toronto
+  tags:
+  - geography
+  - easy
+  options:
+  - Toronto
+  - Montreal
+  - Vancouver
+  - Ottawa
+- question: What is the largest hot desert in the world?
+  answer: Sahara
+  tags:
+  - geography
+  - easy
+  options:
+  - Sahara
+  - Gobi
+  - Mojave
+  - Kalahari
+- question: Which country features a maple leaf on its flag?
+  answer: Canada
+  tags:
+  - geography
+  - easy
+  options:
+  - Canada
+  - Mexico
+  - Brazil
+  - India
+- question: About how many countries are there in the world?
+  answer: "200"
+  tags:
+  - geography
+  - easy
+  options:
+  - "200"
+  - "100"
+  - "300"
+  - "500"
+- question: What colour is the circle on the Japanese flag?
+  answer: Red
+  tags:
+  - geography
+  - easy
+  options:
+  - Red
+  - White
+  - Yellow
+  - Black
+- question: Which small country is located between the borders of France and Spain?
+  answer: Andorra
+  tags:
+  - geography
+  - easy
+  options:
+  - Andorra
+  - San Marino
+  - Vatican City
+  - Lichtenstein
+- question: What country is the second largest in the world by area?
+  answer: Canada
+  tags:
+  - geography
+  - easy
+  options:
+  - Canada
+  - Russia
+  - China
+  - United States of America
+- question: Which UK country features a dragon on their flag?
+  answer: Wales
+  tags:
+  - geography
+  - easy
+  options:
+  - Wales
+  - England
+  - North Ireland
+  - Scotland
+- question: What is the capital of Indonesia?
+  answer: Jakarta
+  tags:
+  - geography
+  - easy
+  options:
+  - Jakarta
+  - Bandung
+  - Medan
+  - Palembang
+- question: Which US state is furthest north east?
+  answer: Maine
+  tags:
+  - geography
+  - easy
+  options:
+  - Maine
+  - New York
+  - Georgia
+  - Florida
+- question: What is the capital of the US State of New York?
+  answer: Albany
+  tags:
+  - geography
+  - easy
+  options:
+  - Albany
+  - Buffalo
+  - New York
+  - Rochester
+- question: How many stars are featured on New Zealand's flag?
+  answer: "4"
+  tags:
+  - geography
+  - easy
+  options:
+  - "4"
+  - "5"
+  - "2"
+  - "0"
+- question: How many US states start with the letter K?
+  answer: Two
+  tags:
+  - geography
+  - easy
+  options:
+  - Two
+  - One
+  - None
+  - Three
+- question: What is Russia's second-largest city?
+  answer: Saint Petersburg
+  tags:
+  - geography
+  - easy
+  options:
+  - Saint Petersburg
+  - Minsk
+  - Nizhny Novgorod
+  - Vladivostok
+- question: Which Borough is the farthest in the north of New York City?
+  answer: Bronx
+  tags:
+  - geography
+  - easy
+  options:
+  - Bronx
+  - Queens
+  - Brooklyn
+  - Manhattan
+- question: The country of Belize borders which country?
+  answer: Guatemala
+  tags:
+  - geography
+  - easy
+  options:
+  - Guatemala
+  - Laos
+  - Perú
+  - Kenya
+- question: What is the official language in Liechtenstein?
+  answer: German
+  tags:
+  - geography
+  - easy
+  options:
+  - German
+  - French
+  - English
+  - Italian
+- question: How many countries does the United States share a land border with?
+  answer: "2"
+  tags:
+  - geography
+  - easy
+  options:
+  - "2"
+  - "1"
+  - "3"
+  - "4"
+- question: Frankenmuth, a US city nicknamed "Little Bavaria", is located in what
+    state?
+  answer: Michigan
+  tags:
+  - geography
+  - medium
+  options:
+  - Michigan
+  - Pennsylvania
+  - Kentucky
+  - Virginia
+- question: What is the busiest port in Europe?
+  answer: Port of Rotterdam
+  tags:
+  - geography
+  - medium
+  options:
+  - Port of Rotterdam
+  - Port of Antwerp
+  - Port of Hamburg
+  - Port of Amsterdam
+- question: What is the largest non-continental island in the world?
+  answer: Greenland
+  tags:
+  - geography
+  - medium
+  options:
+  - Greenland
+  - New Guinea
+  - Borneo
+  - Madagascar
+- question: What is the fifth largest country by area?
+  answer: Brazil
+  tags:
+  - geography
+  - medium
+  options:
+  - Brazil
+  - United States
+  - Australia
+  - India
+- question: The historical city Timbuktu is located in which West African country?
+  answer: Mali
+  tags:
+  - geography
+  - medium
+  options:
+  - Mali
+  - Senegal
+  - Niger
+  - Burkina Faso
+- question: What is the capital city of Slovenia?
+  answer: Ljubljana
+  tags:
+  - geography
+  - medium
+  options:
+  - Ljubljana
+  - Maribor
+  - Velenje
+  - Trbovlje
+- question: What is the capital of the US state Nevada?
+  answer: Carson City
+  tags:
+  - geography
+  - medium
+  options:
+  - Carson City
+  - Las Vegas
+  - Henderson
+  - Reno
+- question: The land of Gotland is located in which European country?
+  answer: Sweden
+  tags:
+  - geography
+  - medium
+  options:
+  - Sweden
+  - Denmark
+  - Norway
+  - Germany
+- question: The World Health Organization headquarters is located in which European
+    country?
+  answer: Switzerland
+  tags:
+  - geography
+  - medium
+  options:
+  - Switzerland
+  - United Kingdom
+  - France
+  - Belgium
+- question: What is the capital of Greenland?
+  answer: Nuuk
+  tags:
+  - geography
+  - medium
+  options:
+  - Nuuk
+  - Sisimiut
+  - Narsaq
+  - Maniitsoq
+- question: Broome is a town in which state of Australia?
+  answer: Western Australia
+  tags:
+  - geography
+  - medium
+  options:
+  - Western Australia
+  - Northern Territory
+  - South Australia
+  - Tasmania
+- question: What is the capital of Australia?
+  answer: Canberra
+  tags:
+  - geography
+  - medium
+  options:
+  - Canberra
+  - Sydney
+  - Melbourne
+  - Brisbane
+- question: The White Cliffs of Dover is located in which country?
+  answer: United Kingdom
+  tags:
+  - geography
+  - medium
+  options:
+  - United Kingdom
+  - United States
+  - Netherlands
+  - Sweden
+- question: What is the capital of Senegal?
+  answer: Dakar
+  tags:
+  - geography
+  - medium
+  options:
+  - Dakar
+  - Nouakchott
+  - Conakry
+  - Monrovia
+- question: What is the name of the only remaining Grand Duchy in the world ?
+  answer: Luxembourg
+  tags:
+  - geography
+  - medium
+  options:
+  - Luxembourg
+  - Montenegro
+  - Liechtenstein
+  - Andorra
+- question: What is the official language of Bhutan?
+  answer: Dzongkha
+  tags:
+  - geography
+  - medium
+  options:
+  - Dzongkha
+  - Ladakhi
+  - Karen
+  - Groma
+- question: In the 2016 Global Peace Index poll, out of 163 countries, what was the
+    United States of America ranked?
+  answer: "103"
+  tags:
+  - geography
+  - medium
+  options:
+  - "103"
+  - "10"
+  - "59"
+  - "79"
+- question: Where are the Nazca Lines located?
+  answer: Peru
+  tags:
+  - geography
+  - medium
+  options:
+  - Peru
+  - Brazil
+  - Colombia
+  - Ecuador
+- question: What is the capital of Chile?
+  answer: Santiago
+  tags:
+  - geography
+  - medium
+  options:
+  - Santiago
+  - Valparaíso
+  - Copiapó
+  - Antofagasta
+- question: What is the largest Muslim country in the world?
+  answer: Indonesia
+  tags:
+  - geography
+  - medium
+  options:
+  - Indonesia
+  - Pakistan
+  - Saudi Arabia
+  - Iran
+- question: Which German city is located on the River Isar?
+  answer: Munich
+  tags:
+  - geography
+  - medium
+  options:
+  - Munich
+  - Berlin
+  - Hamburg
+  - Dortmund
+- question: What is the only country in the world with a flag that doesn't have four
+    right angles?
+  answer: Nepal
+  tags:
+  - geography
+  - medium
+  options:
+  - Nepal
+  - Panama
+  - Angola
+  - Egypt
+- question: What is the longest river in Europe?
+  answer: Volga
+  tags:
+  - geography
+  - medium
+  options:
+  - Volga
+  - Danube
+  - Rhine
+  - Thames
+- question: How many countries are larger than Australia?
+  answer: "5"
+  tags:
+  - geography
+  - medium
+  options:
+  - "5"
+  - "4"
+  - "3"
+  - "6"

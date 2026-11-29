@@ -6,6 +6,11 @@
   tags:
   - sports
   - easy
+  options:
+  - West Germany
+  - Soviet Union
+  - Portugal
+  - Brazil
 - question: Which team has won the most Stanley Cups in the NHL?
   answer: Montreal Canadians
   tags:
@@ -16,74 +21,144 @@
   tags:
   - sports
   - easy
+  options:
+  - Brooklyn
+  - Las Vegas
+  - Boston
+  - Seattle
 - question: Which NFL team plays for New England?
   answer: Patriots
   tags:
   - sports
   - easy
+  options:
+  - Patriots
+  - Chiefs
+  - Dolphins
+  - 49ers
 - question: Which player holds the NHL record of 2,857 points?
   answer: Wayne Gretzky
   tags:
   - sports
   - easy
+  options:
+  - Wayne Gretzky
+  - Mario Lemieux
+  - Sidney Crosby
+  - Gordie Howe
 - question: This Canadian television sportscaster is known for his "Hockey Night in
     Canada" role, a commentary show during hockey games.
   answer: Don Cherry
   tags:
   - sports
   - easy
+  options:
+  - Don Cherry
+  - Don McKellar
+  - Don Taylor
+  - Donald Sutherland
 - question: What is the name of Manchester United's home stadium?
   answer: Old Trafford
   tags:
   - sports
   - easy
+  options:
+  - Old Trafford
+  - Anfield
+  - City of Manchester Stadium
+  - St James Park
 - question: Who did Steven Gerrard win the Champions League with?
   answer: Liverpool
   tags:
   - sports
   - easy
+  options:
+  - Liverpool
+  - Real Madrid
+  - Chelsea
+  - Man City
 - question: Which country won the 2018 FIFA World Cup hosted in Russia?
   answer: France
   tags:
   - sports
   - easy
+  options:
+  - France
+  - Croatia
+  - Belgium
+  - England
 - question: What national team won the first UEFA Nations League?
   answer: Portugal
   tags:
   - sports
   - easy
+  options:
+  - Portugal
+  - Netherlands
+  - England
+  - Switzerland
 - question: How many soccer players should be on the field at the same time?
   answer: "22"
   tags:
   - sports
   - easy
+  options:
+  - "22"
+  - "20"
+  - "24"
+  - "26"
 - question: The UEFA Champions League is an annual club football competition featuring
     clubs from which continent?
   answer: Europe
   tags:
   - sports
   - easy
+  options:
+  - Europe
+  - South America
+  - Africa
+  - Asia
 - question: What was the year of estabilishment of the Bari Italian Football Club?
   answer: "1908"
   tags:
   - sports
   - easy
+  options:
+  - "1908"
+  - "1945"
+  - "2014"
+  - "1895"
 - question: In bowling, what is the term used for getting three consecutive strikes?
   answer: Turkey
   tags:
   - sports
   - easy
+  options:
+  - Turkey
+  - Flamingo
+  - Birdie
+  - Eagle
 - question: Which country hosted the 2018 FIFA World Cup?
   answer: Russia
   tags:
   - sports
   - easy
+  options:
+  - Russia
+  - Germany
+  - United States
+  - Saudi Arabia
 - question: What is the name of the "tool" used to hit the white ball in snooker or
     billiards?
   answer: Cue
   tags:
   - sports
   - easy
+  options:
+  - Cue
+  - Racquet
+  - Bat
+  - Mallet
 - question: Which country produced football players such as Cafu, Roberto Carlos and
     Pelé?
   answer: Brazil
@@ -96,89 +171,174 @@
   tags:
   - sports
   - easy
+  options:
+  - Jackie Robinson
+  - Curt Flood
+  - Roy Campanella
+  - Satchell Paige
 - question: What team won the 2016 MLS Cup?
   answer: Seattle Sounders
   tags:
   - sports
   - easy
+  options:
+  - Seattle Sounders
+  - Colorado Rapids
+  - Toronto FC
+  - Montreal Impact
 - question: Who won the premier league title in the 2015-2016 season following a fairy
     tale run?
   answer: Leicester City
   tags:
   - sports
   - easy
+  options:
+  - Leicester City
+  - Tottenham Hotspur
+  - Watford
+  - Stoke City
 - question: What year did the New Orleans Saints win the Super Bowl?
   answer: "2010"
   tags:
   - sports
   - easy
+  options:
+  - "2010"
+  - "2008"
+  - "2009"
+  - "2011"
 - question: In what sport is a "shuttlecock" used?
   answer: Badminton
   tags:
   - sports
   - easy
+  options:
+  - Badminton
+  - Table Tennis
+  - Rugby
+  - Cricket
 - question: Which wrestler won the 2019 Men’s Royal Rumble?
   answer: Seth Rollins
   tags:
   - sports
   - easy
+  options:
+  - Seth Rollins
+  - Braun Strowman
+  - AJ Styles
+  - Andrade
 - question: Who won the 2017 Formula One World Drivers' Championship?
   answer: Lewis Hamilton
   tags:
   - sports
   - easy
+  options:
+  - Lewis Hamilton
+  - Sebastian Vettel
+  - Nico Rosberg
+  - Max Verstappen
 - question: In Baseball, how many times does the ball have to be pitched outside of
     the strike zone before the batter is walked?
   answer: "4"
   tags:
   - sports
   - easy
+  options:
+  - "4"
+  - "1"
+  - "2"
+  - "3"
 - question: Which year did Jenson Button won his first ever Formula One World Drivers'
     Championship?
   answer: "2009"
   tags:
   - sports
   - easy
+  options:
+  - "2009"
+  - "2010"
+  - "2007"
+  - "2006"
 - question: Which team won 2014 FIFA World Cup in Brazil?
   answer: Germany
   tags:
   - sports
   - easy
+  options:
+  - Germany
+  - Argentina
+  - Brazil
+  - Netherlands
 - question: In golf, what name is given to a hole score of two under par?
   answer: Eagle
   tags:
   - sports
   - easy
+  options:
+  - Eagle
+  - Birdie
+  - Bogey
+  - Albatross
 - question: Which city did the former NHL team "The Nordiques" originiate from?
   answer: Quebec City
   tags:
   - sports
   - easy
+  options:
+  - Quebec City
+  - Houston
+  - Montreal
+  - New York
 - question: Which English football club has the nickname 'The Foxes'?
   answer: Leicester City
   tags:
   - sports
   - easy
+  options:
+  - Leicester City
+  - Northampton Town
+  - Bradford City
+  - West Bromwich Albion
 - question: Which country hosted the 2022 FIFA World Cup?
   answer: Qatar
   tags:
   - sports
   - easy
+  options:
+  - Qatar
+  - USA
+  - Japan
+  - Switzerland
 - question: Who won the UEFA Champions League in 2016?
   answer: Real Madrid C.F.
   tags:
   - sports
   - easy
+  options:
+  - Real Madrid C.F.
+  - FC Bayern Munich
+  - Atletico Madrid
+  - Manchester City F.C.
 - question: How many points did LeBron James score in his first NBA game?
   answer: "25"
   tags:
   - sports
   - easy
+  options:
+  - "25"
+  - "19"
+  - "69"
+  - "41"
 - question: In baseball, how many fouls are an out?
   answer: "0"
   tags:
   - sports
   - easy
+  options:
+  - "0"
+  - "5"
+  - "3"
+  - "2"
 - question: In the 2014 FIFA World Cup, what was the final score in the match Brazil
     - Germany?
   answer: 1-7
@@ -195,6 +355,11 @@
   tags:
   - sports
   - easy
+  options:
+  - Michael Schumacher
+  - Ayrton Senna
+  - Fernando Alonso
+  - Jim Clark
 - question: '"Stadium of Light" is the home stadium for which soccer team?'
   answer: Sunderland FC
   tags:
@@ -206,47 +371,92 @@
   tags:
   - sports
   - easy
+  options:
+  - 7 - 1
+  - 0 - 1
+  - 3 - 4
+  - 16 - 0
 - question: When was the first official international game played?
   answer: "1872"
   tags:
   - sports
   - easy
+  options:
+  - "1872"
+  - "1880"
+  - "1863"
+  - "1865"
 - question: The Rio 2016 Summer Olympics held it's closing ceremony on what date?
   answer: August 21
   tags:
   - sports
   - easy
+  options:
+  - August 21
+  - August 23
+  - August 19
+  - August 17
 - question: Which boxer was banned for taking a bite out of Evander Holyfield's ear
     in 1997?
   answer: Mike Tyson
   tags:
   - sports
   - easy
+  options:
+  - Mike Tyson
+  - Roy Jones Jr.
+  - Evander Holyfield
+  - Lennox Lewis
 - question: Which team won the 2015-16 English Premier League?
   answer: Leicester City
   tags:
   - sports
   - easy
+  options:
+  - Leicester City
+  - Liverpool
+  - Cheslea
+  - Manchester United
 - question: What sport features the terms love, deuce, match and volley?
   answer: Tennis
   tags:
   - sports
   - easy
+  options:
+  - Tennis
+  - Cricket
+  - Basketball
+  - Curling
 - question: Who won the 2016 Formula 1 World Driver's Championship?
   answer: Nico Rosberg
   tags:
   - sports
   - easy
+  options:
+  - Nico Rosberg
+  - Lewis Hamilton
+  - Max Verstappen
+  - Kimi Raikkonen
 - question: Who won the UEFA Champions League in 2017?
   answer: Real Madrid C.F.
   tags:
   - sports
   - easy
+  options:
+  - Real Madrid C.F.
+  - Atletico Madrid
+  - AS Monaco FC
+  - Juventus F.C.
 - question: How many French Open's did Björn Borg win?
   answer: "6"
   tags:
   - sports
   - medium
+  options:
+  - "6"
+  - "4"
+  - "9"
+  - "2"
 - question: Who was the topscorer for England national football team?
   answer: Wayne Rooney
   tags:
@@ -258,23 +468,43 @@
   tags:
   - sports
   - medium
+  options:
+  - Sir Alex Ferguson
+  - David Moyes
+  - Louis van Gaal
+  - José Mourinho
 - question: What is the exact length of one non-curved part in Lane 1 of an Olympic
     Track?
   answer: 84.39m
   tags:
   - sports
   - medium
+  options:
+  - 84.39m
+  - 100m
+  - 100yd
+  - 109.36yd
 - question: What is the highest belt you can get in Taekwondo?
   answer: Black
   tags:
   - sports
   - medium
+  options:
+  - Black
+  - White
+  - Red
+  - Green
 - question: Who was the British professional wrestler Shirley Crabtree better known
     as?
   answer: Big Daddy
   tags:
   - sports
   - medium
+  options:
+  - Big Daddy
+  - Giant Haystacks
+  - Kendo Nagasaki
+  - Masambula
 - question: Which NBA player has the most games played over the course of their career?
   answer: Robert Parish
   tags:
@@ -290,6 +520,11 @@
   tags:
   - sports
   - medium
+  options:
+  - Qatar
+  - Uganda
+  - Vietnam
+  - Bolivia
 - question: In Formula 1, the Virtual Safety Car was introduced following the fatal
     crash of which driver?
   answer: Jules Bianchi
@@ -301,6 +536,11 @@
   tags:
   - sports
   - medium
+  options:
+  - Putney
+  - Hammersmith
+  - Vauxhall
+  - Battersea
 - question: Which Formula 1 driver switched teams in the middle of the 2017 season?
   answer: Carlos Sainz Jr.
   tags:
@@ -317,6 +557,11 @@
   tags:
   - sports
   - medium
+  options:
+  - "38"
+  - "51"
+  - "49"
+  - "22"
 - question: What national team won the 2016 edition of UEFA European Championship?
   answer: Portugal
   tags:
@@ -337,6 +582,11 @@
   tags:
   - sports
   - medium
+  options:
+  - "82"
+  - "62"
+  - "42"
+  - "102"
 - question: Who is regarded as the best Romanian footballer of all time?
   answer: Gheorghe Hagi
   tags:
@@ -347,42 +597,82 @@
   tags:
   - sports
   - medium
+  options:
+  - Puma
+  - Nike
+  - Adidas
+  - Reebok
 - question: Who is Manchester United's top premier league goal scorer?
   answer: Wayne Rooney
   tags:
   - sports
   - medium
+  options:
+  - Wayne Rooney
+  - Sir Bobby Charlton
+  - Ryan Giggs
+  - David Beckham
 - question: Who won the 2018 Monaco Grand Prix?
   answer: Daniel Ricciardo
   tags:
   - sports
   - medium
+  options:
+  - Daniel Ricciardo
+  - Sebastian Vettel
+  - Kimi Raikkonen
+  - Lewis Hamilton
 - question: In 2016, who won the Formula 1 World Constructor's Championship for the
     third time in a row?
   answer: Mercedes-AMG Petronas
   tags:
   - sports
   - medium
+  options:
+  - Mercedes-AMG Petronas
+  - Scuderia Ferrari
+  - McLaren Honda
+  - Red Bull Racing Renault
 - question: What is the name of the AHL affiliate of the Toronto Maple Leafs?
   answer: Toronto Marlies
   tags:
   - sports
   - medium
+  options:
+  - Toronto Marlies
+  - Toronto Rock
+  - Toronto Argonauts
+  - Toronto Wolfpack
 - question: In what country were the 2014 Winter Olympics held in the town of Sochi?
   answer: Russia
   tags:
   - sports
   - medium
+  options:
+  - Russia
+  - South Korea
+  - Norway
+  - Canada
 - question: Which team was the 2015-2016 NBA Champions?
   answer: Cleveland Cavaliers
   tags:
   - sports
   - medium
+  options:
+  - Cleveland Cavaliers
+  - Golden State Warriors
+  - Toronto Raptors
+  - Oklahoma City Thunders
 - question: Which nation hosted the FIFA World Cup in 2006?
   answer: Germany
   tags:
   - sports
   - medium
+  options:
+  - Germany
+  - United Kingdom
+  - Brazil
+  - South Africa
 - question: Which soccer team won the Copa América 2015 Championship ?
   answer: Chile
   tags:
@@ -394,11 +684,21 @@
   tags:
   - sports
   - medium
+  options:
+  - Alan Shearer
+  - Wayne Rooney
+  - Robbie Fowler
+  - Thierry Henry
 - question: What is the nickname of Northampton town's rugby union club?
   answer: Saints
   tags:
   - sports
   - medium
+  options:
+  - Saints
+  - Harlequins
+  - Saracens
+  - Wasps
 - question: Which darts player has won the most World Championship titles?
   answer: Phil Taylor
   tags:
@@ -410,6 +710,11 @@
   tags:
   - sports
   - medium
+  options:
+  - European Championships
+  - World Cup
+  - Champions League
+  - Confederations Cup
 - question: How many premier league trophies did Sir Alex Ferguson win during his
     time at Manchester United?
   answer: "13"
@@ -421,6 +726,11 @@
   tags:
   - sports
   - medium
+  options:
+  - "1961"
+  - "1965"
+  - "1959"
+  - "1963"
 - question: What city did the Lakers represent before relocating to Los Angeles?
   answer: Minneapolis
   tags:
@@ -436,6 +746,11 @@
   tags:
   - sports
   - medium
+  options:
+  - Skiing
+  - Swimming
+  - Showjumping
+  - Gymnastics
 - question: What cricketing term denotes a batsman being dismissed with a score of
     zero?
   answer: Duck
@@ -447,16 +762,31 @@
   tags:
   - sports
   - medium
+  options:
+  - Atlanta Braves
+  - Chicago Cubs
+  - Cincinnati Reds
+  - St. Louis Cardinals
 - question: Which portuguese island is soccer player Cristiano Ronaldo from?
   answer: Madeira
   tags:
   - sports
   - medium
+  options:
+  - Madeira
+  - Terceira
+  - Santa Maria
+  - Porto Santo
 - question: Which team was the 2014-2015 NBA Champions?
   answer: Golden State Warriors
   tags:
   - sports
   - medium
+  options:
+  - Golden State Warriors
+  - Cleveland Cavaliers
+  - Houston Rockets
+  - Atlanta Hawks
 - question: In a game of snooker, what colour ball is worth 3 points?
   answer: Green
   tags:
@@ -467,3 +797,202 @@
   tags:
   - sports
   - medium
+  options:
+  - Porsche
+  - Toyota
+  - Audi
+  - Chevrolet
+- question: Which country hosted the 2020 Summer Olympics?
+  answer: Japan
+  tags:
+  - sports
+  - easy
+  options:
+  - Japan
+  - China
+  - Australia
+  - Germany
+- question: What is the most common type of pitch thrown by pitchers in baseball?
+  answer: Fastball
+  tags:
+  - sports
+  - easy
+  options:
+  - Fastball
+  - Slowball
+  - Screwball
+  - Palmball
+- question: When was the FC Schalke 04 founded?
+  answer: "1904"
+  tags:
+  - sports
+  - easy
+  options:
+  - "1904"
+  - "1909"
+  - "2008"
+  - "1999"
+- question: Who won the 2015 Formula 1 World Championship?
+  answer: Lewis Hamilton
+  tags:
+  - sports
+  - easy
+  options:
+  - Lewis Hamilton
+  - Nico Rosberg
+  - Sebastian Vettel
+  - Jenson Button
+- question: How many players are there in an association football/soccer team?
+  answer: "11"
+  tags:
+  - sports
+  - easy
+  options:
+  - "11"
+  - "10"
+  - "9"
+  - "8"
+- question: Who won the 1994 San Marino Grand Prix, the race in which Ayrton Senna
+    was killed?
+  answer: Michael Schumacher
+  tags:
+  - sports
+  - medium
+  options:
+  - Michael Schumacher
+  - Nicola Larini
+  - Gerhard Berger
+  - Mika Häkkinen
+- question: Josh Mansour is part of what NRL team?
+  answer: Penrith Panthers
+  tags:
+  - sports
+  - medium
+  options:
+  - Penrith Panthers
+  - Melbourne Storm
+  - Sydney Roosters
+  - North Queensland Cowboys
+- question: Which basketball team has attended the most NBA grand finals?
+  answer: Los Angeles Lakers
+  tags:
+  - sports
+  - medium
+  options:
+  - Los Angeles Lakers
+  - Boston Celtics
+  - Philadelphia 76ers
+  - Golden State Warriors
+- question: What is Tiger Woods' all-time best career golf-score?
+  answer: "61"
+  tags:
+  - sports
+  - medium
+  options:
+  - "61"
+  - "65"
+  - "63"
+  - "67"
+- question: Which country did Kabaddi, a contact sport involving tackling, originate
+    from?
+  answer: India
+  tags:
+  - sports
+  - medium
+  options:
+  - India
+  - Australia
+  - Turkey
+  - Cambodia
+- question: What was Sir Donald Bradman's batting average in test matches?
+  answer: "99.94"
+  tags:
+  - sports
+  - medium
+  options:
+  - "99.94"
+  - "100"
+  - "69.51"
+  - "44.78"
+- question: Which car manufacturer won the 2016 24 Hours of Le Mans?
+  answer: Porsche
+  tags:
+  - sports
+  - medium
+  options:
+  - Porsche
+  - Toyota
+  - Audi
+  - Ferrari
+- question: In what year did Steaua București win the European Cup, actual UEFA Champions
+    League, against FC Barcelona?
+  answer: "1986"
+  tags:
+  - sports
+  - medium
+  options:
+  - "1986"
+  - "1990"
+  - "1982"
+  - "1989"
+- question: Which soccer team won the Copa América Centenario 2016?
+  answer: Chile
+  tags:
+  - sports
+  - medium
+  options:
+  - Chile
+  - Argentina
+  - Brazil
+  - Colombia
+- question: Who won the 2015 College Football Playoff (CFP) National Championship?
+  answer: Ohio State Buckeyes
+  tags:
+  - sports
+  - medium
+  options:
+  - Ohio State Buckeyes
+  - Alabama Crimson Tide
+  - Clemson Tigers
+  - Wisconsin Badgers
+- question: What is the oldest team in the NFL?
+  answer: Arizona Cardinals
+  tags:
+  - sports
+  - medium
+  options:
+  - Arizona Cardinals
+  - Chicago Bears
+  - Green Bay Packers
+  - New York Giants
+- question: Who won the "Champions League" in 1999?
+  answer: Manchester United
+  tags:
+  - sports
+  - medium
+  options:
+  - Manchester United
+  - Barcelona
+  - Bayern Munich
+  - Liverpool
+- question: Who won NFL Super Bowl LI? (51)
+  answer: Patriots
+  tags:
+  - sports
+  - medium
+  options:
+  - Patriots
+  - Falcons
+  - Broncos
+  - Eagles
+- question: With which team did Michael Schumacher make his Formula One debut at the
+    1991 Belgian Grand Prix?
+  answer: Jordan
+  tags:
+  - sports
+  - medium
+  options:
+  - Jordan
+  - Benetton
+  - Ferrari
+  - Mercedes

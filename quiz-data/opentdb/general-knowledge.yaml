@@ -26,6 +26,11 @@
   tags:
   - general knowledge
   - easy
+  options:
+  - Golden State
+  - Sunshine State
+  - Bay State
+  - Treasure State
 - question: Which is the second largest native language spoken in Spain by numbers
     of speakers?
   answer: Catalan
@@ -37,6 +42,11 @@
   tags:
   - general knowledge
   - easy
+  options:
+  - Tango
+  - Target
+  - Taxi
+  - Turkey
 - question: How many letters are there in the English alphabet?
   answer: "26"
   tags:
@@ -58,6 +68,11 @@
   tags:
   - general knowledge
   - easy
+  options:
+  - Canned soups
+  - Chocolate
+  - Soft drinks
+  - Sausages
 - question: Gouda cheese is from which European country?
   answer: The Netherlands
   tags:
@@ -68,11 +83,21 @@
   tags:
   - general knowledge
   - easy
+  options:
+  - The Company
+  - Planet Scrap Co.
+  - Lethal Robotics
+  - Gordian Shipping Co.
 - question: The word "dozen" usually refers to a group of how many objects?
   answer: "12"
   tags:
   - general knowledge
   - easy
+  options:
+  - "12"
+  - "6"
+  - "20"
+  - "10"
 - question: In what year did Canada stop producing the penny?
   answer: "2012"
   tags:
@@ -89,6 +114,11 @@
   tags:
   - general knowledge
   - easy
+  options:
+  - Bearings
+  - Axles
+  - Gears
+  - Belts
 - question: What country has had prime ministers named Eden, Major, Peel, Law, Brown
     and Heath?
   answer: United Kingdom
@@ -101,16 +131,31 @@
   tags:
   - general knowledge
   - easy
+  options:
+  - 60 minutes
+  - 90 minutes
+  - 30 minutes
+  - 50 minutes
 - question: Which country developed the AK-47 assault rifle?
   answer: Soviet Union
   tags:
   - general knowledge
   - easy
+  options:
+  - Soviet Union
+  - Iran
+  - Israel
+  - Poland
 - question: What do the letters of the fast food chain KFC stand for?
   answer: Kentucky Fried Chicken
   tags:
   - general knowledge
   - easy
+  options:
+  - Kentucky Fried Chicken
+  - Kentucky Fresh Cheese
+  - Kibbled Freaky Cow
+  - Kiwi Food Cut
 - question: What does the F stand for in the FBI?
   answer: Federal
   tags:
@@ -122,6 +167,11 @@
   tags:
   - general knowledge
   - easy
+  options:
+  - 6th
+  - 2nd
+  - 7th
+  - 4th
 - question: Which language is most widely spoken in Switzerland?
   answer: German
   tags:
@@ -159,6 +209,11 @@
   tags:
   - general knowledge
   - easy
+  options:
+  - Six
+  - Seven
+  - One
+  - Twelve
 - question: Which company did Valve cooperate with in the creation of the Vive?
   answer: HTC
   tags:
@@ -190,11 +245,21 @@
   tags:
   - general knowledge
   - easy
+  options:
+  - Print
+  - Digest
+  - Look
+  - Read
 - question: Where is the train station "Llanfair­pwllgwyngyll­gogery­chwyrn­drobwll­llan­tysilio­gogo­goch"?
   answer: Wales
   tags:
   - general knowledge
   - easy
+  options:
+  - Wales
+  - Moldova
+  - Czech Republic
+  - Denmark
 - question: What is the largest organ of the human body?
   answer: Skin
   tags:
@@ -205,6 +270,11 @@
   tags:
   - general knowledge
   - easy
+  options:
+  - Water
+  - Oxygen
+  - Hydrogen
+  - None
 - question: Who invented the first ever chocolate bar, in 1847?
   answer: Joseph Fry
   tags:
@@ -221,6 +291,11 @@
   tags:
   - general knowledge
   - easy
+  options:
+  - Warriors of Hope
+  - The Monokubs
+  - Warriors of Despair
+  - The Ultimate Despair
 - question: Which country has the Union Jack in its flag?
   answer: New Zealand
   tags:
@@ -237,6 +312,11 @@
   tags:
   - general knowledge
   - medium
+  options:
+  - 456 ft
+  - 500 ft
+  - 429 ft
+  - 396 ft
 - question: Earl Grey tea is black tea flavoured with what?
   answer: Bergamot oil
   tags:
@@ -282,11 +362,21 @@
   tags:
   - general knowledge
   - medium
+  options:
+  - Hearts
+  - Spades
+  - Diamonds
+  - Clubs
 - question: All Souls and Merton are constituent colleges of what university?
   answer: Oxford
   tags:
   - general knowledge
   - medium
+  options:
+  - Oxford
+  - Cambridge
+  - Manchester
+  - Leeds
 - question: What direction does the Statue of Liberty face?
   answer: Southeast
   tags:
@@ -318,6 +408,11 @@
   tags:
   - general knowledge
   - medium
+  options:
+  - "1950"
+  - "1965"
+  - "1913"
+  - "1969"
 - question: After how many years would you celebrate your crystal anniversary?
   answer: "15"
   tags:
@@ -329,6 +424,11 @@
   tags:
   - general knowledge
   - medium
+  options:
+  - Bullfighting
+  - Fiestas
+  - Flamenco
+  - Mariachi
 - question: Coleslaw originated from which European country?
   answer: The Netherlands
   tags:
@@ -339,6 +439,11 @@
   tags:
   - general knowledge
   - medium
+  options:
+  - "2004"
+  - "2005"
+  - "2003"
+  - "2006"
 - question: What is the unit of currency in Laos?
   answer: Kip
   tags:
@@ -350,6 +455,11 @@
   tags:
   - general knowledge
   - medium
+  options:
+  - M3
+  - Colt 9mm
+  - Thompson
+  - MAC-10
 - question: Who is a co-founder of music streaming service Spotify?
   answer: Daniel Ek
   tags:
@@ -371,6 +481,11 @@
   tags:
   - general knowledge
   - medium
+  options:
+  - London Liverpool Street
+  - Frankfurt (Main) Hauptbahnhof
+  - Paris Gare du Nord
+  - Brussels Midi
 - question: Astraphobia is the irrational fear of what?
   answer: Thunder
   tags:
@@ -381,17 +496,32 @@
   tags:
   - general knowledge
   - medium
+  options:
+  - Snivy, Tepig, Oshawott
+  - Snivy, Fennekin, Froakie
+  - Chespin, Tepig, Froakie
+  - Chespin, Fennekin, Oshawott
 - question: Linus Pauling, one of the only winners of multiple Nobel Prizes, earned
     his Nobel Prizes in Chemistry and what?
   answer: Peace
   tags:
   - general knowledge
   - medium
+  options:
+  - Peace
+  - Physics
+  - Economics
+  - Physiology/Medicine
 - question: What is the average life span of a garden ant?
   answer: 15 years
   tags:
   - general knowledge
   - medium
+  options:
+  - 15 years
+  - 24 hours
+  - 1 week
+  - 3 years
 - question: What is the star sign of someone born on Valentines day?
   answer: Aquarius
   tags:
@@ -402,6 +532,11 @@
   tags:
   - general knowledge
   - medium
+  options:
+  - 1980s
+  - 1990s
+  - 2000s
+  - 1970s
 - question: Death Valley's Badwater Basin is North America's point of lowest elevation
     at how many feet below sea level?
   answer: 282 feet
@@ -413,3 +548,549 @@
   tags:
   - general knowledge
   - medium
+  options:
+  - Government
+  - Going
+  - Ghost
+  - Geronimo
+- question: How many fingers does a single human hand have?
+  answer: Four
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Four
+  - Five
+  - Ten
+  - Eight
+- question: Which best selling toy of 1983 caused hysteria, resulting in riots breaking
+    out in stores?
+  answer: Cabbage Patch Kids
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Cabbage Patch Kids
+  - Transformers
+  - Care Bears
+  - Rubik’s Cube
+- question: What are Panama hats made out of?
+  answer: Straw
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Straw
+  - Silk
+  - Hemp
+  - Flax
+- question: What is the name of Poland in Polish?
+  answer: Polska
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Polska
+  - Pupcia
+  - Polszka
+  - Póland
+- question: In the video-game franchise Kingdom Hearts, the main protagonist, carries
+    a weapon with what shape?
+  answer: Key
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Key
+  - Sword
+  - Pen
+  - Cellphone
+- question: What do the letters in the GMT time zone stand for?
+  answer: Greenwich Mean Time
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Greenwich Mean Time
+  - Global Meridian Time
+  - General Median Time
+  - Glasgow Man Time
+- question: Trypophobia is the fear of
+  answer: groups of holes
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - groups of holes
+  - swimming in deep water
+  - public speaking
+  - eating too much
+- question: The buried remains of which English explorer of Australia were found in
+    London  in January 2019?
+  answer: Matthew Flinders
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Matthew Flinders
+  - William Bourke
+  - Abel Tasman
+  - Dirk Hartog
+- question: What is the largest living species of penguin?
+  answer: Emperor
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Emperor
+  - King
+  - Gentoo
+  - Adele
+- question: Which American president appears on a one dollar bill?
+  answer: George Washington
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - George Washington
+  - Thomas Jefferson
+  - Abraham Lincoln
+  - Benjamin Franklin
+- question: What is the Spanish word for "donkey"?
+  answer: Burro
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Burro
+  - Caballo
+  - Toro
+  - Perro
+- question: Which chemical element, number 11 in the Periodic table, has the symbol
+    Na?
+  answer: Sodium
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Sodium
+  - Carbon
+  - Lead
+  - Nitrogen
+- question: What is Cynophobia the fear of?
+  answer: Dogs
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Dogs
+  - Birds
+  - Flying
+  - Germs
+- question: What do sailors call the back of a boat?
+  answer: Stern
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Stern
+  - Bow
+  - Starboard
+  - Port
+- question: What organ of the body produces bile?
+  answer: Liver
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Liver
+  - Gallbladder
+  - Pancreas
+  - Stomach
+- question: Who is depicted on the US hundred dollar bill?
+  answer: Benjamin Franklin
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Benjamin Franklin
+  - George Washington
+  - Abraham Lincoln
+  - Thomas Jefferson
+- question: What is "dabbing"?
+  answer: A dance
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - A dance
+  - A medical procedure
+  - A sport
+  - A language
+- question: The Quran is the holy book of which Abrahamic religion?
+  answer: Islam
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Islam
+  - Christianity
+  - Judaism
+  - Rastafarianism
+- question: In "Shrek", what comedic actor voices Donkey?
+  answer: Eddie Murphy
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Eddie Murphy
+  - Chris Rock
+  - Richard Pryor
+  - Bernie Mac
+- question: 'In "Katamari Damacy", you control a character known as:'
+  answer: The Prince
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - The Prince
+  - Fujio
+  - Ichigo
+  - Foomin
+- question: In a standard Gregorian calendar, how many months begin with the letter
+    'J'?
+  answer: Three
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Three
+  - Four
+  - Five
+  - Two
+- question: Who was the 1st President of Mexico?
+  answer: Guadalupe Victoria
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Guadalupe Victoria
+  - Benito Juárez
+  - Miguel Hidalgo Y Costilla
+  - Vicente Guerrero
+- question: When was Pong released?
+  answer: November 29, 1972
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - November 29, 1972
+  - March 29, 2017
+  - November 29, 1970
+  - December 14, 1974
+- question: What country does sushi & karaoke come from?
+  answer: Japan
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Japan
+  - China
+  - South Korea
+  - Vietnam
+- question: What airline was the owner of the plane that crashed off the coast of
+    Nova Scotia in 1998?
+  answer: Swiss Air
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Swiss Air
+  - Air France
+  - British Airways
+  - TWA
+- question: What is the Zodiac symbol for Gemini?
+  answer: Twins
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Twins
+  - Fish
+  - Scales
+  - Maiden
+- question: Virgin Trains, Virgin Atlantic and Virgin Racing, are all companies owned
+    by which famous entrepreneur?
+  answer: Richard Branson
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Richard Branson
+  - Alan Sugar
+  - Donald Trump
+  - Bill Gates
+- question: What was the nickname given to the Hughes H-4 Hercules, a heavy transport
+    flying boat which achieved flight in 1947?
+  answer: Spruce Goose
+  tags:
+  - general knowledge
+  - easy
+  options:
+  - Spruce Goose
+  - Noah's Ark
+  - Fat Man
+  - Trojan Horse
+- question: Frank Lloyd Wright was the architect behind what famous building?
+  answer: The Guggenheim
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - The Guggenheim
+  - Villa Savoye
+  - Sydney Opera House
+  - The Space Needle
+- question: On average, Americans consume 100 pounds of what per second?
+  answer: Chocolate
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Chocolate
+  - Potatoes
+  - Donuts
+  - Cocaine
+- question: Which mountain has the highest peak in Europe?
+  answer: Mount Elbrus, Russia
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Mount Elbrus, Russia
+  - Shkhara, Georgia
+  - Mount Ararat, Turkey
+  - Mont Blanc, France
+- question: '"Gum arabic" is a natural gum consisting of the hardened sap of which
+    tree species?'
+  answer: Acacia
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Acacia
+  - Palm
+  - Ficus
+  - Eucalyptus
+- question: What was the destination of the missing flight MH370?
+  answer: Beijing
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Beijing
+  - Kuala Lumpur
+  - Singapore
+  - Tokyo
+- question: What is the highest number of Michelin stars a restaurant can receive?
+  answer: Three
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Three
+  - Four
+  - Five
+  - Six
+- question: Which month is Black History Month in the US?
+  answer: February
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - February
+  - May
+  - November
+  - August
+- question: What is the Portuguese word for "Brazil"?
+  answer: Brasil
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Brasil
+  - Brazil
+  - Brasilia
+  - Brasíl
+- question: What Latin phrase roughly translates to "seize the day"?
+  answer: Carpe diem
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Carpe diem
+  - Memento mori
+  - Plus ultra
+  - Sic semper tyrannis
+- question: What is the last letter of the Greek alphabet?
+  answer: Omega
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Omega
+  - Mu
+  - Epsilon
+  - Kappa
+- question: What year was Apple Inc. founded?
+  answer: "1976"
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - "1976"
+  - "1978"
+  - "1980"
+  - "1974"
+- question: In which country was the 1992 Summer Olympics Games held?
+  answer: Spain
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Spain
+  - Russia
+  - Korea
+  - USA
+- question: What year was the first Apple iPod introduced?
+  answer: "2001"
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - "2001"
+  - "2000"
+  - "1999"
+  - "1998"
+- question: Which logical fallacy means to attack the character of your opponent rather
+    than their arguments?
+  answer: Ad hominem
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Ad hominem
+  - Post hoc ergo propter hoc
+  - Tu quoque
+  - Argumentum ad populum
+- question: What is the official language in Barcelona beside Spanish?
+  answer: Catalan
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Catalan
+  - Galician
+  - French
+  - Basque
+- question: What is the defining characteristic of someone who is described as hirsute?
+  answer: Hairy
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Hairy
+  - Rude
+  - Funny
+  - Tall
+- question: In the Morse code, which letter is indicated by 3 dots?
+  answer: S
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - S
+  - O
+  - A
+  - C
+- question: Which river flows through the Scottish city of Glasgow?
+  answer: Clyde
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Clyde
+  - Tay
+  - Dee
+  - Tweed
+- question: Which item of clothing is usually worn by a Scotsman at a wedding?
+  answer: Kilt
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Kilt
+  - Skirt
+  - Dress
+  - Rhobes
+- question: What name represents the letter "M" in the NATO phonetic alphabet?
+  answer: Mike
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Mike
+  - Matthew
+  - Mark
+  - Max
+- question: Directly between the Washington Monument and the Reflecting Pool is a
+    memorial to which war?
+  answer: World War II
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - World War II
+  - Vietnam War
+  - American Civil War
+  - American Revolutionary War
+- question: What is the name given to Indian food cooked over charcoal in a clay oven?
+  answer: Tandoori
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Tandoori
+  - Biryani
+  - Pani puri
+  - Tiki masala
+- question: A doctor with a PhD is a doctor of what?
+  answer: Philosophy
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Philosophy
+  - Psychology
+  - Phrenology
+  - Physical Therapy
+- question: In which country was the Michelin tire company founded in 1889?
+  answer: France
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - France
+  - United Kingdom
+  - Italy
+  - Germany
+- question: What character was once considered to be the 27th letter of the alphabet?
+  answer: Ampersand
+  tags:
+  - general knowledge
+  - medium
+  options:
+  - Ampersand
+  - Interrobang
+  - Tilde
+  - Pilcrow

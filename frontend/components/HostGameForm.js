@@ -19,6 +19,8 @@ const HostGameForm = {
                 { value: 'sports', label: 'Sports' }
             ],
             selectedCategories: [],
+            // 'text' = type the answer, 'choice' = pick from options
+            answerMode: 'text',
             questionDurationSeconds: 30,
             targetScore: 10,
             errors: {
@@ -92,6 +94,21 @@ const HostGameForm = {
                             </label>
                         </div>
                         <small class="form-hint">Leave all unchecked to include every category.</small>
+                    </div>
+
+                    <div class="form-group">
+                        <span class="form-label" id="host-answer-mode-label">Answer Style</span>
+                        <div class="category-options" role="radiogroup" aria-labelledby="host-answer-mode-label">
+                            <label class="category-option">
+                                <input type="radio" value="text" v-model="answerMode" :disabled="isHosting">
+                                Type the answer
+                            </label>
+                            <label class="category-option">
+                                <input type="radio" value="choice" v-model="answerMode" :disabled="isHosting">
+                                Multiple choice
+                            </label>
+                        </div>
+                        <small class="form-hint">Multiple choice only uses questions that have answer options.</small>
                     </div>
 
                     <div class="form-group">
@@ -198,6 +215,7 @@ const HostGameForm = {
                 playerName: this.playerName.trim(),
                 gameKindId: this.gameKindId,
                 categories: [...this.selectedCategories],
+                multipleChoice: this.answerMode === 'choice',
                 questionDurationSeconds: this.questionDurationSeconds,
                 targetScore: this.targetScore
             });

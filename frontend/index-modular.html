@@ -378,6 +378,7 @@
                         hostId: this.playerId,
                         hostName: gameData.playerName,
                         categories: gameData.categories || [],
+                        multipleChoice: !!gameData.multipleChoice,
                         questionDuration: `${Math.max(5, Number(gameData.questionDurationSeconds) || 30)}s`,
                         targetScore: Math.max(1, Number(gameData.targetScore) || 10)
                     };
@@ -392,7 +393,11 @@
 
                     if (!response.ok) {
                         const errorText = await response.text();
-                        throw new Error(errorText || `Create game failed with status ${response.status}`);
+                        let message = errorText;
+                        try { message = JSON.parse(errorText).message || errorText; } catch (e) {}
+                        const err = new Error(message || `Create game failed with status ${response.status}`);
+                        err.userFacing = response.status === 400;
+                        throw err;
                     }
 
                     return response.json();
@@ -578,7 +583,7 @@
                     } catch (error) {
                         console.error('Create game failed:', error);
                         this.isHosting = false;
-                        this.showToast('error', 'Could not create game. Please try again.', '❌');
+                        this.showToast('error', error.userFacing ? error.message : 'Could not create game. Please try again.', '❌');
                         return;
                     }
 

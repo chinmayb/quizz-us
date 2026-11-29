@@ -174,3 +174,23 @@ func TestParseQuizData_MultiTagQuestionIndexedUnderEveryTag(t *testing.T) {
 		}
 	}
 }
+
+// TestShippedQuizData_HostCategoriesHaveMultipleChoice: multiple-choice games
+// only use questions with options, so each host category needs enough of them.
+func TestShippedQuizData_HostCategoriesHaveMultipleChoice(t *testing.T) {
+	restoreQuizGlobals(t)
+	if err := ParseQuizData("../../quiz-data"); err != nil {
+		t.Fatal(err)
+	}
+	for _, tag := range []string{"computers", "history", "sports"} {
+		n := 0
+		for _, id := range QuizDataByTag[tag] {
+			if len(QuizDataRefined[id].Options) > 0 {
+				n++
+			}
+		}
+		if n < 10 {
+			t.Errorf("category %q has %d multiple-choice questions, want at least 10", tag, n)
+		}
+	}
+}

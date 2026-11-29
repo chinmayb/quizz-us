@@ -52,6 +52,8 @@ Add a `*.yaml` file to `quiz-data/custom/` (see its README) and restart:
   tags: ["category"]   # first tag is the category; new ones show up in the host picker
 ```
 
+**Multiple choice:** when hosting, pick "Multiple choice" under Answer Style. Those games only use questions that have `options` (the OpenTDB import includes them; for custom questions add `options:` that include the answer). Hosting is refused if the selected categories have none.
+
 ## Documentation
 
 **For Developers:**

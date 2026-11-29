@@ -49,10 +49,11 @@ type entry struct {
 type apiResponse struct {
 	ResponseCode int `json:"response_code"`
 	Results      []struct {
-		Category      string `json:"category"`
-		Difficulty    string `json:"difficulty"`
-		Question      string `json:"question"`
-		CorrectAnswer string `json:"correct_answer"`
+		Category      string   `json:"category"`
+		Difficulty    string   `json:"difficulty"`
+		Question      string   `json:"question"`
+		CorrectAnswer string   `json:"correct_answer"`
+		Incorrect     []string `json:"incorrect_answers"`
 	} `json:"results"`
 }
 
@@ -80,13 +81,18 @@ func main() {
 	flag.Parse()
 
 	var all []entry
-	seen := map[string]bool{}
+	index := map[string]int{} // question -> position in all
 	add := func(e entry) bool {
 		key := strings.ToLower(strings.TrimSpace(e.Question))
-		if seen[key] {
+		if i, ok := index[key]; ok {
+			// Already known: backfill multiple-choice options if it has none.
+			if len(all[i].Options) == 0 && len(e.Options) > 0 &&
+				strings.EqualFold(all[i].Answer, e.Answer) {
+				all[i].Options = e.Options
+			}
 			return false
 		}
-		seen[key] = true
+		index[key] = len(all)
 		all = append(all, e)
 		return true
 	}
@@ -120,7 +126,8 @@ func main() {
 				if !usable(q, a, *maxWords, *maxChars) {
 					continue
 				}
-				if add(entry{Question: q, Answer: a, Tags: []string{categories[id], difficulty}}) {
+				opts := choices(a, r.Incorrect)
+				if add(entry{Question: q, Answer: a, Tags: []string{categories[id], difficulty}, Options: opts}) {
 					kept++
 				}
 			}
@@ -200,6 +207,28 @@ var nonAlnum = regexp.MustCompile(`[^a-z0-9]+`)
 
 func slug(s string) string {
 	return strings.Trim(nonAlnum.ReplaceAllString(strings.ToLower(s), "-"), "-")
+}
+
+// choices builds the multiple-choice options (correct answer first; the server
+// shuffles them). It returns nil, leaving the question free-text only, when
+// any choice is empty, a duplicate, or too long to fit on a button.
+func choices(correct string, wrong []string) []string {
+	opts := []string{correct}
+	for _, w := range wrong {
+		opts = append(opts, decode(w))
+	}
+	seen := map[string]bool{}
+	for _, o := range opts {
+		k := strings.ToLower(strings.TrimSpace(o))
+		if k == "" || len(o) > 60 || seen[k] {
+			return nil
+		}
+		seen[k] = true
+	}
+	if len(opts) < 2 {
+		return nil
+	}
+	return opts
 }
 
 func sortedIDs() []int {

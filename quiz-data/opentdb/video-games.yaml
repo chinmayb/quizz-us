@@ -47,6 +47,11 @@
   tags:
   - video games
   - easy
+  options:
+  - Orendi
+  - Orendoo
+  - Oranda
+  - Randy
 - question: 'In The Elder Scrolls: Oblivion, the horse that goes by the name Shadowmere
     is given by what guild?'
   answer: Dark Brotherhood
@@ -95,6 +100,11 @@
   tags:
   - video games
   - easy
+  options:
+  - Kris
+  - Frisk
+  - Chara
+  - Gaster
 - question: Which Sonic the Hedgehog game was originally supposed to be packaged with
     Sonic 3, but was cut in half due to time constraints?
   answer: Sonic & Knuckles
@@ -155,6 +165,11 @@
   tags:
   - video games
   - easy
+  options:
+  - "18"
+  - "13"
+  - "16"
+  - "15"
 - question: In Pokemon, the ability Wonder Guard is exclusive to which Pokemon?
   answer: Shedinja
   tags:
@@ -182,17 +197,32 @@
   tags:
   - video games
   - easy
+  options:
+  - Lordran
+  - Drangleic
+  - Oolacile
+  - Catarina
 - question: 'In Counter-Strike: Global Offensive, what''s the rarity of discontinued
     skins called?'
   answer: Contraband
   tags:
   - video games
   - easy
+  options:
+  - Contraband
+  - Discontinued
+  - Diminished
+  - Limited
 - question: Which was the first video game to be produced by development company Rare?
   answer: Slalom
   tags:
   - video games
   - medium
+  options:
+  - Slalom
+  - R.C. Pro-Am
+  - Donkey Kong Country
+  - Battletoads
 - question: What former MOBA, created by Waystone Games and published by EA, was shut
     down in 2014?
   answer: Dawngate
@@ -221,12 +251,22 @@
   tags:
   - video games
   - medium
+  options:
+  - $4750
+  - $4500
+  - $4650
+  - $5000
 - question: 'How many permanent companions are there in the base game version of Fallout:
     New Vegas?'
   answer: "8"
   tags:
   - video games
   - medium
+  options:
+  - "8"
+  - "7"
+  - "9"
+  - "6"
 - question: In Undertale, how much do Spider Donuts cost in Hotland?
   answer: 9999G
   tags:
@@ -248,6 +288,11 @@
   tags:
   - video games
   - medium
+  options:
+  - Panau
+  - Davao
+  - Macau
+  - Palau
 - question: What is the name of the common, gun-toting enemies of the "Oddworld" video
     game series?
   answer: Sligs
@@ -292,6 +337,11 @@
   tags:
   - video games
   - medium
+  options:
+  - Ice Axe
+  - Fire Axe
+  - Wrench
+  - Hunting Knife
 - question: In the game Minecraft, how many iron ingots are required to make an iron
     golem?
   answer: "36"
@@ -353,6 +403,11 @@
   tags:
   - video games
   - medium
+  options:
+  - "17"
+  - "18"
+  - "15"
+  - "16"
 - question: In what year were achivements added to Steam?
   answer: "2007"
   tags:
@@ -396,3 +451,601 @@
   tags:
   - video games
   - medium
+- question: Who is the main antagonist in the Portal franchise?
+  answer: GLaDOS
+  tags:
+  - video games
+  - easy
+  options:
+  - GLaDOS
+  - Chell
+  - Wheatley
+  - Rick
+- question: What minimum level in the Defence skill is needed to equip Dragon Armour
+    in the MMO RuneScape?
+  answer: "60"
+  tags:
+  - video games
+  - easy
+  options:
+  - "60"
+  - "65"
+  - "55"
+  - "70"
+- question: The Touhou Project series of games is often associated with which genre?
+  answer: Shoot 'em up
+  tags:
+  - video games
+  - easy
+  options:
+  - Shoot 'em up
+  - Strategy
+  - FPS
+  - Casual
+- question: In the Video Game, Half-life, what type of US military force starts clearing
+    out the Black Mesa Research Facility?
+  answer: The HECU
+  tags:
+  - video games
+  - easy
+  options:
+  - The HECU
+  - Navy Seals
+  - The Combine
+  - The Marines
+- question: Who is the main protagonist in the 'Ratchet and Clank' game series?
+  answer: Ratchet
+  tags:
+  - video games
+  - easy
+  options:
+  - Ratchet
+  - Clank
+  - Captin Qwark
+  - Dr Nefarious
+- question: What is the main ship used by Commander Shepard in the Mass Effect Franchise
+    called?
+  answer: Normandy
+  tags:
+  - video games
+  - easy
+  options:
+  - Normandy
+  - Osiris
+  - Infinity
+  - Endeavour
+- question: Who made the video game, "Bendy and the Ink Machine"?
+  answer: TheMeatly
+  tags:
+  - video games
+  - easy
+  options:
+  - TheMeatly
+  - Scott Cawthon
+  - Jeff Kaplan
+  - Konami
+- question: In Dota 2, Wraith King was previously known as...
+  answer: Skeleton King
+  tags:
+  - video games
+  - easy
+  options:
+  - Skeleton King
+  - Reaper King
+  - Skull King
+  - Hell King
+- question: Which water-type Pokémon starter was introduced in the 4th generation
+    of the series?
+  answer: Piplup
+  tags:
+  - video games
+  - easy
+  options:
+  - Piplup
+  - Totodile
+  - Oshawott
+  - Mudkip
+- question: How many obsidian blocks are required to build a nether portal in Minecraft?
+  answer: "10"
+  tags:
+  - video games
+  - easy
+  options:
+  - "10"
+  - "14"
+  - "13"
+  - "16"
+- question: 'What is the name of the game developer who created "Call Of Duty: Zombies"?'
+  answer: Treyarch
+  tags:
+  - video games
+  - easy
+  options:
+  - Treyarch
+  - Sledgehammer Games
+  - Infinity Ward
+  - Naughty Dog
+- question: What is Pikachu's National PokéDex Number?
+  answer: '#025'
+  tags:
+  - video games
+  - easy
+  options:
+  - '#025'
+  - '#001'
+  - '#031'
+  - '#109'
+- question: What is the name of the adventurer you meet at the mines in Stardew Valley?
+  answer: Marlon
+  tags:
+  - video games
+  - easy
+  options:
+  - Marlon
+  - Marnie
+  - Morris
+  - Marvin
+- question: In what year was the game "Fallout" released?
+  answer: "1997"
+  tags:
+  - video games
+  - easy
+  options:
+  - "1997"
+  - "1998"
+  - "1999"
+  - "1996"
+- question: 'Who is the main character in Metal Gear Rising: Revengeance?'
+  answer: Raiden
+  tags:
+  - video games
+  - easy
+  options:
+  - Raiden
+  - Solid Snake
+  - Otacon
+  - Revolver Ocelot
+- question: Which game did "Sonic The Hedgehog" make his first appearance in?
+  answer: Rad Mobile
+  tags:
+  - video games
+  - easy
+  options:
+  - Rad Mobile
+  - Sonic The Hedgehog
+  - Super Mario 64
+  - Mega Man
+- question: What is the code name of Morgana the cat in Persona 5?
+  answer: Mona
+  tags:
+  - video games
+  - easy
+  options:
+  - Mona
+  - Panther
+  - Nightstalker
+  - Zorro
+- question: M.U.G.E.N. is the name for what type of Game Engine?
+  answer: Fighting Game
+  tags:
+  - video games
+  - easy
+  options:
+  - Fighting Game
+  - Platforming Game
+  - Shooter Game
+  - Puzzle Game
+- question: Who made Garry's Mod?
+  answer: Garry Newman
+  tags:
+  - video games
+  - easy
+  options:
+  - Garry Newman
+  - Randy Newman
+  - Facepunch Studios
+  - Gabe Newell
+- question: How many Chaos Emeralds are there in the "Sonic the Hedgehog" universe?
+  answer: "7"
+  tags:
+  - video games
+  - easy
+  options:
+  - "7"
+  - "6"
+  - "8"
+  - "14"
+- question: What's the Team Fortress 2 Scout's city of origin?
+  answer: Boston
+  tags:
+  - video games
+  - easy
+  options:
+  - Boston
+  - Sydney
+  - Detroit
+  - New York
+- question: Who is the leader of Team Mystic in Pokémon Go?
+  answer: Blanche
+  tags:
+  - video games
+  - easy
+  options:
+  - Blanche
+  - Candela
+  - Spark
+  - Willow
+- question: Who are the original creators of Rachet & Clank?
+  answer: Insomniac Games
+  tags:
+  - video games
+  - easy
+  options:
+  - Insomniac Games
+  - PixelTail Games
+  - Rare
+  - Bethesda
+- question: What were the first two blocks in "Minecraft"?
+  answer: Grass and Cobblestone
+  tags:
+  - video games
+  - easy
+  options:
+  - Grass and Cobblestone
+  - Grass and Stone
+  - Crafting Table and Cobblestone
+  - Cobblestone and Stone
+- question: 'Who is the protagonist in the game "The Walking Dead: Season One"?'
+  answer: Lee Everett
+  tags:
+  - video games
+  - easy
+  options:
+  - Lee Everett
+  - Clementine
+  - Kenny
+  - Rick Grimes
+- question: 'What Ultimate does Makoto Naegi, protagonist of Danganronpa: Trigger
+    Happy Havoc, have?'
+  answer: Ultimate Lucky Student
+  tags:
+  - video games
+  - easy
+  options:
+  - Ultimate Lucky Student
+  - Ultimate Unlucky Student
+  - Ultimate Detective
+  - Ultimate Runner
+- question: What is the first Sony PlayStation console that runs on CD?
+  answer: PS
+  tags:
+  - video games
+  - easy
+  options:
+  - PS
+  - PS2
+  - PS3
+  - PS4
+- question: Which game won the "Games for Impact" award in The Game Awards 2015?
+  answer: Life is Strange
+  tags:
+  - video games
+  - medium
+  options:
+  - Life is Strange
+  - Ori and the Blind Forest
+  - Rocket League
+  - 'Metal Gear Solid V: The Phantom Pain'
+- question: 'Marvel vs Capcom 2: New age of Heroes was released in what year?'
+  answer: "2000"
+  tags:
+  - video games
+  - medium
+  options:
+  - "2000"
+  - "2001"
+  - "2003"
+  - "1998"
+- question: Mirror's Edge Catalyst takes place in the City of...?
+  answer: Glass
+  tags:
+  - video games
+  - medium
+  options:
+  - Glass
+  - Mirrors
+  - Purity
+  - Diamonds
+- question: Which survivor in Left 4 Dead sacrificed themself to save the other survivors?
+  answer: Bill
+  tags:
+  - video games
+  - medium
+  options:
+  - Bill
+  - Louis
+  - Francis
+  - Zoey
+- question: What is the name of the first boss the player encounters in the 2017 game,
+    "Little Nightmares"?
+  answer: The Janitor
+  tags:
+  - video games
+  - medium
+  options:
+  - The Janitor
+  - The Warden
+  - The Caretaker
+  - The Overseer
+- question: 'What is the AK-47''s name in Counter Strike: Source?'
+  answer: CV-47
+  tags:
+  - video games
+  - medium
+  options:
+  - CV-47
+  - AK-74
+  - AK
+  - CZ-75
+- question: Who is the villain company in "Stardew Valley"?
+  answer: Joja Co
+  tags:
+  - video games
+  - medium
+  options:
+  - Joja Co
+  - Ronin
+  - Empire
+  - Robotnik Industry's
+- question: 'In "Call of Duty: Black Ops III" Zombies, what does completing all the
+    main easter eggs reward you with?'
+  answer: 1,000,000 XP
+  tags:
+  - video games
+  - medium
+  options:
+  - 1,000,000 XP
+  - Juggernog at the start of each game
+  - 50 Liquid Diviniums
+  - All three options.
+- question: In the game "Red Dead Redemption", what is the name of John Marston's
+    dog?
+  answer: Rufus
+  tags:
+  - video games
+  - medium
+  options:
+  - Rufus
+  - Rutus
+  - Finn
+  - Apollo
+- question: What is the name of the creature that the main character befriends in
+    "The Last Guardian"?
+  answer: Trico
+  tags:
+  - video games
+  - medium
+  options:
+  - Trico
+  - Nico
+  - Wolf
+  - Andazi
+- question: Which pop singer was brought in by SEGA to produce the music for "Sonic
+    the Hedgehog 3"?
+  answer: Michael Jackson
+  tags:
+  - video games
+  - medium
+  options:
+  - Michael Jackson
+  - Prince
+  - George Michael
+  - Vanilla Ice
+- question: In "Overwatch", Coalescence is the name for the ultimate of which hero?
+  answer: Moira
+  tags:
+  - video games
+  - medium
+  options:
+  - Moira
+  - Zenyatta
+  - Torbjorn
+  - Symmetra
+- question: In the game Silent Hill 2, who was James Sunderland's late wife?
+  answer: Mary
+  tags:
+  - video games
+  - medium
+  options:
+  - Mary
+  - Maria
+  - Angela
+  - Laura
+- question: In the game "Subnautica", which feature was removed due to performance
+    issues in 2016?
+  answer: Terraforming
+  tags:
+  - video games
+  - medium
+  options:
+  - Terraforming
+  - Building
+  - Crafting
+  - Multiplayer
+- question: Who is the developer of the game "Rocket League"?
+  answer: Psyonix
+  tags:
+  - video games
+  - medium
+  options:
+  - Psyonix
+  - People can fly
+  - Digital Happiness
+  - Roll7
+- question: In Splatoon 2's Hero Mode, which agent does the player take the role of?
+  answer: Agent 4
+  tags:
+  - video games
+  - medium
+  options:
+  - Agent 4
+  - Agent 1
+  - Agent 2
+  - Agent 3
+- question: How many Star Spirits do you rescue in the Nintendo 64 video game "Paper
+    Mario"?
+  answer: "7"
+  tags:
+  - video games
+  - medium
+  options:
+  - "7"
+  - "5"
+  - "10"
+  - "12"
+- question: Who is the main character of the game series "Ace Attorney" ?
+  answer: Phoenix Wright
+  tags:
+  - video games
+  - medium
+  options:
+  - Phoenix Wright
+  - Winston Payne
+  - Dahlia Hawthorne
+  - Ash Ketchum
+- question: What type of genre is the controversial 2015 game "Hatred"?
+  answer: Shoot 'Em Up
+  tags:
+  - video games
+  - medium
+  options:
+  - Shoot 'Em Up
+  - Point & Click
+  - MMORPG
+  - Simulation
+- question: In the "Pikmin" series, what is the only pikmin type to possess visible
+    ears?
+  answer: Yellow
+  tags:
+  - video games
+  - medium
+  options:
+  - Yellow
+  - Red
+  - White
+  - Winged
+- question: When was Final Fantasy XV released?
+  answer: November 29th, 2016
+  tags:
+  - video games
+  - medium
+  options:
+  - November 29th, 2016
+  - October 25th, 2016
+  - December 31th, 2016
+  - November 30th, 2016
+- question: 'In "Call Of Duty: Zombies", completing which map''s main easter egg will
+    reward you with the achievement, "High Maintenance"?'
+  answer: Die Rise
+  tags:
+  - video games
+  - medium
+  options:
+  - Die Rise
+  - Mob Of The Dead
+  - Origins
+  - Ascension
+- question: Final Fantasy VI was originally released outside Japan under what name?
+  answer: Final Fantasy III
+  tags:
+  - video games
+  - medium
+  options:
+  - Final Fantasy III
+  - Final Fantasy VI
+  - Final Fantasy V
+  - Final Fantasy II
+- question: 'In "Call Of Duty: Zombies", what is the name of Samantha Maxis'' dog?'
+  answer: Fluffy
+  tags:
+  - video games
+  - medium
+  options:
+  - Fluffy
+  - Baxter
+  - Fido
+  - Henry
+- question: Who voices the infamous Citadel Station A.I known as S.H.O.D.A.N, in the
+    System Shock games?
+  answer: Terri Brosius
+  tags:
+  - video games
+  - medium
+  options:
+  - Terri Brosius
+  - Jennifer Hale
+  - Jenn Taylor
+  - Lori Alan
+- question: In the ARPG "Path of Exile," what is the highest amount of sockets that
+    an item can have?
+  answer: "6"
+  tags:
+  - video games
+  - medium
+  options:
+  - "6"
+  - "5"
+  - "4"
+  - "8"
+- question: In the Mario Kart and Smash Bros. Games, Princess Rosalina is considered
+    what weight class?
+  answer: Heavy
+  tags:
+  - video games
+  - medium
+  options:
+  - Heavy
+  - Medium
+  - Light
+  - Light-Medium
+- question: In Pokemon Diamond, Pearl and Platinum, where can a Munchlax be found?
+  answer: Honey Trees
+  tags:
+  - video games
+  - medium
+  options:
+  - Honey Trees
+  - Trading with an NPC
+  - Grass on Route 209
+  - Wayward Cave
+- question: 'Which franchise had a special event hosted in the popular MMORPG Final
+    Fantasy XIV: A Realm Reborn?'
+  answer: Yo-kai Watch
+  tags:
+  - video games
+  - medium
+  options:
+  - Yo-kai Watch
+  - Pokémon
+  - Yu-gi-oh
+  - Buddyfight
+- question: Who voices the character "Vernon Cherry" in "Red Dead Redemption"?
+  answer: Casey Mongillo
+  tags:
+  - video games
+  - medium
+  options:
+  - Casey Mongillo
+  - Tara Strong
+  - Troy Baker
+  - Rob Wiethoff
+- question: When was the game "Roblox" released?
+  answer: "2006"
+  tags:
+  - video games
+  - medium
+  options:
+  - "2006"
+  - "2003"
+  - "2002"
+  - "2007"

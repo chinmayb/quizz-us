@@ -11,32 +11,62 @@
   tags:
   - television
   - easy
+  options:
+  - Helen Wood
+  - Christopher Hall
+  - Pauline Bennett
+  - Pavandeep "Pav" Paul
 - question: On the NBC show Community, whose catch-phrase was "Pop! Pop!"?
   answer: Magnitude
   tags:
   - television
   - easy
+  options:
+  - Magnitude
+  - Star Burns
+  - Leonard
+  - Senoir Chang
 - question: In the show "Tengen Toppa Gurren Lagann" what is the name of the character
     who force everyone to live underground?
   answer: Lordgenome
   tags:
   - television
   - easy
+  options:
+  - Lordgenome
+  - Kingloname
+  - Lord Genome
+  - King Loname
 - question: On the show "Rick and Morty", in episode "Total Rickall", who was a parasite?
   answer: Pencilvester
   tags:
   - television
   - easy
+  options:
+  - Pencilvester
+  - Beth Smith
+  - Summer Smith
+  - Mr. Poopy Butthole
 - question: When did the TV show Rick and Morty first air on Adult Swim?
   answer: "2013"
   tags:
   - television
   - easy
+  options:
+  - "2013"
+  - "2014"
+  - "2016"
+  - "2015"
 - question: In AMC's TV Series "The Walking Dead" what are "Zombies" referred to as?
   answer: Walkers
   tags:
   - television
   - easy
+  options:
+  - Walkers
+  - Creepers
+  - Maggots
+  - Hell Pigs
 - question: In season one of the Netflix political drama "House of Cards", what government
     position does Frank Underwood hold?
   answer: House Majority Whip
@@ -49,11 +79,21 @@
   tags:
   - television
   - easy
+  options:
+  - Pennsylvania
+  - Florida
+  - California
+  - New Jersey
 - question: How many seasons did the Sci-Fi television show "Stargate Universe" have?
   answer: "2"
   tags:
   - television
   - easy
+  options:
+  - "2"
+  - "10"
+  - "5"
+  - "3"
 - question: What TV show featured older women named Blanche, Rose, Dorothy and Sophia?
   answer: The Golden Girls
   tags:
@@ -64,6 +104,11 @@
   tags:
   - television
   - easy
+  options:
+  - Radar
+  - Hawkeye
+  - Hot Lips
+  - Trapper
 - question: How many seasons did "Stargate SG-1" have?
   answer: "10"
   tags:
@@ -75,81 +120,156 @@
   tags:
   - television
   - easy
+  options:
+  - Beth
+  - Rick
+  - Jerry
+  - Morty
 - question: British actor David Morrissey stars as which role in "The Walking Dead"?
   answer: The Governor
   tags:
   - television
   - easy
+  options:
+  - The Governor
+  - Negan
+  - Rick Grimes
+  - Daryl Dixon
 - question: What NBC sitcom once saw two of its characters try to pitch NBC on a sitcom
     about nothing?
   answer: Seinfeld
   tags:
   - television
   - easy
+  options:
+  - Seinfeld
+  - Frasier
+  - Becker
+  - Friends
 - question: In Game of Thrones, what is Littlefinger's real name?
   answer: Petyr Baelish
   tags:
   - television
   - easy
+  options:
+  - Petyr Baelish
+  - Podrick Payne
+  - Lancel Lannister
+  - Torrhen Karstark
 - question: In the show "Futurama" what is Fry's full name?
   answer: Philip J. Fry
   tags:
   - television
   - easy
+  options:
+  - Philip J. Fry
+  - Fry J. Philip
+  - Fry Rodríguez
+  - Fry Philip
 - question: 'In Star Trek: The Next Generation, what is the name of Data''s cat?'
   answer: Spot
   tags:
   - television
   - easy
+  options:
+  - Spot
+  - Mittens
+  - Tom
+  - Kitty
 - question: In the show "Dragonball Z", what is the name of Cell's most powerful attack?
   answer: Solar Kamehameha
   tags:
   - television
   - easy
+  options:
+  - Solar Kamehameha
+  - Super Kamehameha
+  - Cell Kamehameha
+  - Android Kamehameha
 - question: Which character was played by Dustin Diamond in the sitcom 'Saved by the
     Bell'?
   answer: Screech
   tags:
   - television
   - easy
+  options:
+  - Screech
+  - Zack
+  - Mr. Belding
+  - A.C. Slater
 - question: In DuckTales, what is the name of the city where all the main characters
     live?
   answer: Duckburg
   tags:
   - television
   - easy
+  options:
+  - Duckburg
+  - Duckwing
+  - Tailspin
+  - Wingford
 - question: What is the name of the main character in "The Flash" TV series?
   answer: Barry Allen
   tags:
   - television
   - easy
+  options:
+  - Barry Allen
+  - Oliver Queen
+  - Bart Allen
+  - Bruce Wayne
 - question: In the television show Breaking Bad, what is the street name of Walter
     and Jesse's notorious product?
   answer: Blue Sky
   tags:
   - television
   - easy
+  options:
+  - Blue Sky
+  - Baby Blue
+  - Rock Candy
+  - Pure Glass
 - question: What Nickelodeon game show featured a house on the set that the contestants
     would ransack to find hidden objects?
   answer: Finders Keepers
   tags:
   - television
   - easy
+  options:
+  - Finders Keepers
+  - Double Dare
+  - Nickelodeon Guts
+  - Nick Arcade
 - question: In the Star Trek universe, what color is Vulcan blood?
   answer: Green
   tags:
   - television
   - easy
+  options:
+  - Green
+  - Blue
+  - Red
+  - Purple
 - question: Who played the Waitress in the Spam sketch of "Monty Python's Flying Circus"?
   answer: Terry Jones
   tags:
   - television
   - easy
+  options:
+  - Terry Jones
+  - Eric Idle
+  - Graham Chapman
+  - John Cleese
 - question: In Game of Thrones, what continent lies across the Narrow Sea from Westeros?
   answer: Essos
   tags:
   - television
   - easy
+  options:
+  - Essos
+  - Easteros
+  - Westereast
+  - Esuntos
 - question: In "Breaking Bad", Walter White is a high school teacher diagnosed with
     which form of cancer?
   answer: Lung Cancer
@@ -161,11 +281,21 @@
   tags:
   - television
   - easy
+  options:
+  - Dibble
+  - Barbrady
+  - Mahoney
+  - Murphy
 - question: In Supernatural, what's is Sam's brothers name?
   answer: Dean
   tags:
   - television
   - easy
+  options:
+  - Dean
+  - Dave
+  - Steve
+  - Mike
 - question: Which actor portrays "Walter White" in the series "Breaking Bad"?
   answer: Bryan Cranston
   tags:
@@ -177,16 +307,31 @@
   tags:
   - television
   - easy
+  options:
+  - Boston Red Sox
+  - New York Mets
+  - Baltimore Orioles
+  - Milwaukee Brewers
 - question: Who is the main character in the show "Burn Notice"?
   answer: Michael Westen
   tags:
   - television
   - easy
+  options:
+  - Michael Westen
+  - Sam Axe
+  - Fiona Glenanne
+  - Madeline Westen
 - question: Which Star Trek race advances itself through assimilation?
   answer: Borg
   tags:
   - television
   - easy
+  options:
+  - Borg
+  - Vulcan
+  - Betazoid
+  - Klingon
 - question: How many seasons did the Sci-Fi television show "Stargate Atlantis" have?
   answer: "5"
   tags:
@@ -197,6 +342,11 @@
   tags:
   - television
   - easy
+  options:
+  - Amazon
+  - Netflix
+  - BBC
+  - CCTV
 - question: Who played Agent Fox Mulder in the TV sci-fi drama "The X-Files"?
   answer: David Duchovny
   tags:
@@ -212,18 +362,33 @@
   tags:
   - television
   - medium
+  options:
+  - Longclaw
+  - Oathkeeper
+  - Widow's Wail
+  - Needle
 - question: In the original Doctor Who series (1963), fourth doctor Tom Baker's scarf
     was how long?
   answer: 7 Meters
   tags:
   - television
   - medium
+  options:
+  - 7 Meters
+  - 10 Meters
+  - 2 Meters
+  - 5 Meters
 - question: What does Bart sell his soul for in The Simpsons episode 'Bart Sells His
     Soul'?
   answer: $5
   tags:
   - television
   - medium
+  options:
+  - $5
+  - A Copy of Bonestorm 2
+  - $100
+  - A Giant Gobstopper
 - question: What year was Netflix founded?
   answer: "1997"
   tags:
@@ -234,6 +399,11 @@
   tags:
   - television
   - medium
+  options:
+  - Glenn Howerton
+  - Rob McElhenney
+  - Charlie Day
+  - Danny DeVito
 - question: What is the name of the main antagonists in Battlestar Galactica?
   answer: The Cylons
   tags:
@@ -249,16 +419,31 @@
   tags:
   - television
   - medium
+  options:
+  - Seinfeld
+  - Frasier
+  - Cheers
+  - Friends
 - question: What was Nickelodeon's original name?
   answer: Pinwheel
   tags:
   - television
   - medium
+  options:
+  - Pinwheel
+  - MTVKids
+  - KidsTV
+  - Splat!
 - question: Who composed the theme song for The Simpsons?
   answer: Danny Elfman
   tags:
   - television
   - medium
+  options:
+  - Danny Elfman
+  - John Williams
+  - Hans Zimmer
+  - Ennio Morricone
 - question: In the show "The Office" who does Michael Scott eventually end up with?
   answer: Holly Flax
   tags:
@@ -269,12 +454,22 @@
   tags:
   - television
   - medium
+  options:
+  - Marcel
+  - Jojo
+  - George
+  - Champ
 - question: What is the name of the race horse that Tony Soprano becomes attached
     to?
   answer: Pie-O-My
   tags:
   - television
   - medium
+  options:
+  - Pie-O-My
+  - Man o' war
+  - Bada Bing
+  - Honest Earnings
 - question: From what show is the character "James Doakes"?
   answer: Dexter
   tags:
@@ -290,17 +485,32 @@
   tags:
   - television
   - medium
+  options:
+  - Great Dane
+  - Pit bull
+  - Boxer
+  - Doberman Pinscher
 - question: Who was the first Big Brother US winner to win with a perfect game?
   answer: Dan Gheesling
   tags:
   - television
   - medium
+  options:
+  - Dan Gheesling
+  - Ian Terry
+  - Jordan Lloyd
+  - Rachael Reilly
 - question: In Battlestar Galactica (2004), what is the name of the President of the
     Twelve Colonies?
   answer: Laura Roslin
   tags:
   - television
   - medium
+  options:
+  - Laura Roslin
+  - William Adama
+  - Tricia Helfer
+  - Harry Stills
 - question: In the TV series "Person of Interest", who plays the character "Harold
     Finch"?
   answer: Michael Emerson
@@ -312,16 +522,31 @@
   tags:
   - television
   - medium
+  options:
+  - Blakey
+  - Harper
+  - Naily
+  - Gally
 - question: On the NBC show Community what was Star Burns' real name?
   answer: Alex
   tags:
   - television
   - medium
+  options:
+  - Alex
+  - Todd
+  - Neal
+  - Grimus
 - question: How long was Ken Jennings' win streak on Jeopardy?
   answer: "74"
   tags:
   - television
   - medium
+  options:
+  - "74"
+  - "88"
+  - "49"
+  - "62"
 - question: What is Meg's full name in "Family Guy"?
   answer: Megatron Griffin
   tags:
@@ -332,6 +557,11 @@
   tags:
   - television
   - medium
+  options:
+  - The Joker
+  - The Penguin
+  - The Riddler
+  - Mr. Freeze
 - question: Which boxing personality was one of the presenters in the 1999 revival
     of It's a Knockout?
   answer: Frank Bruno
@@ -343,17 +573,32 @@
   tags:
   - television
   - medium
+  options:
+  - May 1, 1999
+  - July 20, 2000
+  - February 6, 2003
+  - June 27, 1997
 - question: What is the title of The Allman Brothers Band instrumental used as the
     theme to the BBC motoring show, 'Top Gear'?
   answer: Jessica
   tags:
   - television
   - medium
+  options:
+  - Jessica
+  - Angela
+  - Erica
+  - Sandra
 - question: How many seasons did the TV show "Donkey Kong Country" last?
   answer: "2"
   tags:
   - television
   - medium
+  options:
+  - "2"
+  - "1"
+  - "4"
+  - "5"
 - question: '"The A Team" first aired in the USA and in the UK in what year?'
   answer: "1983"
   tags:
@@ -364,11 +609,21 @@
   tags:
   - television
   - medium
+  options:
+  - Pawnee, Indiana
+  - Eagleton, Indiana
+  - Pasadena, California
+  - London, England
 - question: This composer worked on the 2003 TV series Battlestar Galatica.
   answer: Bear McCreary
   tags:
   - television
   - medium
+  options:
+  - Bear McCreary
+  - Ramin Djawadi
+  - Jeremy Soule
+  - Harry Gregson-Williams
 - question: What is the name of the "Flash" and "Arrow" spinoff featuring a team of
     characters that have appeared on both shows?
   answer: Legends of Tomorrow
@@ -381,23 +636,43 @@
   tags:
   - television
   - medium
+  options:
+  - Caltech
+  - UCLA
+  - MIT
+  - UC Berkeley
 - question: The 1985 Toyota Corolla "AE86" was the hero car for what anime?
   answer: Initial D
   tags:
   - television
   - medium
+  options:
+  - Initial D
+  - Wangan Midnight
+  - Ghost MF
+  - Ex Driver
 - question: Who co-founded the YouTube Let's Play channel "Game Grumps" alongside
     Newgrounds animator Egoraptor?
   answer: JonTron
   tags:
   - television
   - medium
+  options:
+  - JonTron
+  - Pewdiepie
+  - Tobuscus
+  - Markiplier
 - question: Which movie served as the KTMA pilot episode for the show "Mystery Science
     Theater 3000"?
   answer: The Green Slime
   tags:
   - television
   - medium
+  options:
+  - The Green Slime
+  - The Robot Vs. The Aztec Mummy
+  - The Crawling Eye
+  - Plan 9 From Outer Space
 - question: Who was the original voice actor of Shaggy Rogers in Scooby-Doo?
   answer: Casey Kasem
   tags:
@@ -408,3 +683,260 @@
   tags:
   - television
   - medium
+- question: What TV show is about a grandfather dragging his grandson around on adventures?
+  answer: Rick & Morty
+  tags:
+  - television
+  - easy
+  options:
+  - Rick & Morty
+  - Family Guy
+  - South Park
+  - American Dad
+- question: Who is the star of the AMC series Breaking Bad?
+  answer: Walter White
+  tags:
+  - television
+  - easy
+  options:
+  - Walter White
+  - Saul Goodman
+  - Jesse Pinkman
+  - Skyler White
+- question: In Two and a Half Men, what is Alan Harper's son's name?
+  answer: Jake
+  tags:
+  - television
+  - easy
+  options:
+  - Jake
+  - John
+  - Jeremy
+  - James
+- question: Which show is known for the songs "You are a Pirate", "Cooking by the
+    Book" and "We Are Number One"?
+  answer: LazyTown
+  tags:
+  - television
+  - easy
+  options:
+  - LazyTown
+  - Sofia the First
+  - DuckTales
+  - Tom and Jerry
+- question: Guy's Grocery Games is hosted by which presenter?
+  answer: Guy Fieri
+  tags:
+  - television
+  - easy
+  options:
+  - Guy Fieri
+  - Guy Martin
+  - Guy Ritchie
+  - Ainsley Harriott
+- question: What is the name of Chris's brother in "Everybody Hates Chris"?
+  answer: Drew
+  tags:
+  - television
+  - easy
+  options:
+  - Drew
+  - Jerome
+  - Greg
+  - Joe
+- question: Who was the first ever actor to play "The Doctor" on "Doctor Who"?
+  answer: William Hartnell
+  tags:
+  - television
+  - easy
+  options:
+  - William Hartnell
+  - David Tennant
+  - Peter Capaldi
+  - Tom Baker
+- question: In the show Stranger Things, what is Eleven's favorite breakfast food?
+  answer: Eggo Waffles
+  tags:
+  - television
+  - easy
+  options:
+  - Eggo Waffles
+  - Toast
+  - Captain Crunch
+  - Bacon and Eggs
+- question: What is the name of the planet that the Doctor from television series
+    "Doctor Who" comes from?
+  answer: Gallifrey
+  tags:
+  - television
+  - easy
+  options:
+  - Gallifrey
+  - Sontar
+  - Skaro
+  - Mondas
+- question: What is the real name of the famous spanish humorist, El Risitas?
+  answer: Juan Joya Borga
+  tags:
+  - television
+  - easy
+  options:
+  - Juan Joya Borga
+  - Gabriel Garcia Marquez
+  - Jesus Quintero
+  - Ernesto Guevara
+- question: In which British seaside town was the BBC sitcom "Fawlty Towers" set?
+  answer: Torquay
+  tags:
+  - television
+  - easy
+  options:
+  - Torquay
+  - Blackpool
+  - Bournemouth
+  - Great Yarmouth
+- question: In the original Star Trek TV series, what was Captain James T. Kirk's
+    middle name?
+  answer: Tiberius
+  tags:
+  - television
+  - easy
+  options:
+  - Tiberius
+  - Trevor
+  - Travis
+  - Tyrone
+- question: In "The Big Bang Theory", what is Howard Wolowitz's nickname in World
+    of Warcraft?
+  answer: Wolowizard
+  tags:
+  - television
+  - medium
+  options:
+  - Wolowizard
+  - Sheldor
+  - Rajesh
+  - Priya
+- question: In what year did "The Big Bang Theory" debut on CBS?
+  answer: "2007"
+  tags:
+  - television
+  - medium
+  options:
+  - "2007"
+  - "2008"
+  - "2006"
+  - "2009"
+- question: Out of the 3 Tots in Tots TV, who speaks French in the UK Version and
+    Spanish in the US Version?
+  answer: Tilly
+  tags:
+  - television
+  - medium
+  options:
+  - Tilly
+  - Tom
+  - Tiny
+  - None of the Above
+- question: Which WWF wrestler had the nickname "The Ayatollah of Rock 'N' Rolla"?
+  answer: Chris Jericho
+  tags:
+  - television
+  - medium
+  options:
+  - Chris Jericho
+  - Marty Jannetty
+  - Scott Hall
+  - Shawn Michaels
+- question: In the episode of SpongeBob SquarePants, "Survival of the Idiots", Spongebob
+    called Patrick which nickname?
+  answer: Pinhead
+  tags:
+  - television
+  - medium
+  options:
+  - Pinhead
+  - Starfish
+  - Larry
+  - Dirty Dan
+- question: Who was Firestorm's rival during the original run of UK Robot Wars?
+  answer: Panic Attack
+  tags:
+  - television
+  - medium
+  options:
+  - Panic Attack
+  - Razer
+  - Chaos 2
+  - Hypno Disc
+- question: The first half-hour CGI cartoon, ReBoot, aired on which year?
+  answer: "1994"
+  tags:
+  - television
+  - medium
+  options:
+  - "1994"
+  - "1993"
+  - "1998"
+  - "1999"
+- question: Who was the winner of the 2016 WWE Royal Rumble?
+  answer: Triple H
+  tags:
+  - television
+  - medium
+  options:
+  - Triple H
+  - Roman Reigns
+  - AJ Styles
+  - Dean Ambrose
+- question: Which British writer wrote for both Doctor Who and Sherlock?
+  answer: Steven Moffatt
+  tags:
+  - television
+  - medium
+  options:
+  - Steven Moffatt
+  - Phil Ford
+  - Russell T Davies
+  - Toby Whithouse
+- question: In the Sci-Fi television show Doctor Who, who plays the Tenth Doctor?
+  answer: David Tennant
+  tags:
+  - television
+  - medium
+  options:
+  - David Tennant
+  - William Hartnell
+  - Peter Capaldi
+  - Peter Davison
+- question: Alan Reed is known for providing the voice of which character?
+  answer: Fred Flintstone
+  tags:
+  - television
+  - medium
+  options:
+  - Fred Flintstone
+  - Bugs Bunny
+  - Fangface
+  - G.I. Joe
+- question: What year did the television company BBC officially launch the channel
+    BBC One?
+  answer: "1936"
+  tags:
+  - television
+  - medium
+  options:
+  - "1936"
+  - "1948"
+  - "1932"
+  - "1955"
+- question: What actor portrays Hogan "Wash" Washburne in the TV Show Firefly?
+  answer: Alan Tudyk
+  tags:
+  - television
+  - medium
+  options:
+  - Alan Tudyk
+  - Adam Baldwin
+  - Nathan Fillion
+  - Sean Maher
