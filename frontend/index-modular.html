@@ -35,7 +35,7 @@
             var btn = document.getElementById('theme-toggle');
             function render() {
                 var light = root.getAttribute('data-theme') === 'light';
-                btn.textContent = light ? '🌙' : '☀️';
+                btn.textContent = light ? 'Night mode' : 'Light mode';
                 var label = light ? 'Switch to night mode' : 'Switch to day mode';
                 btn.setAttribute('aria-label', label);
                 btn.title = label;
