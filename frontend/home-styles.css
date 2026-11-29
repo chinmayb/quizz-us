@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
     /* Space Grotesk for the UI, JetBrains Mono for small uppercase labels. */
@@ -22,12 +22,15 @@
 /* Day mode. Applied when the user picks it, or when they have not chosen
    and the OS prefers light (see the inline script in index-modular.html). */
 :root[data-theme="light"] {
-    --bg:      #FDFDFB;
-    --surface: #F3F2EC;
-    --border:  #D9D6CB;
-    --text:    #161616;
-    --muted:   #6B675C;
-    --accent:  #7A6C00;
+    /* Day mode: warm stone paper, carbon ink, hairline rules, one vermilion
+       accent reserved for focus lines, active states and primary actions. */
+    --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+    --bg:      #F6F5F1;
+    --surface: #F2F1ED;
+    --border:  #DCDAD3;
+    --text:    #111111;
+    --muted:   #6B6A65;
+    --accent:  #C9341B;
     --error:   #C62828;
     --success: #2E7D32;
     --warning: #B26A00;
@@ -1012,4 +1015,38 @@ body::before {
 .quiz-card__next-hint,
 .scoreboard__title {
     font-family: var(--font-mono);
+}
+
+/* ─── Day mode: editorial print ───────────────────────────
+   Serif display headings with tight tracking, flat paper panels with a 2px
+   carbon masthead rule, no blur, no shadows. Night mode is unaffected. */
+
+:root[data-theme="light"] .main-title,
+:root[data-theme="light"] .form-title,
+:root[data-theme="light"] .quiz-card__question,
+:root[data-theme="light"] .game-finished__title {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.03em;
+}
+
+:root[data-theme="light"] .quiz-card__question {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+}
+
+:root[data-theme="light"] .form-overlay {
+    background: rgba(246, 245, 241, 0.92);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+:root[data-theme="light"] .form-modal,
+:root[data-theme="light"] .quiz-card,
+:root[data-theme="light"] .scoreboard {
+    background: var(--bg);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    border-top: 2px solid var(--text);
 }
