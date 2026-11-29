@@ -19,7 +19,7 @@ WORKDIR /app
 
 # Copy binary from builder
 COPY --from=builder /app/quizz-us .
-COPY quiz-data.yaml .
+COPY quiz-data ./quiz-data
 
 EXPOSE 8080 9090
 

@@ -44,12 +44,12 @@ Then open your browser to:
 
 ## Custom Questions
 
-Edit `quiz-data.yaml` to add your own questions:
+Add a `*.yaml` file to `quiz-data/custom/` (see its README) and restart:
 
 ```yaml
 - question: "Your question here?"
   answer: "The answer"
-  tags: ["category"]
+  tags: ["category"]   # first tag is the category; new ones show up in the host picker
 ```
 
 ## Documentation
@@ -82,7 +82,7 @@ flowchart LR
         H["HTTP server :$PORT<br/>/playws, /games, /healthz"]
         G["gRPC server :9090 (localhost)<br/>Games service"]
         E["Game engine<br/>GameRegistry + per-game processor"]
-        Q[("quiz-data.yaml<br/>loaded into memory")]
+        Q[("quiz-data/<br/>loaded into memory")]
         H --> G --> E
         Q -.-> E
     end
@@ -99,7 +99,7 @@ Cloudflare only provides DNS: `quiz` is a CNAME to Vercel and `api` is a CNAME t
 2. **Create a game (host).** The frontend `POST`s `/games`. Vercel rewrites this to the backend, where the gRPC-gateway turns it into the `CreateGame` RPC and the server generates a game code, registers the game and the host in the in-memory `GameRegistry`, and returns the code. Locally, `frontend/server.js` proxies this call instead.
 3. **Play.** The browser opens a WebSocket to `/playws` (`pkg/transport/ws`). The WebSocket bridge checks the `Origin` header against the allowlist (`ALLOWED_ORIGINS` plus the built-in defaults), then proxies JSON messages to and from the `Play` bidirectional gRPC stream (`pkg/play/server.go`).
 4. **Join and begin.** A JOIN adds the player to the game. The host's BEGIN starts the game processor goroutine (`pkg/gameengine/quiz`). A player who reconnects is restored with their score and current question.
-5. **Questions and scoring.** The processor picks a random question from the data loaded from `quiz-data.yaml`, broadcasts it to each player's channel, and compares answers case-insensitively. Scores and results go back down each player's stream to the browser.
+5. **Questions and scoring.** The processor picks a random question from the data loaded from `quiz-data/`, broadcasts it to each player's channel, and compares answers case-insensitively. Scores and results go back down each player's stream to the browser.
 
 ```mermaid
 sequenceDiagram
@@ -133,7 +133,7 @@ sequenceDiagram
 | WebSocket bridge | `pkg/transport/ws/` | Upgrades HTTP to WebSocket, enforces the origin allowlist, maps JSON to the `GamePlay` protobuf, serves `/healthz` |
 | gRPC server | `pkg/play/server.go` | `Games` service: `CreateGame` and the bidirectional `Play` stream; one goroutine per player |
 | Game engine | `pkg/gameengine/quiz/` | `GameRegistry` is the source of truth for live games; each game runs a processor goroutine |
-| Quiz data | `pkg/data/`, `quiz-data.yaml` | Parsed at startup into in-memory maps; the server exits if it cannot be parsed |
+| Quiz data | `pkg/data/`, `quiz-data/` | Parsed at startup into in-memory maps; the server exits if it cannot be parsed |
 | API contract | `api/quizz-us.proto` | Edit it, then run `make buf` to regenerate `gen/go/api/` |
 
 ### Local development
@@ -162,10 +162,10 @@ Known limits: games and scores live in memory only. They are lost when the serve
 
 ## Questions
 
-`quiz-data.yaml` is generated from [Open Trivia DB](https://opentdb.com), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); the frontend footer carries the attribution. Regenerate or extend it (about 3 minutes, the API allows one request per 5 s):
+`quiz-data/opentdb/` (one file per category) is generated from [Open Trivia DB](https://opentdb.com), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); the frontend footer carries the attribution. Regenerate or extend it (about 3 minutes, the API allows one request per 5 s):
 
 ```bash
-go run scripts/import_opentdb.go -base quiz-data.yaml -out quiz-data.yaml
+go run scripts/import_opentdb.go -base quiz-data/opentdb -out quiz-data/opentdb
 ```
 
-Only questions with a short, typeable answer that make sense without the multiple-choice options are kept, because answers are matched as case-insensitive text.
+Hand-written questions live in `quiz-data/custom/`, which the importer never touches. Only questions with a short, typeable answer that make sense without the multiple-choice options are kept, because answers are matched as case-insensitive text.
