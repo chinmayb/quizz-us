@@ -338,6 +338,9 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 		return err
 	}
 	answeredCorrectly := make(map[string]bool)
+	// usedWrongAttempt marks players who answered wrongly in a multiple-choice
+	// game; they get exactly one attempt per question.
+	usedWrongAttempt := make(map[string]bool)
 
 	for {
 		select {
@@ -348,6 +351,7 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 				return err
 			}
 			answeredCorrectly = make(map[string]bool)
+			usedWrongAttempt = make(map[string]bool)
 
 		case playerobj := <-g.GamePro.AnswerChan:
 			ans := playerobj.AnswerFromPlayer
@@ -357,11 +361,17 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 			if currentQuestion == nil || ans == nil || ans.Id != currentQuestion.Id {
 				continue
 			}
+			if usedWrongAttempt[pid] {
+				continue // multiple choice allows one attempt per question
+			}
 			correct := quizengine.ValidateAnswer(ctx, ans)
-			// Tell the player right away so a wrong answer can be retried.
+			// Tell the player right away so the outcome is shown.
 			sendAnswerFeedback(code, pid, ans, correct)
 			if !correct {
 				log.Info("Wrong answer", "player", pid)
+				if g.Settings.MultipleChoice {
+					usedWrongAttempt[pid] = true
+				}
 				continue
 			}
 			if answeredCorrectly[pid] {
@@ -390,6 +400,7 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 				return err
 			}
 			answeredCorrectly = make(map[string]bool)
+			usedWrongAttempt = make(map[string]bool)
 
 		case <-g.GamePro.IsGameEnded:
 			if err := broadCastResult(ctx, code); err != nil {

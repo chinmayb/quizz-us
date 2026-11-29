@@ -176,6 +176,7 @@ window.QuizQuestion = {
     attemptMessage() {
       if (this.attemptResult === 'correct') return 'Correct! Waiting for the answer reveal…';
       const last = this.wrongAnswers[this.wrongAnswers.length - 1];
+      if (this.hasOptions) return last ? `"${last}" is not right. No second attempt.` : 'Not right. No second attempt.';
       return last ? `"${last}" is not right. Try again!` : 'Not right. Try again!';
     },
 

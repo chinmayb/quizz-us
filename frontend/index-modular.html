@@ -484,7 +484,9 @@
                         } else {
                             this.wrongAnswers = [...this.wrongAnswers, command.player_answer];
                             this.attemptResult = 'wrong';
-                            this.isSubmitted = false;  // let them try again
+                            // Multiple choice gets one attempt; free text can retry.
+                            const isMultipleChoice = this.currentQuestion.options.length > 0;
+                            this.isSubmitted = isMultipleChoice;
                             this.userAnswer = '';
                         }
                     } else if (command.correct_answer && this.currentQuestion

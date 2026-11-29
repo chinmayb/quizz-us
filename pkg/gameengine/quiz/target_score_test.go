@@ -164,3 +164,38 @@ func TestPlay_StaleAnswerDoesNotCountTowardTarget(t *testing.T) {
 	cancel()
 	<-done
 }
+
+// startMultipleChoiceGame is like startTargetScoreGame but with the game set to
+// multiple choice, so wrong answers lock the player out of that question.
+func startMultipleChoiceGame(t *testing.T, code string) (*Game, chan *pb.GamePlay, context.CancelFunc, chan error) {
+	t.Helper()
+	g, result, cancel, done := startTargetScoreGame(t, code, 0)
+	g.Settings.MultipleChoice = true
+	return g, result, cancel, done
+}
+
+func TestPlay_MultipleChoiceAllowsOneWrongAttempt(t *testing.T) {
+	const code = "MC-ONE-TRY"
+	g, result, cancel, done := startMultipleChoiceGame(t, code)
+	defer cancel()
+
+	wrong := func() {
+		g.GamePro.AnswerChan <- PlayerObj{
+			Player:           &pb.Player{Id: "p1"},
+			AnswerFromPlayer: &data.QuizData{Id: "q1", Answer: "no"},
+		}
+	}
+	wrong()
+	// The second attempt, even a correct one, must not be scored.
+	answerCorrectly(g)
+
+	if _, ok := waitForGameOver(result, 300*time.Millisecond); ok {
+		t.Fatal("unexpected GAME_OVER")
+	}
+	if p := g.players["p1"]; p.Player.Score != 0 {
+		t.Fatalf("expected score 0 after a wrong multiple-choice answer, got %d", p.Player.Score)
+	}
+
+	cancel()
+	<-done
+}
