@@ -1,16 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
-    /* One typeface across the whole app. ABC Diatype is a licensed font
-       (Dinamo); add an @font-face named 'ABC Diatype' to use it. Until then
-       Instrument Sans is the closest free match. */
-    --font: 'ABC Diatype', 'Instrument Sans', -apple-system, 'Segoe UI', sans-serif;
-    --bg:      #0B0B0C;
-    --surface: #151516;
-    --border:  #262626;
-    --text:    #F0EDE6;
-    --muted:   #5A5A5A;
-    --accent:  #F2E040;
+    /* Space Grotesk for the UI, JetBrains Mono for small uppercase labels. */
+    --font: 'Space Grotesk', -apple-system, 'Segoe UI', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    /* Night mode: near-black ground, hairline dividers, zinc secondary text and
+       one muted ochre accent kept for focus states and primary actions. */
+    --bg:      #090909;
+    --surface: #111111;
+    --border:  #242424;
+    --text:    #ECE9E1;
+    --muted:   #8C8C92;
+    --accent:  #C8B428;
     --error:   #FF4444;
     --success: #4CAF50;
     --warning: #FF9800;
@@ -127,7 +128,7 @@ body::before {
 }
 
 .main-title .accent-dot {
-    color: var(--accent);
+    color: var(--text);
 }
 
 .subtitle {
@@ -460,7 +461,7 @@ body::before {
 }
 
 .waiting-room strong {
-    color: var(--accent);
+    color: var(--text);
     letter-spacing: 0.1em;
 }
 
@@ -512,7 +513,7 @@ body::before {
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: var(--accent);
+    background: var(--text);
     flex-shrink: 0;
 }
 
@@ -525,8 +526,8 @@ body::before {
     font-size: 0.55rem;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    color: var(--accent);
-    border: 1px solid var(--accent);
+    color: var(--muted);
+    border: 1px solid var(--border);
     padding: 0.2rem 0.5rem;
 }
 
@@ -943,12 +944,14 @@ body::before {
     gap: 0.9rem;
     padding: 0.65rem 1.25rem;
     border-top: 1px solid var(--border);
+    border-left: 2px solid transparent;
     font-size: 0.95rem;
     color: var(--text);
 }
 
 .scoreboard__item.is-you {
-    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    background: var(--surface);
+    border-left-color: var(--text);
     font-weight: 600;
 }
 
@@ -989,4 +992,24 @@ body::before {
     letter-spacing: -0.02em;
     margin-bottom: 1.25rem;
     color: var(--text);
+}
+
+/* ─── Labels ──────────────────────────────────────────────
+   Small uppercase field and section labels use the mono face with wide
+   tracking; headings and body copy stay in the sans. */
+
+.subtitle,
+.form-label,
+.form-hint,
+.error-message,
+.btn-tertiary,
+.game-header h2,
+.waiting-room h3,
+.players-list h4,
+.you-badge,
+.quiz-card__progress,
+.quiz-card__label,
+.quiz-card__next-hint,
+.scoreboard__title {
+    font-family: var(--font-mono);
 }
