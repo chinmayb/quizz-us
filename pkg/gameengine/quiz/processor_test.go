@@ -108,7 +108,7 @@ func TestBroadCastQuestionFansOutToAllPlayers(t *testing.T) {
 }
 
 func TestResultChannelAllocated(t *testing.T) {
-	result := make(chan *pb.GameSummary)
+	result := make(chan *pb.GamePlay)
 	playObj := &PlayerObj{
 		QuestionForPlayer: make(chan *data.QuizData),
 		Result:            result,
@@ -142,7 +142,7 @@ func TestDisconnectPlayer_SetsStatus(t *testing.T) {
 	player := &PlayerObj{
 		Player:            &pb.Player{Id: playerID, Status: pb.PlayerStatus_PLAYING},
 		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GameSummary, 1),
+		Result:            make(chan *pb.GamePlay, 1),
 	}
 
 	GameRegistry.mu.Lock()
@@ -175,7 +175,7 @@ func TestDisconnectPlayer_CancelsContext(t *testing.T) {
 	player := &PlayerObj{
 		Player:            &pb.Player{Id: playerID, Status: pb.PlayerStatus_PLAYING},
 		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GameSummary, 1),
+		Result:            make(chan *pb.GamePlay, 1),
 		cancelCtx:         cancel,
 	}
 
@@ -206,12 +206,12 @@ func TestBroadcastSkipsDisconnected(t *testing.T) {
 	playing := &PlayerObj{
 		Player:            &pb.Player{Id: "p-playing", Status: pb.PlayerStatus_PLAYING},
 		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GameSummary, 1),
+		Result:            make(chan *pb.GamePlay, 1),
 	}
 	disconnected := &PlayerObj{
 		Player:            &pb.Player{Id: "p-disconnected", Status: pb.PlayerStatus_DISCONNECTED},
 		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GameSummary, 1),
+		Result:            make(chan *pb.GamePlay, 1),
 	}
 
 	GameRegistry.mu.Lock()
@@ -224,7 +224,7 @@ func TestBroadcastSkipsDisconnected(t *testing.T) {
 	GameRegistry.mu.Unlock()
 
 	engine := &stubQuizEngine{question: question}
-	if err := broadCastQuestion(context.Background(), code, engine); err != nil {
+	if _, err := broadCastQuestion(context.Background(), code, engine); err != nil {
 		t.Fatalf("broadCastQuestion: %v", err)
 	}
 
@@ -271,7 +271,7 @@ func TestScoreTrackedInRegistry(t *testing.T) {
 	player := &PlayerObj{
 		Player:            &pb.Player{Id: playerID, Score: 0},
 		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GameSummary, 1),
+		Result:            make(chan *pb.GamePlay, 1),
 	}
 
 	GameRegistry.mu.Lock()
@@ -313,7 +313,7 @@ func TestLastQuestionTracking(t *testing.T) {
 	GameRegistry.mu.Unlock()
 
 	engine := &stubQuizEngine{question: question}
-	if err := broadCastQuestion(context.Background(), code, engine); err != nil {
+	if _, err := broadCastQuestion(context.Background(), code, engine); err != nil {
 		t.Fatalf("broadCastQuestion returned error: %v", err)
 	}
 
@@ -357,7 +357,7 @@ func TestRejoinPlayer_DisconnectedPlayer(t *testing.T) {
 	lastQ := &data.QuizData{Id: "q1", Question: "What?", Answer: "That"}
 
 	oldQ := make(chan *data.QuizData, 1)
-	oldResult := make(chan *pb.GameSummary, 1)
+	oldResult := make(chan *pb.GamePlay, 1)
 
 	player := &PlayerObj{
 		Player:            &pb.Player{Id: playerID, Score: 5, Status: pb.PlayerStatus_DISCONNECTED},
@@ -375,7 +375,7 @@ func TestRejoinPlayer_DisconnectedPlayer(t *testing.T) {
 	GameRegistry.mu.Unlock()
 
 	newQ := make(chan *data.QuizData, 1)
-	newResult := make(chan *pb.GameSummary, 1)
+	newResult := make(chan *pb.GamePlay, 1)
 	_, newCancel := context.WithCancel(context.Background())
 
 	gotQ, ok := RejoinPlayer(code, playerID, newQ, newResult, newCancel)
@@ -418,7 +418,7 @@ func TestRejoinPlayer_PlayingPlayer_KicksOld(t *testing.T) {
 	player := &PlayerObj{
 		Player:            &pb.Player{Id: playerID, Status: pb.PlayerStatus_PLAYING},
 		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GameSummary, 1),
+		Result:            make(chan *pb.GamePlay, 1),
 		cancelCtx:         oldCancel,
 	}
 
@@ -427,7 +427,7 @@ func TestRejoinPlayer_PlayingPlayer_KicksOld(t *testing.T) {
 	GameRegistry.mu.Unlock()
 
 	newQ := make(chan *data.QuizData, 1)
-	newResult := make(chan *pb.GameSummary, 1)
+	newResult := make(chan *pb.GamePlay, 1)
 	_, newCancel := context.WithCancel(context.Background())
 
 	_, ok := RejoinPlayer(code, playerID, newQ, newResult, newCancel)
@@ -458,7 +458,7 @@ func TestRejoinPlayer_NotFound(t *testing.T) {
 	})
 
 	newQ := make(chan *data.QuizData, 1)
-	newResult := make(chan *pb.GameSummary, 1)
+	newResult := make(chan *pb.GamePlay, 1)
 	_, newCancel := context.WithCancel(context.Background())
 
 	gotQ, ok := RejoinPlayer("none", "p1", newQ, newResult, newCancel)
@@ -495,7 +495,7 @@ func TestRejoinPlayer_ScorePreserved(t *testing.T) {
 	player := &PlayerObj{
 		Player:            &pb.Player{Id: playerID, Score: 7, Status: pb.PlayerStatus_DISCONNECTED},
 		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GameSummary, 1),
+		Result:            make(chan *pb.GamePlay, 1),
 	}
 
 	GameRegistry.mu.Lock()
@@ -503,7 +503,7 @@ func TestRejoinPlayer_ScorePreserved(t *testing.T) {
 	GameRegistry.mu.Unlock()
 
 	newQ := make(chan *data.QuizData, 1)
-	newResult := make(chan *pb.GameSummary, 1)
+	newResult := make(chan *pb.GamePlay, 1)
 	_, newCancel := context.WithCancel(context.Background())
 
 	_, ok := RejoinPlayer(code, playerID, newQ, newResult, newCancel)

@@ -312,10 +312,20 @@ func (g *Game) Process(ctx context.Context) error {
 	}
 }
 
-// Play
+// reachedTargetScore reports whether score has hit the game's target. A
+// non-positive target never ends the game.
+func reachedTargetScore(score, target int32) bool {
+	return target > 0 && score >= target
+}
+
+// Play runs the question loop for the game with the default quiz engine.
 func (g *Game) Play(ctx context.Context, code string) error {
+	return g.play(ctx, code, NewQuizEnginer())
+}
+
+func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) error {
 	ticker := time.NewTicker(time.Second * 30)
-	quizengine := NewQuizEnginer()
+	defer ticker.Stop()
 	time.Sleep(1 * time.Second)
 	log.Debug("Begining game")
 
@@ -354,8 +364,14 @@ func (g *Game) Play(ctx context.Context, code string) error {
 				continue // already scored for this question
 			}
 			log.Info("Right answer from player", "player", pid)
-			incrementPlayerScore(g.Code, pid)
+			score, _ := incrementPlayerScore(g.Code, pid)
 			answeredCorrectly[pid] = true
+			if reachedTargetScore(score, g.Settings.TargetScore) {
+				// The first player to reach the target wins; the GAME_OVER
+				// summary carries the final scores, so skip the scoreboard update.
+				log.Info("Target score reached, ending game", "player", pid, "score", score)
+				return broadCastResult(ctx, code)
+			}
 			broadCastScores(code)
 			if players, err := GetAllPlayers(code); err == nil && len(players) > 0 && len(answeredCorrectly) >= len(players) {
 				select {
