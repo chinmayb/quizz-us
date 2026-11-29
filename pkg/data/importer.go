@@ -5,6 +5,7 @@ import (
 	"net/url"
 	"os"
 	"strconv"
+	"strings"
 
 	"gopkg.in/yaml.v2"
 )
@@ -40,22 +41,24 @@ func PopulateRefinedData(quizData []QuizData) {
 	// populate by tags
 	QuizDataByTag = make(map[string][]string)
 	QuizDataRefined = make(map[string]QuizData)
-	for _, data := range quizData {
-		for _, tag := range data.Tags {
-			QuizDataByTag[tag] = append(QuizDataByTag[tag], data.Id)
+
+	// Convert imageSrc strings to URL and assign IDs first, so the tag index
+	// below records real IDs rather than empty strings.
+	for i, quiz := range quizData {
+		quizData[i].Id = strconv.Itoa(i + 1)
+		if quiz.ImageSrc != nil {
+			if parsedURL, err := url.Parse(quiz.ImageSrc.String()); err == nil {
+				quizData[i].ImageSrc = parsedURL
+			}
 		}
 	}
 
-	// Convert imageSrc strings to URL
-	for i, quiz := range quizData {
-		if quiz.ImageSrc != nil {
-			parsedURL, err := url.Parse(quiz.ImageSrc.String())
-			if err != nil {
-				continue
-			}
-			quizData[i].ImageSrc = parsedURL
+	for _, quiz := range quizData {
+		for _, tag := range quiz.Tags {
+			// Lower-cased so category lookups are case-insensitive.
+			key := strings.ToLower(strings.TrimSpace(tag))
+			QuizDataByTag[key] = append(QuizDataByTag[key], quiz.Id)
 		}
-		quiz.Id = strconv.Itoa(i + 1)
 		QuizDataRefined[quiz.Id] = quiz
 	}
 }

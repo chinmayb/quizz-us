@@ -2,8 +2,9 @@ package quiz
 
 import (
 	"context"
+	"fmt"
+	log "log/slog"
 	"math/rand"
-	"strconv"
 	"strings"
 
 	"github.com/chinmayb/quizz-us/pkg/data"
@@ -21,18 +22,54 @@ type QuizEnginer interface {
 }
 
 type quizengine struct {
+	// ids is the pool of question IDs this engine draws from.
+	ids []string
 }
 
-func NewQuizEnginer() QuizEnginer {
-	return &quizengine{}
+// newQuizEnginerFor returns an engine that only draws questions tagged with
+// one of the given categories; with none, it draws from every question.
+func newQuizEnginerFor(categories []string) QuizEnginer {
+	return &quizengine{ids: candidateQuestionIDs(categories)}
+}
+
+// candidateQuestionIDs returns the IDs of questions tagged with any of the
+// categories (case-insensitive). With no categories, or none that match, it
+// returns every question ID so a game can still start.
+func candidateQuestionIDs(categories []string) []string {
+	var ids []string
+	seen := make(map[string]bool)
+	for _, c := range categories {
+		for _, id := range data.QuizDataByTag[strings.ToLower(strings.TrimSpace(c))] {
+			if !seen[id] {
+				seen[id] = true
+				ids = append(ids, id)
+			}
+		}
+	}
+	if len(ids) > 0 {
+		return ids
+	}
+	if len(categories) > 0 {
+		log.Warn("no questions match the requested categories, using all questions", "categories", categories)
+	}
+	all := make([]string, 0, len(data.QuizDataRefined))
+	for id := range data.QuizDataRefined {
+		all = append(all, id)
+	}
+	return all
 }
 
 // ProduceQuestions produce unique question
 func (q *quizengine) ProduceQuestions(ctx context.Context, req any) (chan *data.QuizData, chan error) {
 	questn := make(chan *data.QuizData)
+	ids := q.ids
+	if len(ids) == 0 {
+		errs := make(chan error, 1)
+		errs <- fmt.Errorf("no questions available")
+		return questn, errs
+	}
 	go func() {
-		num := rand.Int31n(int32(len(data.QuizDataRefined))) + 1
-		quizD := data.QuizDataRefined[strconv.Itoa(int(num))]
+		quizD := data.QuizDataRefined[ids[rand.Intn(len(ids))]]
 		questn <- &quizD
 	}()
 	return questn, nil

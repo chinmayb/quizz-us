@@ -304,6 +304,20 @@ body::before {
     margin-bottom: 0.6rem;
 }
 
+.category-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+}
+
+.category-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
 .form-label-row {
     display: flex;
     justify-content: space-between;

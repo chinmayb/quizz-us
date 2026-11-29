@@ -303,7 +303,9 @@ func (g *Game) Process(ctx context.Context) error {
 				log.Info("Processor", "object", p)
 			}
 			g.markStarted(time.Now())
-			g.Play(ctx, gameObj.Code)
+			if err := g.Play(ctx, gameObj.Code); err != nil {
+				log.Error("game stopped with an error", "code", gameObj.Code, "error", err)
+			}
 
 		case <-ctx.Done():
 			log.Info("context done in game processor")
@@ -318,9 +320,9 @@ func reachedTargetScore(score, target int32) bool {
 	return target > 0 && score >= target
 }
 
-// Play runs the question loop for the game with the default quiz engine.
+// Play runs the question loop, drawing questions from the game's categories.
 func (g *Game) Play(ctx context.Context, code string) error {
-	return g.play(ctx, code, NewQuizEnginer())
+	return g.play(ctx, code, newQuizEnginerFor(g.Settings.Categories))
 }
 
 func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) error {
@@ -417,11 +419,13 @@ func (g *Game) revealThenNextQuestion(ctx context.Context, code string, current 
 
 func broadCastQuestion(ctx context.Context, code string, q QuizEnginer) (*data.QuizData, error) {
 	players, _ := GetAllPlayers(code)
-	quizdata, err := q.ProduceQuestions(ctx, nil)
-	if err != nil {
+	quizdata, errs := q.ProduceQuestions(ctx, nil)
+	var question *data.QuizData
+	select {
+	case question = <-quizdata:
+	case err := <-errs:
 		return nil, fmt.Errorf("error in play %v", err)
 	}
-	question := <-quizdata
 	if game, ok := GetGame(code); ok {
 		game.lastQMu.Lock()
 		game.lastQuestion = question

@@ -12,7 +12,13 @@ const HostGameForm = {
         return {
             playerName: '',
             gameKindId: 'quiz',
-            categoriesInput: '',
+            // value is the question tag in quiz-data.yaml
+            categoryOptions: [
+                { value: 'computers', label: 'Science: Computers' },
+                { value: 'history', label: 'History' },
+                { value: 'sports', label: 'Sports' }
+            ],
+            selectedCategories: [],
             questionDurationSeconds: 30,
             targetScore: 10,
             errors: {
@@ -73,15 +79,19 @@ const HostGameForm = {
                     </div>
 
                     <div class="form-group">
-                        <label for="host-categories" class="form-label">Categories (optional)</label>
-                        <input
-                            type="text"
-                            id="host-categories"
-                            v-model="categoriesInput"
-                            placeholder="history, science, sports"
-                            class="form-input"
-                            :disabled="isHosting"
-                        >
+                        <span class="form-label" id="host-categories-label">Categories (optional)</span>
+                        <div class="category-options" role="group" aria-labelledby="host-categories-label">
+                            <label v-for="option in categoryOptions" :key="option.value" class="category-option">
+                                <input
+                                    type="checkbox"
+                                    :value="option.value"
+                                    v-model="selectedCategories"
+                                    :disabled="isHosting"
+                                >
+                                {{ option.label }}
+                            </label>
+                        </div>
+                        <small class="form-hint">Leave all unchecked to include every category.</small>
                     </div>
 
                     <div class="form-group">
@@ -187,10 +197,7 @@ const HostGameForm = {
             this.$emit('start-host', {
                 playerName: this.playerName.trim(),
                 gameKindId: this.gameKindId,
-                categories: this.categoriesInput
-                    .split(',')
-                    .map((value) => value.trim())
-                    .filter((value) => value.length > 0),
+                categories: [...this.selectedCategories],
                 questionDurationSeconds: this.questionDurationSeconds,
                 targetScore: this.targetScore
             });
