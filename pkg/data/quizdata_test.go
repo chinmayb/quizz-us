@@ -153,3 +153,24 @@ func TestShippedQuizData_NoDuplicateQuestions(t *testing.T) {
 		seen[key] = id
 	}
 }
+
+// A question with several tags is stored once (one ID, one file) but is
+// indexed under every tag, so it is found from each category.
+func TestParseQuizData_MultiTagQuestionIndexedUnderEveryTag(t *testing.T) {
+	restoreQuizGlobals(t)
+	root := t.TempDir()
+	writeYAML(t, filepath.Join(root, "custom"), "misc.yaml",
+		"- question: Which 1997 film won 11 Oscars?\n  answer: Titanic\n  tags: [film, history]\n")
+
+	if err := ParseQuizData(root); err != nil {
+		t.Fatal(err)
+	}
+	if len(QuizDataRefined) != 1 {
+		t.Fatalf("want 1 stored question, got %d", len(QuizDataRefined))
+	}
+	for _, tag := range []string{"film", "history"} {
+		if got := QuizDataByTag[tag]; len(got) != 1 || got[0] != "custom-misc-1" {
+			t.Errorf("%s ids = %v, want [custom-misc-1]", tag, got)
+		}
+	}
+}
