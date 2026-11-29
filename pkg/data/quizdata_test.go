@@ -7,7 +7,7 @@ import (
 	"testing"
 )
 
-// TestShippedQuizData guards the quiz-data.yaml that gets deployed: it must
+// TestShippedQuizData guards the quiz-data/ directory that gets deployed: it must
 // parse, be non-trivial in size, and contain no empty or HTML-escaped text.
 func TestShippedQuizData(t *testing.T) {
 	if err := ParseQuizData("../../quiz-data"); err != nil {

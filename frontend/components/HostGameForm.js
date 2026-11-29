@@ -12,7 +12,7 @@ const HostGameForm = {
         return {
             playerName: '',
             gameKindId: 'quiz',
-            // value is the question tag in quiz-data.yaml
+            // value is the question tag in quiz-data/
             categoryOptions: [
                 { value: 'computers', label: 'Science: Computers' },
                 { value: 'history', label: 'History' },
