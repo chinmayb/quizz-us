@@ -24,13 +24,16 @@ type QuizEnginer interface {
 type quizengine struct {
 	// ids is the pool of question IDs this engine draws from.
 	ids []string
+	// multipleChoice keeps each question's options; otherwise they are
+	// stripped so the question is answered as free text.
+	multipleChoice bool
 }
 
 // newQuizEnginerFor returns an engine that only draws questions tagged with
 // one of the given categories; with none, it draws from every question. With
 // multipleChoice it further keeps only questions that have options.
 func newQuizEnginerFor(categories []string, multipleChoice bool) QuizEnginer {
-	return &quizengine{ids: CandidateQuestionIDs(categories, multipleChoice)}
+	return &quizengine{ids: CandidateQuestionIDs(categories, multipleChoice), multipleChoice: multipleChoice}
 }
 
 // CandidateQuestionIDs is the pool of question IDs a game with these settings
@@ -87,6 +90,9 @@ func (q *quizengine) ProduceQuestions(ctx context.Context, req any) (chan *data.
 	}
 	go func() {
 		quizD := data.QuizDataRefined[ids[rand.Intn(len(ids))]]
+		if !q.multipleChoice {
+			quizD.Options = nil // a copy; the stored question keeps its options
+		}
 		questn <- &quizD
 	}()
 	return questn, nil
