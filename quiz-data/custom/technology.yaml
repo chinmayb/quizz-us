@@ -1,0 +1,515 @@
+- question: What was Google's search engine originally called at Stanford?
+  answer: BackRub
+  options:
+  - Googol
+  - BackRub
+  - PageRank
+  - Searchlight
+  tags:
+  - technology
+  - google
+  - history
+  - search
+
+- question: What did Jeff Bezos originally sell when he started Amazon?
+  answer: Books
+  options:
+  - Electronics
+  - Music CDs
+  - Books
+  - Groceries
+  tags:
+  - technology
+  - amazon
+  - history
+  - e-commerce
+
+- question: Who co-founded Apple with Steve Jobs and Steve Wozniak?
+  answer: Ronald Wayne
+  options:
+  - Mike Markkula
+  - Ronald Wayne
+  - Gil Amelio
+  - John Sculley
+  tags:
+  - technology
+  - apple
+  - founders
+
+- question: Microsoft was founded to write software for which early personal computer?
+  answer: Altair 8800
+  options:
+  - Apple II
+  - Commodore PET
+  - Altair 8800
+  - IBM PC
+  tags:
+  - technology
+  - microsoft
+  - history
+  - founders
+
+- question: Facebook first launched as "TheFacebook" for students of which university?
+  answer: Harvard
+  options:
+  - Stanford
+  - MIT
+  - Yale
+  - Harvard
+  tags:
+  - technology
+  - facebook
+  - history
+  - social-media
+
+- question: Twitter started as a side project inside which podcasting company?
+  answer: Odeo
+  options:
+  - Odeo
+  - Blogger
+  - Digg
+  - Flickr
+  tags:
+  - technology
+  - twitter
+  - history
+  - social-media
+
+- question: Nintendo was founded in 1889 to make what product?
+  answer: Hanafuda playing cards
+  options:
+  - Toys
+  - Board games
+  - Hanafuda playing cards
+  - Calculators
+  tags:
+  - technology
+  - nintendo
+  - history
+  - gaming
+
+- question: Nokia began in the 1860s as what kind of business?
+  answer: Paper mill
+  options:
+  - Telegraph operator
+  - Rubber boots maker
+  - Paper mill
+  - Radio factory
+  tags:
+  - technology
+  - nokia
+  - history
+  - telecom
+
+- question: What was the original idea behind YouTube?
+  answer: A video dating site
+  options:
+  - A video dating site
+  - A movie rental service
+  - A music streaming service
+  - A video news channel
+  tags:
+  - technology
+  - youtube
+  - history
+  - video
+
+- question: Instagram started as a check-in app called what?
+  answer: Burbn
+  options:
+  - Foursquare
+  - Burbn
+  - Picplz
+  - Hipstamatic
+  tags:
+  - technology
+  - instagram
+  - history
+  - social-media
+
+- question: Slack grew out of an internal tool built by the team making which online game?
+  answer: Glitch
+  options:
+  - EVE Online
+  - Glitch
+  - Club Penguin
+  - Second Life
+  tags:
+  - technology
+  - slack
+  - history
+  - collaboration
+
+- question: What was Netflix's original business model?
+  answer: DVD rentals by mail
+  options:
+  - Online video streaming
+  - DVD rentals by mail
+  - Original TV production
+  - Video game rentals
+  tags:
+  - technology
+  - netflix
+  - history
+  - streaming
+
+- question: Confinity, the company that became PayPal, first built security software for which kind of device?
+  answer: Handheld devices like the PalmPilot
+  options:
+  - Handheld devices like the PalmPilot
+  - ATMs
+  - Mainframe computers
+  - Smart cards
+  tags:
+  - technology
+  - paypal
+  - history
+  - fintech
+
+- question: Intel founders Gordon Moore and Robert Noyce left which company to start Intel?
+  answer: Fairchild Semiconductor
+  options:
+  - Texas Instruments
+  - Bell Labs
+  - Fairchild Semiconductor
+  - Motorola
+  tags:
+  - technology
+  - intel
+  - founders
+  - semiconductors
+
+- question: What was Oracle's original company name?
+  answer: Software Development Laboratories
+  options:
+  - Relational Software Systems
+  - Database Systems Inc
+  - Software Development Laboratories
+  - Ellison Data Corp
+  tags:
+  - technology
+  - oracle
+  - history
+  - databases
+
+- question: What was the first product made by Hewlett-Packard?
+  answer: Audio oscillator
+  options:
+  - Pocket calculator
+  - Audio oscillator
+  - Inkjet printer
+  - Minicomputer
+  tags:
+  - technology
+  - hp
+  - history
+  - founders
+
+- question: Who were the original founders of Tesla in 2003?
+  answer: Martin Eberhard and Marc Tarpenning
+  options:
+  - Elon Musk and JB Straubel
+  - Martin Eberhard and Marc Tarpenning
+  - Ian Wright and Elon Musk
+  - Marc Tarpenning and JB Straubel
+  tags:
+  - technology
+  - tesla
+  - founders
+  - automotive
+
+- question: What was SpaceX's founding goal in 2002?
+  answer: Make space travel cheaper and enable settling Mars
+  options:
+  - Build a global satellite internet
+  - Make space travel cheaper and enable settling Mars
+  - Mine asteroids
+  - Launch tourist flights to the Moon
+  tags:
+  - technology
+  - spacex
+  - founders
+  - aerospace
+
+- question: Airbnb started as "AirBed & Breakfast" by renting out what?
+  answer: Air mattresses in a San Francisco apartment
+  options:
+  - Spare rooms in London
+  - Air mattresses in a San Francisco apartment
+  - Campervans
+  - Vacation cabins
+  tags:
+  - technology
+  - airbnb
+  - history
+  - startups
+
+- question: What was Uber's original name?
+  answer: UberCab
+  options:
+  - Cabify
+  - UberCab
+  - Taxify
+  - GetTaxi
+  tags:
+  - technology
+  - uber
+  - history
+  - startups
+
+- question: What problem inspired Drew Houston to create Dropbox?
+  answer: He forgot his USB flash drive on a bus
+  options:
+  - He lost a laptop at an airport
+  - He forgot his USB flash drive on a bus
+  - His hard drive crashed
+  - His email attachments kept bouncing
+  tags:
+  - technology
+  - dropbox
+  - founders
+  - cloud
+
+- question: Linus Torvalds first wrote Linux for PCs using which processor?
+  answer: Intel 80386
+  options:
+  - Motorola 68000
+  - MIPS R3000
+  - Zilog Z80
+  - Intel 80386
+  tags:
+  - technology
+  - linux
+  - history
+  - open-source
+
+- question: GitHub is built around which version control system?
+  answer: Git
+  options:
+  - Subversion
+  - Mercurial
+  - Git
+  - Perforce
+  tags:
+  - technology
+  - github
+  - history
+  - open-source
+
+- question: Atlassian's Jira name is a shortened form of which Japanese name?
+  answer: Gojira
+  options:
+  - Gojira
+  - Jiro
+  - Jirai
+  - Kaiju
+  tags:
+  - technology
+  - atlassian
+  - history
+  - software
+
+- question: Cisco's name comes from which city?
+  answer: San Francisco
+  options:
+  - San Jose
+  - San Francisco
+  - Sacramento
+  - San Diego
+  tags:
+  - technology
+  - cisco
+  - history
+  - networking
+
+- question: Cisco's founders originally built routers to connect what?
+  answer: Separate computer networks at Stanford
+  options:
+  - Telephone exchanges
+  - Separate computer networks at Stanford
+  - Cable TV systems
+  - Military radio networks
+  tags:
+  - technology
+  - cisco
+  - founders
+  - networking
+
+- question: IBM was originally formed in 1911 under what name?
+  answer: Computing-Tabulating-Recording Company
+  options:
+  - International Calculating Machines
+  - Business Machines Corporation
+  - Computing-Tabulating-Recording Company
+  - Hollerith Tabulator Works
+  tags:
+  - technology
+  - ibm
+  - history
+
+- question: Samsung began in 1938 as a trading company exporting what?
+  answer: Dried fish, fruit, and noodles
+  options:
+  - Silk and cotton
+  - Dried fish, fruit, and noodles
+  - Radios and batteries
+  - Rice and tea
+  tags:
+  - technology
+  - samsung
+  - history
+
+- question: Adobe is named after a creek near the home of co-founder John Warnock. Which creek?
+  answer: Adobe Creek
+  options:
+  - Stevens Creek
+  - San Tomas Creek
+  - Adobe Creek
+  - Coyote Creek
+  tags:
+  - technology
+  - adobe
+  - history
+  - founders
+
+- question: Wikipedia grew out of which earlier project?
+  answer: Nupedia
+  options:
+  - Nupedia
+  - Encarta
+  - Everything2
+  - Infopedia
+  tags:
+  - technology
+  - wikipedia
+  - history
+
+- question: What was Marc Benioff's founding vision for Salesforce?
+  answer: Deliver software over the internet instead of installing it
+  options:
+  - Build the fastest database
+  - Deliver software over the internet instead of installing it
+  - Sell cheaper desktop CRM licenses
+  - Make email marketing free
+  tags:
+  - technology
+  - salesforce
+  - founders
+  - cloud
+  - saas
+
+- question: Eric Yuan founded Zoom after working on which product at Cisco?
+  answer: Webex
+  options:
+  - Jabber
+  - Webex
+  - TelePresence
+  - Meraki
+  tags:
+  - technology
+  - zoom
+  - founders
+  - video
+
+- question: What was the original startup pitch of Reddit's founders to Y Combinator?
+  answer: A mobile app for ordering food
+  options:
+  - A news aggregator
+  - A mobile app for ordering food
+  - A social bookmarking tool
+  - A photo sharing app
+  tags:
+  - technology
+  - reddit
+  - founders
+  - startups
+
+- question: Spotify was created in Sweden as an alternative to what?
+  answer: Music piracy
+  options:
+  - CD stores
+  - Radio stations
+  - Music piracy
+  - Karaoke bars
+  tags:
+  - technology
+  - spotify
+  - history
+  - streaming
+
+- question: Shopify began as an online store selling what?
+  answer: Snowboards
+  options:
+  - Snowboards
+  - Books
+  - Skateboards
+  - Coffee
+  tags:
+  - technology
+  - shopify
+  - history
+  - e-commerce
+
+- question: Nvidia's founders reportedly planned the company at which kind of place?
+  answer: A Denny's diner
+  options:
+  - A garage
+  - A university lab
+  - A Denny's diner
+  - A hotel lobby
+  tags:
+  - technology
+  - nvidia
+  - founders
+  - semiconductors
+
+- question: Docker began as an internal project at which platform-as-a-service company?
+  answer: dotCloud
+  options:
+  - Heroku
+  - dotCloud
+  - Joyent
+  - Engine Yard
+  tags:
+  - technology
+  - docker
+  - history
+  - containers
+
+- question: Netscape co-founder Marc Andreessen previously co-created which web browser?
+  answer: Mosaic
+  options:
+  - Lynx
+  - Mosaic
+  - Opera
+  - Internet Explorer
+  tags:
+  - technology
+  - netscape
+  - founders
+  - browsers
+
+- question: Sony's first product, which was not a success, was what?
+  answer: An electric rice cooker
+  options:
+  - A transistor radio
+  - An electric rice cooker
+  - A tape recorder
+  - A television
+  tags:
+  - technology
+  - sony
+  - history
+
+- question: What was Yahoo! originally called?
+  answer: Jerry and David's Guide to the World Wide Web
+  options:
+  - Web Crawler Pro
+  - Jerry and David's Guide to the World Wide Web
+  - Stanford Web Index
+  - The Internet Directory
+  tags:
+  - technology
+  - yahoo
+  - history
+  - search

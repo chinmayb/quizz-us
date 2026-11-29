@@ -61,7 +61,7 @@ func TestShippedQuizData_HasHostCategories(t *testing.T) {
 	if err := ParseQuizData("../../quiz-data"); err != nil {
 		t.Fatalf("ParseQuizData: %v", err)
 	}
-	for _, tag := range []string{"computers", "history", "sports"} {
+	for _, tag := range []string{"computers", "history", "sports", "technology"} {
 		if n := len(QuizDataByTag[tag]); n < 10 {
 			t.Errorf("category %q has %d questions, want at least 10", tag, n)
 		}
@@ -182,7 +182,7 @@ func TestShippedQuizData_HostCategoriesHaveMultipleChoice(t *testing.T) {
 	if err := ParseQuizData("../../quiz-data"); err != nil {
 		t.Fatal(err)
 	}
-	for _, tag := range []string{"computers", "history", "sports"} {
+	for _, tag := range []string{"computers", "history", "sports", "technology"} {
 		n := 0
 		for _, id := range QuizDataByTag[tag] {
 			if len(QuizDataRefined[id].Options) > 0 {

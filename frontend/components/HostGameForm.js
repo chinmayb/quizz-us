@@ -16,7 +16,8 @@ const HostGameForm = {
             categoryOptions: [
                 { value: 'computers', label: 'Science: Computers' },
                 { value: 'history', label: 'History' },
-                { value: 'sports', label: 'Sports' }
+                { value: 'sports', label: 'Sports' },
+                { value: 'technology', label: 'Technology' }
             ],
             selectedCategories: [],
             // 'text' = type the answer, 'choice' = pick from options
