@@ -73,7 +73,7 @@ func WSHandler(ctx context.Context, log log.Logger, client pb.GamesClient) *http
 		w.WriteHeader(http.StatusOK)
 		_, _ = w.Write([]byte("ok"))
 	})
-	httpMux.HandleFunc("/playws",func(w http.ResponseWriter, r *http.Request) {
+	httpMux.HandleFunc("/playws", func(w http.ResponseWriter, r *http.Request) {
 		// Upgrade HTTP connection to WebSocket
 		ws, err := upgrader.Upgrade(w, r, nil)
 		if err != nil {

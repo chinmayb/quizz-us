@@ -13,7 +13,7 @@ const (
 )
 
 var (
-	gameCodeAlphabet   = []byte("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789")
+	gameCodeAlphabet    = []byte("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789")
 	errCodeGenExhausted = errors.New("unable to generate a unique game code")
 )
 

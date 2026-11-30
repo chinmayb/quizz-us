@@ -14,14 +14,14 @@ import (
 
 type QuizData struct {
 	Id       string
-	Question string   `yaml:question`
-	Answer   string   `yaml:answer`
-	ImageSrc *url.URL `yaml:imageSrc`
-	Tags     []string `yaml:tags`
+	Question string   `yaml:"question"`
+	Answer   string   `yaml:"answer"`
+	ImageSrc *url.URL `yaml:"imageSrc"`
+	Tags     []string `yaml:"tags"`
 	// Options are optional multiple-choice choices; one must equal Answer.
 	// Empty means the question is answered as free text.
 	Options []string `yaml:"options"`
-	Hints   []string `yaml:hints`
+	Hints   []string `yaml:"hints"`
 }
 
 // RefinedQUizdata groups by tags and serial
