@@ -140,7 +140,7 @@ func WSHandler(ctx context.Context, log log.Logger, client pb.GamesClient) *http
 							log.Error("failed to send stream error to websocket client", "reason", writeErr)
 						}
 					}
-					if writeErr := ws.WriteMessage(websocket.CloseMessage, websocket.FormatCloseMessage(websocket.CloseNormalClosure, "gRPC stream closed")); writeErr != nil {
+					if writeErr := writeCloseFrame(ws, "gRPC stream closed"); writeErr != nil {
 						log.Error("WebSocket close message error", "reason", writeErr)
 					}
 					return
@@ -320,6 +320,12 @@ func clientFacingStreamError(err error) (string, bool) {
 		return st.Message(), true
 	}
 	return "", false
+}
+
+// writeCloseFrame sends a normal-closure close frame. The payload must start
+// with a 2-byte status code; raw text would be misread as one (a protocol error).
+func writeCloseFrame(ws *websocket.Conn, reason string) error {
+	return ws.WriteMessage(websocket.CloseMessage, websocket.FormatCloseMessage(websocket.CloseNormalClosure, reason))
 }
 
 func writeWebSocketError(ws *websocket.Conn, message string) error {
