@@ -175,8 +175,8 @@ type PlayServer struct {
 }
 
 func initGame(_ context.Context, code string, hostID string, settings *quiz.GameSettings) (*quiz.Game, error) {
-	gameChan := make(chan quiz.GamePro)
-	ansChan := make(chan quiz.PlayerObj)
+	gameChan := make(chan quiz.GamePro, 1)   // a BEGIN that arrives mid-start is dropped, not queued behind the game
+	ansChan := make(chan quiz.PlayerObj, 64) // answers queue while the loop is busy (e.g. the reveal pause)
 	p := quiz.NewGameProcessor(gameChan, ansChan)
 	p.Code = code
 	p.HostID = hostID
@@ -365,6 +365,17 @@ func broadcastLobby(code string) {
 	}
 }
 
+// answerSendTimeout bounds how long a player's stream waits for a busy game
+// loop; an answer that misses it is dropped (its window is long closed).
+var answerSendTimeout = time.Second
+
+// errGameNotFound is returned for in-game requests to a game that no longer
+// exists (e.g. after a server restart). NotFound is forwarded to the client,
+// which then leaves the dead game instead of silently doing nothing.
+func errGameNotFound(code string) error {
+	return status.Errorf(codes.NotFound, "Game %s not found. It may have ended; create a new game or check the code.", code)
+}
+
 /*
 Play logic-
 if p1/p2:
@@ -377,13 +388,6 @@ if p1/p2:
 if host:
 1) p1 actions + begin the game
 */
-// errGameNotFound is returned for in-game requests to a game that no longer
-// exists (e.g. after a server restart). NotFound is forwarded to the client,
-// which then leaves the dead game instead of silently doing nothing.
-func errGameNotFound(code string) error {
-	return status.Errorf(codes.NotFound, "Game %s not found. It may have ended; create a new game or check the code.", code)
-}
-
 func (p *PlayServer) Play(stream pb.Games_PlayServer) error {
 	qForPlayChan := make(chan *data.QuizData)
 	playObj := &quiz.PlayerObj{
@@ -471,8 +475,12 @@ func (p *PlayServer) Play(stream pb.Games_PlayServer) error {
 				return fmt.Errorf("only the host can begin the game")
 			}
 			gp := quiz.GamePro{Code: code}
-			p.GamePro.BeginGame <- gp
-			log.Info("sent")
+			select {
+			case p.GamePro.BeginGame <- gp:
+				log.Info("sent")
+			default: // a start is already pending or the game is running
+				log.Info("ignoring BEGIN: game already starting")
+			}
 		}
 
 		// Check if the player left
@@ -497,7 +505,13 @@ func (p *PlayServer) Play(stream pb.Games_PlayServer) error {
 			if !ok {
 				return errGameNotFound(code)
 			}
-			proc.GamePro.AnswerChan <- p
+			select {
+			case proc.GamePro.AnswerChan <- p:
+			case <-time.After(answerSendTimeout):
+				log.Warn("dropping answer: game loop busy", "player", in.GetId())
+			case <-stream.Context().Done():
+				return stream.Context().Err()
+			}
 		}
 	}
 }

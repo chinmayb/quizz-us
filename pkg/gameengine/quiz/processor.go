@@ -385,6 +385,9 @@ func (g *Game) Process(ctx context.Context) error {
 		select {
 		// TODO crashes needs to be handled from a reconciler if a game is running & stuck for a while
 		case gameObj := <-g.GamePro.BeginGame:
+			if g.Status != GameStatusNotStarted {
+				continue // a duplicate BEGIN queued while the game was running
+			}
 			// check code and verify
 			if _, ok := GetGame(gameObj.Code); !ok {
 				return fmt.Errorf("no playing registry found")

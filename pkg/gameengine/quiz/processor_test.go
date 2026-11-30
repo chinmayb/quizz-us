@@ -270,3 +270,24 @@ func TestRemoveGameIfAbandoned(t *testing.T) {
 		})
 	}
 }
+
+func TestProcess_IgnoresBeginOnceStarted(t *testing.T) {
+	resetRegistry()
+	t.Cleanup(resetRegistry)
+	g := NewGameProcessor(make(chan GamePro, 1), nil)
+	g.Code = "DUP"
+	g.Status = GameStatusFinished // the game already ran
+	AddGame("DUP", g)
+
+	ctx, cancel := context.WithCancel(context.Background())
+	done := make(chan error, 1)
+	go func() { done <- g.Process(ctx) }()
+	g.GamePro.BeginGame <- GamePro{Code: "DUP"}
+	time.Sleep(100 * time.Millisecond)
+	cancel()
+	<-done
+
+	if g.Status != GameStatusFinished {
+		t.Fatalf("a late BEGIN restarted the game: status %v", g.Status)
+	}
+}
