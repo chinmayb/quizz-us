@@ -43,7 +43,7 @@ type GameSettings struct {
 // maxFreeTextAttempts caps wrong guesses per player per question in free-text
 // games, so the per-answer feedback can't be used to brute-force the answer.
 // Multiple-choice games allow a single attempt.
-const maxFreeTextAttempts = 3
+const maxFreeTextAttempts = 7
 
 // questionDuration returns the per-question answer window, falling back to the
 // default when the settings leave it unset.
