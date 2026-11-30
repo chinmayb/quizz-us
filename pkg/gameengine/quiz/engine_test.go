@@ -110,3 +110,26 @@ func TestNextQuestion_NoQuestionsIsAnError(t *testing.T) {
 		t.Fatal("broadCastQuestion must surface the error")
 	}
 }
+
+func TestNextQuestion_NoRepeatsUntilPoolIsUsedUp(t *testing.T) {
+	loadQuestions(t, sampleQuestions())
+	pool := CandidateQuestionIDs(nil, false)
+	engine := newQuizEnginerFor(nil, false)
+
+	for pass := 1; pass <= 3; pass++ {
+		seen := map[string]bool{}
+		for range pool {
+			q, err := engine.NextQuestion()
+			if err != nil {
+				t.Fatal(err)
+			}
+			if seen[q.Id] {
+				t.Fatalf("pass %d repeated question %s before the pool was used up", pass, q.Id)
+			}
+			seen[q.Id] = true
+		}
+		if len(seen) != len(pool) {
+			t.Fatalf("pass %d covered %d of %d questions", pass, len(seen), len(pool))
+		}
+	}
+}

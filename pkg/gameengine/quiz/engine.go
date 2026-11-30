@@ -23,8 +23,11 @@ type QuizEnginer interface {
 }
 
 type quizengine struct {
-	// ids is the pool of question IDs this engine draws from.
-	ids []string
+	// ids is the pool of question IDs this engine draws from. It is shuffled
+	// and walked in order, so a question repeats only after the whole pool
+	// has been asked. Only the game's loop calls NextQuestion, so no lock.
+	ids  []string
+	next int
 	// multipleChoice keeps each question's options; otherwise they are
 	// stripped so the question is answered as free text.
 	multipleChoice bool
@@ -80,13 +83,18 @@ func candidateQuestionIDs(categories []string) []string {
 	return all
 }
 
-// NextQuestion draws a random question. Options are stripped unless the game
-// is multiple choice; the stored question keeps them.
+// NextQuestion returns the next question of a shuffled pass over the pool
+// (reshuffled once it is used up). Options are stripped unless the game is
+// multiple choice; the stored question keeps them.
 func (q *quizengine) NextQuestion() (*data.QuizData, error) {
 	if len(q.ids) == 0 {
 		return nil, fmt.Errorf("no questions available")
 	}
-	quizD := data.QuizDataRefined[q.ids[rand.Intn(len(q.ids))]]
+	if q.next == 0 {
+		rand.Shuffle(len(q.ids), func(i, j int) { q.ids[i], q.ids[j] = q.ids[j], q.ids[i] })
+	}
+	quizD := data.QuizDataRefined[q.ids[q.next]]
+	q.next = (q.next + 1) % len(q.ids)
 	if !q.multipleChoice {
 		quizD.Options = nil // a copy
 	}
