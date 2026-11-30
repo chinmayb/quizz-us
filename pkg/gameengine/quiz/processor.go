@@ -196,6 +196,30 @@ func updatePlayerScore(gameID string, playerID string, score int32) {
 	}
 }
 
+// allConnectedDone reports whether every connected player in the game satisfies
+// done. Disconnected players never block the game. It is false when nobody is
+// connected, so an empty game doesn't skip through questions.
+func allConnectedDone(code string, done func(playerID string) bool) bool {
+	GameRegistry.mu.RLock()
+	defer GameRegistry.mu.RUnlock()
+
+	game, ok := GameRegistry.games[code]
+	if !ok {
+		return false
+	}
+	connected := 0
+	for id, p := range game.players {
+		if p == nil || p.Player.Status == pb.PlayerStatus_DISCONNECTED {
+			continue
+		}
+		connected++
+		if !done(id) {
+			return false
+		}
+	}
+	return connected > 0
+}
+
 // incrementPlayerScore adds a point to the registry's player and returns the
 // new score. The player object that arrives with an answer is only a stub
 // carrying the ID, so the score must be changed on the registry copy.
@@ -382,6 +406,9 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 	// deadline is when answers to the current question stop being accepted.
 	// It is enforced server-side, independent of any client countdown.
 	deadline := time.Now().Add(dur)
+	answeredCorrectly := make(map[string]bool)
+	// wrongAttempts counts wrong answers per player for the current question.
+	wrongAttempts := make(map[string]int)
 	// resetWindow restarts the answer window for a freshly broadcast question.
 	resetWindow := func() {
 		if !timer.Stop() {
@@ -392,6 +419,24 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 		}
 		timer.Reset(dur)
 		deadline = time.Now().Add(dur)
+		// Drop an "everyone answered" signal left over from the previous question.
+		select {
+		case <-g.GamePro.areAllAnsweredRight:
+		default:
+		}
+	}
+	// advanceIfEveryoneDone moves on early once each connected player has
+	// answered correctly or used up their attempts, instead of waiting for the
+	// timer.
+	advanceIfEveryoneDone := func() {
+		if allConnectedDone(code, func(id string) bool {
+			return answeredCorrectly[id] || wrongAttempts[id] >= g.maxAttempts()
+		}) {
+			select {
+			case g.GamePro.areAllAnsweredRight <- true:
+			default:
+			}
+		}
 	}
 	time.Sleep(1 * time.Second)
 	log.Debug("Begining game")
@@ -400,9 +445,6 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 	if err != nil {
 		return err
 	}
-	answeredCorrectly := make(map[string]bool)
-	// wrongAttempts counts wrong answers per player for the current question.
-	wrongAttempts := make(map[string]int)
 	resetWindow()
 
 	for {
@@ -440,6 +482,7 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 			if !correct {
 				log.Info("Wrong answer", "player", pid)
 				wrongAttempts[pid]++
+				advanceIfEveryoneDone()
 				continue
 			}
 			if answeredCorrectly[pid] {
@@ -455,12 +498,7 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 				return broadCastResult(ctx, code)
 			}
 			broadCastScores(code)
-			if players, err := GetAllPlayers(code); err == nil && len(players) > 0 && len(answeredCorrectly) >= len(players) {
-				select {
-				case g.GamePro.areAllAnsweredRight <- true:
-				default:
-				}
-			}
+			advanceIfEveryoneDone()
 
 		case <-g.GamePro.areAllAnsweredRight:
 			currentQuestion, err = g.revealThenNextQuestion(ctx, code, currentQuestion, quizengine)
