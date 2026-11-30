@@ -375,6 +375,10 @@
                 
                 disconnectWebSocket() {
                     if (this.websocket) {
+                        // Detach handlers so late frames from the old game can't touch new state.
+                        this.websocket.onmessage = null;
+                        this.websocket.onclose = null;
+                        this.websocket.onerror = null;
                         this.websocket.close(1000, 'User disconnected');
                         this.websocket = null;
                         this.isConnected = false;
@@ -588,6 +592,7 @@
                     this.playerName = gameData.playerName;
                     this.gameCode = gameData.gameCode;
                     this.isHost = false; // Joining players are not hosts
+                    this.resetGameState();
                     
                     // Establish WebSocket connection first
                     this.showToast('info', 'Connecting to server...', 'ℹ️');
@@ -630,6 +635,7 @@
                     this.isHosting = true;
                     this.playerName = gameData.playerName;
                     this.isHost = true; // Mark this user as the host
+                    this.resetGameState();
 
                     if (!this.playerId) {
                         this.playerId = 'player_' + Math.random().toString(36).substr(2, 9);
@@ -695,6 +701,21 @@
                     this.showToast('info', 'Starting game...', '�');
                 },
                 
+                // Clear everything that belongs to the previous game so a new host or
+                // join in the same tab starts with an empty lobby.
+                resetGameState() {
+                    this.players = [];
+                    this.gameState = 'waiting';
+                    this.currentQuestion = null;
+                    this.currentQuestionNumber = 0;
+                    this.userAnswer = '';
+                    this.isSubmitted = false;
+                    this.showResult = false;
+                    this.isCorrect = false;
+                    this.wrongAnswers = [];
+                    this.attemptResult = '';
+                },
+
                 leaveGame() {
                     if (this.gameCode) {
                         this.sendGamePlayAction('END');
@@ -707,10 +728,7 @@
                     this.gameCode = null;
                     this.playerName = null;
                     this.isHost = false;
-                    this.gameState = 'waiting';
-                    this.currentQuestion = null;
-                    this.currentQuestionNumber = 0;
-                    this.userAnswer = '';
+                    this.resetGameState();
                     this.isJoining = false;
                     this.isHosting = false;
                     
