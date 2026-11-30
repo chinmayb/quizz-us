@@ -18,7 +18,8 @@ const HostGameForm = {
                 { value: 'general-knowledge', label: 'General Knowledge', tags: ['general knowledge'] },
                 { value: 'science-tech', label: 'Science & Technology', tags: ['computers', 'technology'] },
                 { value: 'history', label: 'History', tags: ['history'] },
-                { value: 'sports', label: 'Sports', tags: ['sports'] }
+                { value: 'sports', label: 'Sports', tags: ['sports'] },
+                { value: 'indian-mythology', label: 'Indian Mythology', tags: ['indian mythology'] }
             ],
             selectedCategories: [],
             // 'text' = type the answer, 'choice' = pick from options
@@ -110,7 +111,6 @@ const HostGameForm = {
                                 Multiple choice
                             </label>
                         </div>
-                        <small class="form-hint">Multiple choice only uses questions that have answer options.</small>
                     </div>
 
                     <div class="form-group">

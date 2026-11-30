@@ -1,0 +1,296 @@
+# Indian mythology: the Ramayana, the Mahabharata and the Puranic gods. Hand-written; the importer never touches this directory.
+
+- question: "Who is the king of Lanka in the Ramayana?"
+  answer: "Ravana"
+  tags: ["indian mythology", "easy"]
+  options: ["Ravana", "Kumbhakarna", "Vibhishana", "Indrajit"]
+
+- question: "Who is Rama's wife?"
+  answer: "Sita"
+  tags: ["indian mythology", "easy"]
+  options: ["Sita", "Radha", "Urmila", "Draupadi"]
+
+- question: "Which devoted follower of Rama leapt across the ocean to Lanka?"
+  answer: "Hanuman"
+  tags: ["indian mythology", "easy"]
+  options: ["Hanuman", "Sugriva", "Jambavan", "Angada"]
+
+- question: "Who was Rama's father?"
+  answer: "Dasharatha"
+  tags: ["indian mythology", "easy"]
+  options: ["Dasharatha", "Janaka", "Vasishtha", "Bharata"]
+
+- question: "Which queen demanded that Rama be exiled for fourteen years?"
+  answer: "Kaikeyi"
+  tags: ["indian mythology", "easy"]
+  options: ["Kaikeyi", "Kausalya", "Sumitra", "Mandodari"]
+
+- question: "Which brother accompanied Rama and Sita into exile?"
+  answer: "Lakshmana"
+  tags: ["indian mythology", "easy"]
+  options: ["Lakshmana", "Bharata", "Shatrughna", "Vibhishana"]
+
+- question: "Which brother of Rama ruled Ayodhya in his name, keeping Rama's sandals on the throne?"
+  answer: "Bharata"
+  tags: ["indian mythology", "easy"]
+  options: ["Bharata", "Lakshmana", "Shatrughna", "Dasharatha"]
+
+- question: "Which sage composed the Ramayana?"
+  answer: "Valmiki"
+  tags: ["indian mythology", "easy"]
+  options: ["Valmiki", "Vyasa", "Tulsidas", "Kalidasa"]
+
+- question: "Which demon took the form of a golden deer to lure Rama away?"
+  answer: "Maricha"
+  tags: ["indian mythology", "easy"]
+  options: ["Maricha", "Subahu", "Khara", "Tataka"]
+
+- question: "Which bird king tried to save Sita from Ravana?"
+  answer: "Jatayu"
+  tags: ["indian mythology", "easy"]
+  options: ["Jatayu", "Sampati", "Garuda", "Arun"]
+
+- question: "Rama broke the bow of which god to win Sita's hand?"
+  answer: "Shiva"
+  tags: ["indian mythology", "easy"]
+  options: ["Shiva", "Vishnu", "Indra", "Brahma"]
+
+- question: "Which brother of Ravana joined Rama's side?"
+  answer: "Vibhishana"
+  tags: ["indian mythology", "easy"]
+  options: ["Vibhishana", "Kumbhakarna", "Indrajit", "Khara"]
+
+- question: "What was the capital city of Rama's kingdom?"
+  answer: "Ayodhya"
+  tags: ["indian mythology", "easy"]
+  options: ["Ayodhya", "Mithila", "Kishkindha", "Lanka"]
+
+- question: "In which forest did Rama, Sita and Lakshmana spend much of their exile?"
+  answer: "Dandaka"
+  tags: ["indian mythology", "easy"]
+  options: ["Dandaka", "Naimisha", "Khandava", "Kamyaka"]
+
+- question: "Who was the mother of Hanuman?"
+  answer: "Anjana"
+  tags: ["indian mythology", "easy"]
+  options: ["Anjana", "Aditi", "Diti", "Kunti"]
+
+- question: "Hanuman carried a mountain to bring which herb to heal Lakshmana?"
+  answer: "Sanjeevani"
+  tags: ["indian mythology", "easy"]
+  options: ["Sanjeevani", "Soma", "Amrita", "Tulsi"]
+
+- question: "Who was the charioteer of Arjuna in the Kurukshetra war?"
+  answer: "Krishna"
+  tags: ["indian mythology", "easy"]
+  options: ["Krishna", "Sanjaya", "Shalya", "Vidura"]
+
+- question: "Which sacred text is the conversation between Krishna and Arjuna on the battlefield?"
+  answer: "Bhagavad Gita"
+  tags: ["indian mythology", "easy"]
+  options: ["Bhagavad Gita", "Ramcharitmanas", "Rigveda", "Manusmriti"]
+
+- question: "How many Pandava brothers are there?"
+  answer: "Five"
+  tags: ["indian mythology", "easy"]
+  options: ["Five", "Three", "Seven", "Hundred"]
+
+- question: "Who was the eldest of the Pandavas?"
+  answer: "Yudhishthira"
+  tags: ["indian mythology", "easy"]
+  options: ["Yudhishthira", "Bhima", "Arjuna", "Nakula"]
+
+- question: "Who was the eldest of the Kauravas?"
+  answer: "Duryodhana"
+  tags: ["indian mythology", "easy"]
+  options: ["Duryodhana", "Dushasana", "Karna", "Vikarna"]
+
+- question: "Which warrior, born with armour and earrings, was the son of Kunti and the Sun god?"
+  answer: "Karna"
+  tags: ["indian mythology", "easy"]
+  options: ["Karna", "Arjuna", "Abhimanyu", "Ashwatthama"]
+
+- question: "Which sage is credited with composing the Mahabharata?"
+  answer: "Vyasa"
+  tags: ["indian mythology", "easy"]
+  options: ["Vyasa", "Valmiki", "Tulsidas", "Kalidasa"]
+
+- question: "Who was the wife shared by the five Pandavas?"
+  answer: "Draupadi"
+  tags: ["indian mythology", "easy"]
+  options: ["Draupadi", "Gandhari", "Kunti", "Subhadra"]
+
+- question: "Which Kaurava mother blindfolded herself for life in solidarity with her husband?"
+  answer: "Gandhari"
+  tags: ["indian mythology", "easy"]
+  options: ["Gandhari", "Kunti", "Madri", "Satyavati"]
+
+- question: "Which great warrior, known as Pitamaha, lay on a bed of arrows?"
+  answer: "Bhishma"
+  tags: ["indian mythology", "easy"]
+  options: ["Bhishma", "Drona", "Vidura", "Kripa"]
+
+- question: "Which Pandava was famed for his immense strength and love of food?"
+  answer: "Bhima"
+  tags: ["indian mythology", "easy"]
+  options: ["Bhima", "Arjuna", "Nakula", "Sahadeva"]
+
+- question: "Who taught archery to both the Pandavas and the Kauravas?"
+  answer: "Drona"
+  tags: ["indian mythology", "easy"]
+  options: ["Drona", "Kripa", "Parashurama", "Bhishma"]
+
+- question: "What was the name of Arjuna's bow?"
+  answer: "Gandiva"
+  tags: ["indian mythology", "easy"]
+  options: ["Gandiva", "Pinaka", "Vijaya", "Sharanga"]
+
+- question: "Where was the great war of the Mahabharata fought?"
+  answer: "Kurukshetra"
+  tags: ["indian mythology", "easy"]
+  options: ["Kurukshetra", "Hastinapura", "Indraprastha", "Dwarka"]
+
+- question: "Which young warrior entered the chakravyuha but could not find his way out?"
+  answer: "Abhimanyu"
+  tags: ["indian mythology", "easy"]
+  options: ["Abhimanyu", "Ghatotkacha", "Babruvahana", "Iravan"]
+
+- question: "Which city did Krishna rule?"
+  answer: "Dwarka"
+  tags: ["indian mythology", "easy"]
+  options: ["Dwarka", "Mathura", "Ayodhya", "Hastinapura"]
+
+- question: "In which city was Krishna born?"
+  answer: "Mathura"
+  tags: ["indian mythology", "easy"]
+  options: ["Mathura", "Dwarka", "Ayodhya", "Hastinapura"]
+
+- question: "Which demon king was Krishna's maternal uncle, killed by him?"
+  answer: "Kansa"
+  tags: ["indian mythology", "easy"]
+  options: ["Kansa", "Ravana", "Jarasandha", "Shishupala"]
+
+- question: "Which god of the Trimurti is the destroyer?"
+  answer: "Shiva"
+  tags: ["indian mythology", "easy"]
+  options: ["Shiva", "Brahma", "Vishnu", "Indra"]
+
+- question: "Which god of the Trimurti is the preserver?"
+  answer: "Vishnu"
+  tags: ["indian mythology", "easy"]
+  options: ["Vishnu", "Brahma", "Shiva", "Indra"]
+
+- question: "Which god of the Trimurti is the creator?"
+  answer: "Brahma"
+  tags: ["indian mythology", "easy"]
+  options: ["Brahma", "Vishnu", "Shiva", "Surya"]
+
+- question: "Which elephant-headed god is the remover of obstacles?"
+  answer: "Ganesha"
+  tags: ["indian mythology", "easy"]
+  options: ["Ganesha", "Kartikeya", "Hanuman", "Nandi"]
+
+- question: "Which goddess is associated with wealth and fortune?"
+  answer: "Lakshmi"
+  tags: ["indian mythology", "easy"]
+  options: ["Lakshmi", "Saraswati", "Parvati", "Durga"]
+
+- question: "Which goddess of knowledge and music plays the veena?"
+  answer: "Saraswati"
+  tags: ["indian mythology", "easy"]
+  options: ["Saraswati", "Lakshmi", "Kali", "Durga"]
+
+- question: "What is the name of Shiva's bull?"
+  answer: "Nandi"
+  tags: ["indian mythology", "easy"]
+  options: ["Nandi", "Garuda", "Airavata", "Mushika"]
+
+- question: "What is the name of the eagle that Vishnu rides?"
+  answer: "Garuda"
+  tags: ["indian mythology", "easy"]
+  options: ["Garuda", "Nandi", "Hamsa", "Mayura"]
+
+- question: "Which demon king was killed by Vishnu in the Narasimha avatar?"
+  answer: "Hiranyakashipu"
+  tags: ["indian mythology", "easy"]
+  options: ["Hiranyakashipu", "Ravana", "Kansa", "Mahishasura"]
+
+- question: "Which child devotee of Vishnu was saved by Narasimha from his father?"
+  answer: "Prahlada"
+  tags: ["indian mythology", "easy"]
+  options: ["Prahlada", "Dhruva", "Markandeya", "Nachiketa"]
+
+- question: "Which sacred river is said to have flowed down from Shiva's hair?"
+  answer: "Ganga"
+  tags: ["indian mythology", "easy"]
+  options: ["Ganga", "Yamuna", "Narmada", "Godavari"]
+
+- question: "In which avatar did Vishnu take the form of a boar?"
+  answer: "Varaha"
+  tags: ["indian mythology", "easy"]
+  options: ["Varaha", "Matsya", "Kurma", "Narasimha"]
+
+- question: "Which is the first avatar of Vishnu in the Dashavatara?"
+  answer: "Matsya"
+  tags: ["indian mythology", "easy"]
+  options: ["Matsya", "Kurma", "Varaha", "Vamana"]
+
+- question: "Which goddess killed the buffalo demon Mahishasura?"
+  answer: "Durga"
+  tags: ["indian mythology", "easy"]
+  options: ["Durga", "Lakshmi", "Saraswati", "Annapurna"]
+
+- question: "What is the story of gods and demons churning the ocean for nectar called?"
+  answer: "Samudra Manthan"
+  tags: ["indian mythology", "easy"]
+  options: ["Samudra Manthan", "Ashvamedha", "Rajasuya", "Kurukshetra"]
+
+- question: "Which mountain served as the churning rod in the churning of the ocean?"
+  answer: "Mandara"
+  tags: ["indian mythology", "easy"]
+  options: ["Mandara", "Meru", "Kailash", "Govardhana"]
+
+- question: "Which Himalayan peak is the abode of Shiva?"
+  answer: "Kailash"
+  tags: ["indian mythology", "easy"]
+  options: ["Kailash", "Meru", "Mandara", "Govardhana"]
+
+- question: "Who is the wife of Shiva?"
+  answer: "Parvati"
+  tags: ["indian mythology", "easy"]
+  options: ["Parvati", "Lakshmi", "Saraswati", "Radha"]
+
+- question: "Who is the king of the gods who wields the thunderbolt?"
+  answer: "Indra"
+  tags: ["indian mythology", "easy"]
+  options: ["Indra", "Agni", "Varuna", "Vayu"]
+
+- question: "Which god is the god of fire?"
+  answer: "Agni"
+  tags: ["indian mythology", "easy"]
+  options: ["Agni", "Vayu", "Varuna", "Surya"]
+
+- question: "Which god of death rides a buffalo?"
+  answer: "Yama"
+  tags: ["indian mythology", "easy"]
+  options: ["Yama", "Indra", "Varuna", "Kubera"]
+
+- question: "Who is the god of wealth and the treasurer of the gods?"
+  answer: "Kubera"
+  tags: ["indian mythology", "easy"]
+  options: ["Kubera", "Indra", "Yama", "Kama"]
+
+- question: "What is the name of Vishnu's discus weapon?"
+  answer: "Sudarshana Chakra"
+  tags: ["indian mythology", "easy"]
+  options: ["Sudarshana Chakra", "Trishula", "Gandiva", "Pashupatastra"]
+
+- question: "What is the name of Shiva's trident?"
+  answer: "Trishula"
+  tags: ["indian mythology", "easy"]
+  options: ["Trishula", "Vajra", "Gada", "Sudarshana Chakra"]
+
+- question: "What is the name of Indra's thunderbolt weapon?"
+  answer: "Vajra"
+  tags: ["indian mythology", "easy"]
+  options: ["Vajra", "Trishula", "Gandiva", "Pinaka"]
