@@ -123,7 +123,6 @@
                     <quiz-question
                         :question="currentQuestion"
                         :question-number="currentQuestionNumber"
-                        :total-questions="totalQuestions"
                         v-model:user-answer="userAnswer"
                         :is-submitted="isSubmitted"
                         :show-result="showResult"
@@ -229,8 +228,7 @@
                     isCorrect: false,
                     wrongAnswers: [],     // wrong tries on the current question
                     attemptResult: '',    // latest attempt: '', 'wrong' or 'correct'
-                    currentQuestionNumber: 1,
-                    totalQuestions: 10,
+                    currentQuestionNumber: 0,
                     userAnswer: '',
                     
                     // UI State
@@ -504,6 +502,10 @@
                     // A command with a question is the next question. A command with only
                     // a correct_answer is the server revealing the answer to the current one.
                     if (command.question) {
+                        // A replayed question (rejoin) keeps the same id and number.
+                        if (!this.currentQuestion || this.currentQuestion.id !== command.id) {
+                            this.currentQuestionNumber++;
+                        }
                         this.currentQuestion = {
                             id: command.id,
                             question: command.question,
@@ -707,6 +709,7 @@
                     this.isHost = false;
                     this.gameState = 'waiting';
                     this.currentQuestion = null;
+                    this.currentQuestionNumber = 0;
                     this.userAnswer = '';
                     this.isJoining = false;
                     this.isHosting = false;

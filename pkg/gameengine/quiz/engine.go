@@ -6,6 +6,7 @@ import (
 	log "log/slog"
 	"math/rand"
 	"strings"
+	"unicode"
 
 	"github.com/chinmayb/quizz-us/pkg/data"
 )
@@ -99,8 +100,44 @@ func (q *quizengine) ProduceQuestions(ctx context.Context, req any) (chan *data.
 }
 
 func (q *quizengine) ValidateAnswer(ctx context.Context, qui *data.QuizData) bool {
-	// TODO enhance the input to regex the answer
-	// such as gavaskar can be considered as right answer
-	// instead of sunil gavaskar
-	return strings.EqualFold(strings.ToLower(data.QuizDataRefined[qui.Id].Answer), strings.ToLower(qui.Answer))
+	want, ok := data.QuizDataRefined[qui.Id]
+	if !ok {
+		return false
+	}
+	if q.multipleChoice {
+		// Options are exact strings; a partial match would blur them.
+		return strings.EqualFold(strings.TrimSpace(want.Answer), strings.TrimSpace(qui.Answer))
+	}
+	return answerMatches(want.Answer, qui.Answer)
+}
+
+// answerTokens lowercases s and splits it into alphanumeric words, so "a-b",
+// "A B" and "a, b" all become [a b].
+func answerTokens(s string) []string {
+	return strings.FieldsFunc(strings.ToLower(s), func(r rune) bool {
+		return !unicode.IsLetter(r) && !unicode.IsNumber(r)
+	})
+}
+
+// answerMatches reports whether guess is an acceptable answer for want. It is
+// correct when the words match ignoring case and punctuation ("a-b" ~ "a b"),
+// or when the guess is the tail of a multi-word answer that includes its last
+// word, so "Gavaskar" and "Sunil Gavaskar" both match "Sunil Gavaskar" while a
+// first name alone does not.
+func answerMatches(want, guess string) bool {
+	w, g := answerTokens(want), answerTokens(guess)
+	if len(g) == 0 || len(w) == 0 {
+		return strings.EqualFold(strings.TrimSpace(want), strings.TrimSpace(guess)) && strings.TrimSpace(want) != ""
+	}
+	if len(g) > len(w) {
+		return false
+	}
+	tail := w[len(w)-len(g):]
+	for i := range g {
+		if g[i] != tail[i] {
+			return false
+		}
+	}
+	// A partial guess must be a real word, not a stray letter or "of".
+	return len(g) == len(w) || len(strings.Join(g, "")) >= 3
 }
