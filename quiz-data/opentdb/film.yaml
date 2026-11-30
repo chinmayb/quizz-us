@@ -5,7 +5,7 @@
   answer: Steven Spielberg
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Steven Spielberg
   - Stanley Kubrick
@@ -16,12 +16,12 @@
   answer: Air
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: What movie starring Bruce Willis contains the line "I see dead people"?
   answer: The Sixth Sense
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - The Sixth Sense
   - The Fifth Element
@@ -32,7 +32,7 @@
   answer: Bane
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Bane
   - The Joker
@@ -43,12 +43,12 @@
   answer: Washington D.C.
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: Who is the main protagonist in, the 1985 film, Back to the Future?
   answer: Marty McFly
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Marty McFly
   - Emmett "Doc" Brown
@@ -58,12 +58,12 @@
   answer: Toy Story
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: Who played Deputy Marshal Samuel Gerard in the 1993 film "The Fugitive"?
   answer: Tommy Lee Jones
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Tommy Lee Jones
   - Harrison Ford
@@ -74,7 +74,7 @@
   answer: The Simpsons Movie
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - The Simpsons Movie
   - Spider-Man 3
@@ -84,7 +84,7 @@
   answer: Fay Wray
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Fay Wray
   - Jean Harlow
@@ -95,13 +95,13 @@
   answer: Spanish Inquisition
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: For the film "Raiders of The Lost Ark", what was Harrison Ford sick with
     during the filming of the Cairo chase?
   answer: Dysentery
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Dysentery
   - Anemia
@@ -112,7 +112,7 @@
   answer: Indominus Rex
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Indominus Rex
   - Mosasaurus
@@ -122,7 +122,7 @@
   answer: Top Gun
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Top Gun
   - Days of Thunder
@@ -132,17 +132,17 @@
   answer: Kurt Russell
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: In "ALF", what was ALF's real name?
   answer: Gordon Shumway
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: Who portrayed Han Solo in the Star Wars main film series?
   answer: Harrison Ford
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Harrison Ford
   - Peter Cushing
@@ -152,7 +152,7 @@
   answer: Dr. No
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Dr. No
   - Goldfinger
@@ -162,13 +162,13 @@
   answer: Dirty Dancing
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: What name did Tom Hanks give to his volleyball companion in the film `Cast
     Away`?
   answer: Wilson
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Wilson
   - Friday
@@ -178,27 +178,27 @@
   answer: Quentin Tarantino
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: Which animated movie was first to feature a celebrity as a voice actor?
   answer: Aladdin
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: Which Batman villain is Mark Hamill known for having voiced?
   answer: The Joker
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: 'Who plays protagonist Ethan Hunt in the "Mission: Impossible" film-series?'
   answer: Tom Cruise
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: Which actress danced the twist with John Travolta in 'Pulp Fiction'?
   answer: Uma Thurman
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Uma Thurman
   - Kathy Griffin
@@ -209,23 +209,23 @@
   answer: Isengard
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: Who directed the 2017 movie "The Shape of Water"?
   answer: Guillermo del Toro
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: Which movie contains the quote, "Say hello to my little friend!"?
   answer: Scarface
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: In the movie "Blade Runner", what is the term used for human-like androids
     ?
   answer: Replicants
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Replicants
   - Cylons
@@ -235,7 +235,7 @@
   answer: Boris Grishenko
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Boris Grishenko
   - James Bond
@@ -245,7 +245,7 @@
   answer: Michael Keaton
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Michael Keaton
   - George Clooney
@@ -255,7 +255,7 @@
   answer: Quentin Tarantino
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Quentin Tarantino
   - Martin Scorcese
@@ -265,33 +265,33 @@
   answer: Ewan McGregor
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: What was the first monster to appear alongside Godzilla?
   answer: Anguirus
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: In the movie "V for Vendetta," what is the date that masked vigilante
     "V" urges people to remember?
   answer: November 5th
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: 'Who played Thanos in Avengers: Infinity War and Avengers: End Game?'
   answer: Josh Brolin
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: Who starred in the film 1973 movie "Enter The Dragon"?
   answer: Bruce Lee
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: What breed of dog was Marley in the film "Marley & Me" (2008)?
   answer: Labrador Retriever
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Labrador Retriever
   - Golden Retriever
@@ -301,36 +301,36 @@
   answer: Citizen Kane
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: What was Bruce Campbell's iconic one-liner after getting a chainsaw hand
     in Evil Dead 2?
   answer: Groovy.
   tags:
   - film
-  - easy
+  difficulty: easy
 - question: What year did the James Cameron film "Titanic" come out in theaters?
   answer: "1997"
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: 'Which retired American football quarterback played himself in ''Ace Ventura:
     Pet Detective'' and ''Little Nicky''?'
   answer: Dan Marino
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Before getting the shotgun, what did the titular hobo in 'Hobo with a
     Shotgun' want to purchase?
   answer: a lawnmower
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: 'How much money did the 2019 Marvel movie "Avengers: Endgame" gross for
     it''s record-breaking worldwide opening weekend?'
   answer: 1.2 billion USD
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - 1.2 billion USD
   - 640 million USD
@@ -340,12 +340,12 @@
   answer: A New Hope
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: In the Friday The 13th series, what is Jason's mother's first name?
   answer: Pamela
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Pamela
   - Mary
@@ -356,7 +356,7 @@
   answer: Gene Wilder
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Gene Wilder
   - Shia LeBouf
@@ -366,18 +366,18 @@
   answer: Willem Dafoe
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: In the film "Requiem for a Dream", what drug does Jared Leto's character
     get addicted to?
   answer: Heroin
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: In "The Hobbit," who was head of the White Council?
   answer: Saruman
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Saruman
   - Lady Galadriel
@@ -387,7 +387,7 @@
   answer: Twin Ion Engine
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Twin Ion Engine
   - Twin Iron Engine
@@ -397,7 +397,7 @@
   answer: "1984"
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - "1984"
   - "1986"
@@ -408,7 +408,7 @@
   answer: John Krasinski
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - John Krasinski
   - Keanu Reeves
@@ -418,30 +418,30 @@
   answer: "1986"
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: In the Mad Max franchise, what type of car is the Pursuit Special driven
     by Max?
   answer: Ford Falcon
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Who performed the opening theme song for the James Bond 007 movie "Goldfinger"?
   answer: Shirley Basey
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: In Star Wars, what's the name of the new Government created after the
     defeat of the Galactic Empire?
   answer: The New Republic
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: In which African country was the 2006 film 'Blood Diamond' mostly set
     in?
   answer: Sierra Leone
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Sierra Leone
   - Liberia
@@ -451,12 +451,12 @@
   answer: Guys and Dolls
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Which town is the setting for the Disney movie The Love Bug (1968)?
   answer: San Francisco
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - San Francisco
   - Los Angeles
@@ -467,12 +467,12 @@
   answer: Elton John
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Which former Star Trek actor directed Three Men and a Baby (1987)?
   answer: Leonard Nimoy
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Leonard Nimoy
   - William Shatner
@@ -482,13 +482,13 @@
   answer: Guillermo Del Toro
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: In the "Jurassic Park" universe, what is the name of the island that contains
     InGen's Site B?
   answer: Isla Sorna
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Isla Sorna
   - Isla Nublar
@@ -498,7 +498,7 @@
   answer: Drums
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Drums
   - Saxophone
@@ -508,18 +508,18 @@
   answer: Nigeria
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Leonardo Di Caprio won his first Best Actor Oscar for his performance
     in which film?
   answer: The Revenant
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Mark Wahlberg played the titular character of which 2008 video-game adaptation?
   answer: Max Payne
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Max Payne
   - Alan Wake
@@ -530,7 +530,7 @@
   answer: Alan Alda
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Alan Alda
   - Eddie Murphy
@@ -541,7 +541,7 @@
   answer: Corey Feldman
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Corey Feldman
   - Macaulay Culkin
@@ -552,40 +552,40 @@
   answer: Mrs. Doubtfire
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: 'In Tron: Legacy, Kevin Flynn wrote a program to create the perfect system.
     What was the program''s name?'
   answer: Clu
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Which movie of film director Stanley Kubrick is known to be an adaptation
     of a Stephen King novel?
   answer: The Shining
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Who did the score to the original Blade Runner?
   answer: Vangelis
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Who directed the 1973 film "American Graffiti"?
   answer: George Lucas
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Who voiced the character Draco in the 1996 movie 'DragonHeart'?
   answer: Sean Connery
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Which documentary film maker wrote and starred in the film "My Scientology
     Movie" which first debuted in 2015?
   answer: Louis Theroux
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Louis Theroux
   - Errol Morris
@@ -596,13 +596,13 @@
   answer: 88 mph
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Which Marvel superhero did Chris Evans play prior to his role as Captain
     America?
   answer: Human Torch
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Human Torch
   - Cyclops
@@ -612,7 +612,7 @@
   answer: Shan Yu
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Shan Yu
   - Chien-Po
@@ -622,12 +622,12 @@
   answer: Trading Places
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: What is the name of the queen's pet in A Bug's Life?
   answer: Aphie
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Aphie
   - Flik
@@ -637,13 +637,13 @@
   answer: Jackie Earle Haley
   tags:
   - film
-  - medium
+  difficulty: medium
 - question: Daniel Radcliffe became a global star in the film industry due to his
     performance in which film franchise?
   answer: Harry Potter
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Harry Potter
   - Ted
@@ -653,7 +653,7 @@
   answer: Vormir
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Vormir
   - Xandar
@@ -663,7 +663,7 @@
   answer: Dr. No
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Dr. No
   - From Russia with Love
@@ -673,7 +673,7 @@
   answer: Milla Jovovich
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Milla Jovovich
   - Madison Derpe
@@ -684,7 +684,7 @@
   answer: Nosferatu
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Nosferatu
   - Frankenstein
@@ -694,7 +694,7 @@
   answer: "2010"
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - "2010"
   - "2012"
@@ -705,7 +705,7 @@
   answer: Skyfall
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Skyfall
   - Casino Royale
@@ -716,7 +716,7 @@
   answer: Batman
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Batman
   - Superman
@@ -726,7 +726,7 @@
   answer: Karen Smith
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Karen Smith
   - Gretchen Weiners
@@ -736,7 +736,7 @@
   answer: Polynesian
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Polynesian
   - Native American
@@ -746,7 +746,7 @@
   answer: Gale
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Gale
   - Perkins
@@ -756,7 +756,7 @@
   answer: United Kingdom
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - United Kingdom
   - France
@@ -767,7 +767,7 @@
   answer: Dodge M4S
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Dodge M4S
   - Pontiac Banshee
@@ -778,7 +778,7 @@
   answer: Casablanca
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Casablanca
   - The Maltese Falcon
@@ -788,7 +788,7 @@
   answer: Keegan-Michael Key
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Keegan-Michael Key
   - Seth Rogan
@@ -798,7 +798,7 @@
   answer: Chosen One
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Chosen One
   - Dragon King
@@ -808,7 +808,7 @@
   answer: Camp Crystal Lake
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Camp Crystal Lake
   - Packanack
@@ -819,7 +819,7 @@
   answer: Smash Mouth
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Smash Mouth
   - Bowling for Soup
@@ -830,7 +830,7 @@
   answer: Vincent Vega
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Vincent Vega
   - Jules Winnfield
@@ -840,7 +840,7 @@
   answer: Apollo 13
   tags:
   - film
-  - easy
+  difficulty: easy
   options:
   - Apollo 13
   - The Right Stuff
@@ -851,7 +851,7 @@
   answer: New Zealand
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - New Zealand
   - Scotland
@@ -862,7 +862,7 @@
   answer: Chicago
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Chicago
   - Dreamgirls
@@ -872,7 +872,7 @@
   answer: Spaceman From Pluto
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Spaceman From Pluto
   - Hill Valley Time Travelers
@@ -883,7 +883,7 @@
   answer: Animalympics
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Animalympics
   - The Fox and the Hound
@@ -894,7 +894,7 @@
   answer: Titanic
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Titanic
   - Star Wars
@@ -904,7 +904,7 @@
   answer: Michael Douglas
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Michael Douglas
   - Michael Fox
@@ -914,7 +914,7 @@
   answer: Titanic
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Titanic
   - Monkeybone
@@ -925,7 +925,7 @@
   answer: Wayne's World
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Wayne's World
   - Bill & Ted's Excellent Adventure
@@ -936,7 +936,7 @@
   answer: Red Shirt
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Red Shirt
   - Minions
@@ -946,7 +946,7 @@
   answer: Corellia
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Corellia
   - Tatooine
@@ -957,7 +957,7 @@
   answer: Jean-Claude Van Damme
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Jean-Claude Van Damme
   - Chuck Norris
@@ -968,7 +968,7 @@
   answer: Jim Stark
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Jim Stark
   - Ned Stark
@@ -979,7 +979,7 @@
   answer: Gelatin
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Gelatin
   - Dye
@@ -990,7 +990,7 @@
   answer: Sugar
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Sugar
   - Honey
@@ -1001,7 +1001,7 @@
   answer: Benjamin Franklin Gates
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Benjamin Franklin Gates
   - Thomas Jefferson Walker
@@ -1012,7 +1012,7 @@
   answer: Wensleydale
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Wensleydale
   - Cheddar
@@ -1022,7 +1022,7 @@
   answer: Jesse Eisenberg
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Jesse Eisenberg
   - Michael Cera
@@ -1032,7 +1032,7 @@
   answer: Rabbits
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Rabbits
   - Dogs
@@ -1042,7 +1042,7 @@
   answer: George Clooney
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - George Clooney
   - Michael Keaton
@@ -1052,7 +1052,7 @@
   answer: "2004"
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - "2004"
   - "2002"
@@ -1063,7 +1063,7 @@
   answer: Bryan Adams
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Bryan Adams
   - Smash Mouth
@@ -1074,7 +1074,7 @@
   answer: Scrappy Doo
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Scrappy Doo
   - Old Man Mason
@@ -1085,7 +1085,7 @@
   answer: Romani Ite Domum
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Romani Ite Domum
   - Romans Go Home
@@ -1095,7 +1095,7 @@
   answer: Matthew Taylor
   tags:
   - film
-  - medium
+  difficulty: medium
   options:
   - Matthew Taylor
   - Jason Dip

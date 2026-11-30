@@ -41,6 +41,9 @@ type entry struct {
 	Question string   `yaml:"question"`
 	Answer   string   `yaml:"answer"`
 	Tags     []string `yaml:"tags"`
+	// Difficulty is easy, medium or hard. Older files kept it as a second tag;
+	// loadBase moves it here.
+	Difficulty string `yaml:"difficulty,omitempty"`
 	// Preserved from existing files so re-sharding never drops them.
 	Options []string `yaml:"options,omitempty"`
 	Hints   []string `yaml:"hints,omitempty"`
@@ -127,7 +130,7 @@ func main() {
 					continue
 				}
 				opts := choices(a, r.Incorrect)
-				if add(entry{Question: q, Answer: a, Tags: []string{categories[id], difficulty}, Options: opts}) {
+				if add(entry{Question: q, Answer: a, Tags: []string{categories[id]}, Difficulty: difficulty, Options: opts}) {
 					kept++
 				}
 			}
@@ -168,7 +171,26 @@ func loadBase(path string) ([]entry, error) {
 		}
 		all = append(all, es...)
 	}
+	for i := range all {
+		all[i].migrateDifficultyTag()
+	}
 	return all, nil
+}
+
+// migrateDifficultyTag moves a legacy easy/medium/hard tag into Difficulty.
+func (e *entry) migrateDifficultyTag() {
+	kept := e.Tags[:0:0]
+	for _, t := range e.Tags {
+		switch t {
+		case "easy", "medium", "hard":
+			if e.Difficulty == "" {
+				e.Difficulty = t
+			}
+		default:
+			kept = append(kept, t)
+		}
+	}
+	e.Tags = kept
 }
 
 // writeShards writes one file per primary tag, replacing the directory's

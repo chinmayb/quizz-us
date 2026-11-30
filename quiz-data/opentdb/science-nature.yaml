@@ -5,7 +5,7 @@
   answer: Carbon
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Carbon
   - Nitrogen
@@ -15,7 +15,7 @@
   answer: Nicotine
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Nicotine
   - Cathinone
@@ -25,17 +25,17 @@
   answer: Helium
   tags:
   - science & nature
-  - easy
+  difficulty: easy
 - question: Dry ice is the solid form of what substance?
   answer: Carbon dioxide
   tags:
   - science & nature
-  - easy
+  difficulty: easy
 - question: What lies at the center of our galaxy?
   answer: A black hole
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - A black hole
   - A wormhole
@@ -45,12 +45,12 @@
   answer: Iron
   tags:
   - science & nature
-  - easy
+  difficulty: easy
 - question: How many bones are in the human body?
   answer: "206"
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - "206"
   - "203"
@@ -61,12 +61,12 @@
   answer: Polaris
   tags:
   - science & nature
-  - easy
+  difficulty: easy
 - question: How many chromosomes are in your body cells?
   answer: "23"
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - "23"
   - "21"
@@ -76,12 +76,12 @@
   answer: Five
   tags:
   - science & nature
-  - easy
+  difficulty: easy
 - question: The human heart has how many chambers?
   answer: "4"
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - "4"
   - "2"
@@ -91,7 +91,7 @@
   answer: Ohm
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Ohm
   - Mho
@@ -101,7 +101,7 @@
   answer: Femur
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Femur
   - Scapula
@@ -111,7 +111,7 @@
   answer: Water
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Water
   - Deserts
@@ -121,7 +121,7 @@
   answer: Ribosomes
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Ribosomes
   - Nuclei
@@ -131,12 +131,12 @@
   answer: Mitochondria
   tags:
   - science & nature
-  - easy
+  difficulty: easy
 - question: Rhinoplasty is a surgical procedure on what part of the human body?
   answer: Nose
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Nose
   - Ears
@@ -146,12 +146,12 @@
   answer: Peas
   tags:
   - science & nature
-  - easy
+  difficulty: easy
 - question: Which type of rock is created by intense heat AND pressure?
   answer: Metamorphic
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Metamorphic
   - Sedimentary
@@ -162,7 +162,7 @@
   answer: Sputnik 1
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Sputnik 1
   - Soyuz 7K-OK
@@ -172,7 +172,7 @@
   answer: "244"
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - "244"
   - "94"
@@ -182,7 +182,7 @@
   answer: Cat
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Cat
   - Dog
@@ -192,7 +192,7 @@
   answer: Water
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Water
   - Methane
@@ -202,7 +202,7 @@
   answer: Kilogram
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Kilogram
   - Tonne
@@ -212,12 +212,12 @@
   answer: Carbon
   tags:
   - science & nature
-  - easy
+  difficulty: easy
 - question: What is the hottest planet in the Solar System?
   answer: Venus
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Venus
   - Mars
@@ -227,7 +227,7 @@
   answer: Metre
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Metre
   - Angstrom
@@ -237,7 +237,7 @@
   answer: Sir Isaac Newton
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Sir Isaac Newton
   - Galileo Galilei
@@ -247,17 +247,17 @@
   answer: Blue Whale
   tags:
   - science & nature
-  - easy
+  difficulty: easy
 - question: What is the hottest planet in the solar system
   answer: Venus
   tags:
   - science & nature
-  - easy
+  difficulty: easy
 - question: Alzheimer's disease primarily affects which part of the human body?
   answer: Brain
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Brain
   - Lungs
@@ -267,7 +267,7 @@
   answer: Deoxyribonucleic Acid
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Deoxyribonucleic Acid
   - Deoxyribogenetic Acid
@@ -277,7 +277,7 @@
   answer: Four
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Four
   - Three
@@ -287,7 +287,7 @@
   answer: Helium
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Helium
   - Neon
@@ -297,17 +297,17 @@
   answer: Kelvin
   tags:
   - science & nature
-  - easy
+  difficulty: easy
 - question: How many planets are in our Solar System?
   answer: Eight
   tags:
   - science & nature
-  - easy
+  difficulty: easy
 - question: What is the first element on the periodic table?
   answer: Hydrogen
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Hydrogen
   - Helium
@@ -317,7 +317,7 @@
   answer: Apollo 11
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Apollo 11
   - Apollo 10
@@ -327,7 +327,7 @@
   answer: Nitrogen
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Nitrogen
   - Oxygen
@@ -337,7 +337,7 @@
   answer: 70%
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - 70%
   - 30%
@@ -347,7 +347,7 @@
   answer: "2"
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - "2"
   - "1"
@@ -357,7 +357,7 @@
   answer: "8"
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - "8"
   - "7"
@@ -368,12 +368,12 @@
   answer: "2"
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: What is the half-life of Uranium-235?
   answer: 703,800,000 years
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - 703,800,000 years
   - 4,300,400,000 years
@@ -384,37 +384,37 @@
   answer: "24"
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: After which Danish city is the 72th element on the periodic table named?
   answer: Copenhagen
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: How many hearts does an octopus have?
   answer: Three
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: What part of the brain takes its name from the Greek for seahorse?
   answer: Hippocampus
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: What is the chemical formula for ammonia?
   answer: NH3
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: What are the smallest blood vessels in the human body?
   answer: Capillaries
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: What is the unit of electrical capacitance?
   answer: Farad
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Farad
   - Gauss
@@ -424,7 +424,7 @@
   answer: Uranus
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Uranus
   - Jupiter
@@ -434,22 +434,22 @@
   answer: Reactivity
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: What is the mathematical formula of Ohm's law?
   answer: V = I*R
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: Which planet in the Solar System is the closest to the Sun?
   answer: Mercury
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: What is the largest living organism currently known to man?
   answer: Honey Fungus
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Honey Fungus
   - Blue Whale
@@ -460,22 +460,22 @@
   answer: Sagittarius A*
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: Au on the Periodic Table refers to which element?
   answer: Gold
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: On which mission did the Space Shuttle Columbia break up upon re-entry?
   answer: STS-107
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: What is the atomic number of the element Strontium?
   answer: "38"
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - "38"
   - "73"
@@ -486,7 +486,7 @@
   answer: The Sonoran Desert
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - The Sonoran Desert
   - The Gobi Desert
@@ -496,7 +496,7 @@
   answer: Troposphere
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Troposphere
   - Stratosphere
@@ -506,7 +506,7 @@
   answer: Knee
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Knee
   - Elbow
@@ -516,7 +516,7 @@
   answer: Gustatory Perception
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Gustatory Perception
   - Olfaction
@@ -526,18 +526,18 @@
   answer: Ampere
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: What is the chemical symbol for lead?
   answer: Pb
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: In Psychology, which need appears highest in the "Maslow's hierarchy of
     needs" pyramid?
   answer: Esteem
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Esteem
   - Love
@@ -547,12 +547,12 @@
   answer: Lift
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: The human right lung has how many lobes?
   answer: "3"
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - "3"
   - "4"
@@ -562,7 +562,7 @@
   answer: Histology
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Histology
   - Microbiology
@@ -573,12 +573,12 @@
   answer: Mars
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: When was the first mammal successfully cloned?
   answer: "1996"
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - "1996"
   - "2009"
@@ -588,22 +588,22 @@
   answer: Electron
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: What medication was once commonly used as rat poison?
   answer: Coumadin
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: Gannymede is the largest moon of which planet?
   answer: Jupiter
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: About how old is Earth?
   answer: 4.5 Billion Years
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - 4.5 Billion Years
   - 3.5 Billion Years
@@ -613,7 +613,7 @@
   answer: Eyes
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Eyes
   - Throat
@@ -624,12 +624,12 @@
   answer: Nitrogen
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: Approximately how long is a year on Uranus?
   answer: 84 Earth years
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - 84 Earth years
   - 47 Earth years
@@ -639,17 +639,17 @@
   answer: Red
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: The "Tibia" is found in which part of the body?
   answer: Leg
   tags:
   - science & nature
-  - medium
+  difficulty: medium
 - question: Deuterium is an isotope of which element?
   answer: Hydrogen
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Hydrogen
   - Nitrogen
@@ -659,7 +659,7 @@
   answer: Cholera
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Cholera
   - Measles
@@ -669,7 +669,7 @@
   answer: Hg
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Hg
   - Me
@@ -679,7 +679,7 @@
   answer: Crust
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Crust
   - Exosphere
@@ -689,7 +689,7 @@
   answer: Space
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Space
   - Science
@@ -699,7 +699,7 @@
   answer: "1"
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - "1"
   - "0"
@@ -709,7 +709,7 @@
   answer: Second
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Second
   - Minute
@@ -719,7 +719,7 @@
   answer: Mitochondria
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Mitochondria
   - Nucleus
@@ -729,7 +729,7 @@
   answer: Joey
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Joey
   - Calf
@@ -739,7 +739,7 @@
   answer: "238"
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - "238"
   - "235"
@@ -749,7 +749,7 @@
   answer: "8"
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - "8"
   - "9"
@@ -759,7 +759,7 @@
   answer: H20
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - H20
   - C12H6O2
@@ -769,7 +769,7 @@
   answer: Jupiter
   tags:
   - science & nature
-  - easy
+  difficulty: easy
   options:
   - Jupiter
   - Saturn
@@ -780,7 +780,7 @@
   answer: Center Core Landing
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Center Core Landing
   - Side Booster Landing
@@ -790,7 +790,7 @@
   answer: "20"
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - "20"
   - "10"
@@ -800,7 +800,7 @@
   answer: Fruit Flies
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Fruit Flies
   - Monkey
@@ -810,7 +810,7 @@
   answer: Gray
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Gray
   - Watt
@@ -820,7 +820,7 @@
   answer: Bones
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Bones
   - Skin
@@ -830,7 +830,7 @@
   answer: "32"
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - "32"
   - "36"
@@ -841,7 +841,7 @@
   answer: Female Flower
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Female Flower
   - Leaves
@@ -851,7 +851,7 @@
   answer: Talc
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Talc
   - Quartz
@@ -861,7 +861,7 @@
   answer: South America
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - South America
   - Asia
@@ -872,7 +872,7 @@
   answer: Beryllium
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Beryllium
   - Gallium
@@ -882,7 +882,7 @@
   answer: Malus pumila
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Malus pumila
   - Malus americana
@@ -892,7 +892,7 @@
   answer: Sn
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Sn
   - Ti
@@ -903,7 +903,7 @@
   answer: Dunning-Kruger effect
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Dunning-Kruger effect
   - Meyers-Briggs effect
@@ -913,7 +913,7 @@
   answer: Nitrogen
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Nitrogen
   - Oxygen
@@ -923,7 +923,7 @@
   answer: Elbow
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Elbow
   - Knee
@@ -933,7 +933,7 @@
   answer: Cognitive Dissonance
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Cognitive Dissonance
   - Flip-Flop Syndrome
@@ -943,7 +943,7 @@
   answer: Astatine
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Astatine
   - Selenium
@@ -954,7 +954,7 @@
   answer: Tornadoes
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Tornadoes
   - Hurricanes
@@ -964,7 +964,7 @@
   answer: Mitochondria
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Mitochondria
   - Nucleus
@@ -974,7 +974,7 @@
   answer: Cornwall
   tags:
   - science & nature
-  - medium
+  difficulty: medium
   options:
   - Cornwall
   - Surrey

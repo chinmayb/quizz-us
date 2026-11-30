@@ -5,48 +5,48 @@
   answer: J.K. Simmons
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: What was the original name of Crash Bandicoot?
   answer: Willie Wombat
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: In what year was "Antichamber" released?
   answer: "2013"
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: In which year did the orignal Sims game release?
   answer: "2000"
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: What is the default alias that Princess Garnet goes by in Final Fantasy
     IX?
   answer: Dagger
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: Who is the leader of Team Instinct in Pokémon Go?
   answer: Spark
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: In "Overwatch", which hero is able to wallride?
   answer: Lucio
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: Which Final Fantasy game consisted of a female-only cast of party members?
   answer: Final Fantasy X-2
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: What is the name of the 4-armed Chaos Witch from the 2016 video game "Battleborn"?
   answer: Orendi
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Orendi
   - Orendoo
@@ -57,49 +57,49 @@
   answer: Dark Brotherhood
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: 'In "Call Of Duty: Zombies", what is the name of the machine that upgrades
     weapons?'
   answer: Pack-A-Punch
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: Which psychopath(s) in Dead Rising 1 gave you the small chainsaw?
   answer: Adam the Clown
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: Who created the 2011 Video Game "Minecraft"?
   answer: Markus Persson
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: Who is the founder of Team Fortress 2's fictional company "Mann Co"?
   answer: Zepheniah Mann
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: In the original Mega Man series, who is Mega Man's arch nemesis?
   answer: Dr. Wily
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: In "Xenoblade Chronicles 2", Which party member cannot use normal blades?
   answer: Tora
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: What year was the game "Overwatch" revealed?
   answer: "2014"
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: 'What is the name of the playable character in the 2018 video game Deltarune:
     Chapter 1?'
   answer: Kris
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Kris
   - Frisk
@@ -110,61 +110,61 @@
   answer: Sonic & Knuckles
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: Which eSports team came first place in The International Dota 2 Championship
     2016?
   answer: Wings Gaming
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: Who created the "Metal Gear" Series?
   answer: Hideo Kojima
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: '"Minecraft" was released from beta in 2011 during a convention held in
     which city?'
   answer: Las Vegas
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: Who voices GLaDOS in the Portal games?
   answer: Ellen McLain
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: What is the protagonist's title given by the demons in DOOM (2016)?
   answer: Doom Slayer
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: The football video game series "Pro Evolution Soccer" is developed by
     which company?
   answer: Konami
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: 'In "Phoenix Wright: Ace Attorney" which character is the District Chief
     of Police?'
   answer: Damon Gant
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: Which Pokémon can learn the move "Secret Power" by leveling up?
   answer: Audino
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: Who is the last boss in Night In The Woods' Demontower minigame?
   answer: The Blood Thief
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: In the 2002 video game "Kingdom Hearts", how many Keyblades are usable?
   answer: "18"
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - "18"
   - "13"
@@ -174,29 +174,29 @@
   answer: Shedinja
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: 'What war is Call Of Duty: Black Ops based on?'
   answer: Cold War
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: 'In Divinity: Original Sin II, what is the name of the skeletal origin
     character?'
   answer: Fane
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: In Undertale, what's the prize for answering correctly?
   answer: More questions
   tags:
   - video games
-  - easy
+  difficulty: easy
 - question: In the game Dark Souls, what is the name of the region you're in for the
     majority of the game?
   answer: Lordran
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Lordran
   - Drangleic
@@ -207,7 +207,7 @@
   answer: Contraband
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Contraband
   - Discontinued
@@ -217,7 +217,7 @@
   answer: Slalom
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Slalom
   - R.C. Pro-Am
@@ -228,29 +228,29 @@
   answer: Dawngate
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: Which horror movie had a sequel in the form of a video game released in
     August 20, 2002?
   answer: The Thing
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: What is the full name of the protagonist from the SNES game Clock Tower?
   answer: Jennifer Simpson
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: In Sid Meier's Civilization V, which World Wonder can only be built in
     cities on or next to a desert?
   answer: Petra
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: 'How much does the ''AWP'' cost in Counter-Strike: Global Offensive?'
   answer: $4750
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - $4750
   - $4500
@@ -261,7 +261,7 @@
   answer: "8"
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - "8"
   - "7"
@@ -271,23 +271,23 @@
   answer: 9999G
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: 'In "Call Of Duty: Zombies", completing which map''s easter egg will reward
     you with the achievement, "Time Travel Will Tell"?'
   answer: Shangri-La
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: What was the main currency in Club Penguin?
   answer: Coins
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: Just Cause 2 was mainly set in what fictional Southeast Asian island country?
   answer: Panau
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Panau
   - Davao
@@ -298,45 +298,45 @@
   answer: Sligs
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: What was the original name of  "Minecraft"?
   answer: Cave Game
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: 'In "FTL: Faster Than Light", how many races are there, including the
     Lanius?'
   answer: "8"
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: In "PUBATTLEGROUNDS" what is the name of the Military Base island?
   answer: Sosnovka
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: In Team Fortress 2, which class wields a shotgun?
   answer: Everyone Listed
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: In Minecraft, what types of sound files are required for custom SFX to
     work in resource packs?
   answer: .ogg
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: On which planet does the game Freedom Planet (2014) take place?
   answer: Avalice
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: Which weapon that was cut from the game "Half Life 2" was going to replace
     the crowbar?
   answer: Ice Axe
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Ice Axe
   - Fire Axe
@@ -347,62 +347,62 @@
   answer: "36"
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: 'Which was the first "Call Of Duty: Zombies" map to introduce the "Wunderwaffe
     DG-2"?'
   answer: Shi No Numa
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: Which CS:GO eSports team won the major event ESL One Cologne 2016?
   answer: SK Gaming
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: In World of Warcraft lore, who was first to have the title "The Ashbringer"?
   answer: Alexandros Mograine
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: In the game Destiny, who succeeded Peter Dinklage in voicing the protagonist's
     "Ghost"?
   answer: Nolan North
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: What is the name of the machine that fails and essentially dooms mankind
     in the beginning of the first Half-Life game?
   answer: Anti-mass spectrometer
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: Along with Gabe Newell, who co-founded Valve?
   answer: Mike Harrington
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: What is the name of the only female "Original Four" Kerbal in Kerbal Space
     Program?
   answer: Valentina Kerman
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: What is the canonical name of the Persona 4 protagonist?
   answer: Yu Narukami
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: How many regular Sunken Sea Scrolls are there in "Splatoon"?
   answer: "27"
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: In the game Pokémon Conquest, how many kingdoms make up the region of
     Ransei?
   answer: "17"
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - "17"
   - "18"
@@ -412,50 +412,50 @@
   answer: "2007"
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: In Dota 2, what is Earthshaker's real name?
   answer: Raigor Stonehoof
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: Which puzzle game was designed by a Russian programmer, featuring Russian
     buildings and music?
   answer: Tetris
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: 'The creator of the Touhou Project series is:'
   answer: ZUN
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: If you play the Super Mario RPG and nap in a rented hotel room, you will
     wake up next to what familiar looking character?
   answer: Link
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: In the game "Dead By Daylight," which character starts with the perk "Bond".
   answer: Dwight Fairfield
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: In "Overwatch", how much health does Roadhog's "Take a Breather" ability
     recover?
   answer: "300"
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: When was Nintendo's Virtual Boy released?
   answer: "1995"
   tags:
   - video games
-  - medium
+  difficulty: medium
 - question: Who is the main antagonist in the Portal franchise?
   answer: GLaDOS
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - GLaDOS
   - Chell
@@ -466,7 +466,7 @@
   answer: "60"
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - "60"
   - "65"
@@ -476,7 +476,7 @@
   answer: Shoot 'em up
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Shoot 'em up
   - Strategy
@@ -487,7 +487,7 @@
   answer: The HECU
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - The HECU
   - Navy Seals
@@ -497,7 +497,7 @@
   answer: Ratchet
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Ratchet
   - Clank
@@ -508,7 +508,7 @@
   answer: Normandy
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Normandy
   - Osiris
@@ -518,7 +518,7 @@
   answer: TheMeatly
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - TheMeatly
   - Scott Cawthon
@@ -528,7 +528,7 @@
   answer: Skeleton King
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Skeleton King
   - Reaper King
@@ -539,7 +539,7 @@
   answer: Piplup
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Piplup
   - Totodile
@@ -549,7 +549,7 @@
   answer: "10"
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - "10"
   - "14"
@@ -559,7 +559,7 @@
   answer: Treyarch
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Treyarch
   - Sledgehammer Games
@@ -569,7 +569,7 @@
   answer: '#025'
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - '#025'
   - '#001'
@@ -579,7 +579,7 @@
   answer: Marlon
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Marlon
   - Marnie
@@ -589,7 +589,7 @@
   answer: "1997"
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - "1997"
   - "1998"
@@ -599,7 +599,7 @@
   answer: Raiden
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Raiden
   - Solid Snake
@@ -609,7 +609,7 @@
   answer: Rad Mobile
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Rad Mobile
   - Sonic The Hedgehog
@@ -619,7 +619,7 @@
   answer: Mona
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Mona
   - Panther
@@ -629,7 +629,7 @@
   answer: Fighting Game
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Fighting Game
   - Platforming Game
@@ -639,7 +639,7 @@
   answer: Garry Newman
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Garry Newman
   - Randy Newman
@@ -649,7 +649,7 @@
   answer: "7"
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - "7"
   - "6"
@@ -659,7 +659,7 @@
   answer: Boston
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Boston
   - Sydney
@@ -669,7 +669,7 @@
   answer: Blanche
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Blanche
   - Candela
@@ -679,7 +679,7 @@
   answer: Insomniac Games
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Insomniac Games
   - PixelTail Games
@@ -689,7 +689,7 @@
   answer: Grass and Cobblestone
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Grass and Cobblestone
   - Grass and Stone
@@ -699,7 +699,7 @@
   answer: Lee Everett
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Lee Everett
   - Clementine
@@ -710,7 +710,7 @@
   answer: Ultimate Lucky Student
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - Ultimate Lucky Student
   - Ultimate Unlucky Student
@@ -720,7 +720,7 @@
   answer: PS
   tags:
   - video games
-  - easy
+  difficulty: easy
   options:
   - PS
   - PS2
@@ -730,7 +730,7 @@
   answer: Life is Strange
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Life is Strange
   - Ori and the Blind Forest
@@ -740,7 +740,7 @@
   answer: "2000"
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - "2000"
   - "2001"
@@ -750,7 +750,7 @@
   answer: Glass
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Glass
   - Mirrors
@@ -760,7 +760,7 @@
   answer: Bill
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Bill
   - Louis
@@ -771,7 +771,7 @@
   answer: The Janitor
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - The Janitor
   - The Warden
@@ -781,7 +781,7 @@
   answer: CV-47
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - CV-47
   - AK-74
@@ -791,7 +791,7 @@
   answer: Joja Co
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Joja Co
   - Ronin
@@ -802,7 +802,7 @@
   answer: 1,000,000 XP
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - 1,000,000 XP
   - Juggernog at the start of each game
@@ -813,7 +813,7 @@
   answer: Rufus
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Rufus
   - Rutus
@@ -824,7 +824,7 @@
   answer: Trico
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Trico
   - Nico
@@ -835,7 +835,7 @@
   answer: Michael Jackson
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Michael Jackson
   - Prince
@@ -845,7 +845,7 @@
   answer: Moira
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Moira
   - Zenyatta
@@ -855,7 +855,7 @@
   answer: Mary
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Mary
   - Maria
@@ -866,7 +866,7 @@
   answer: Terraforming
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Terraforming
   - Building
@@ -876,7 +876,7 @@
   answer: Psyonix
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Psyonix
   - People can fly
@@ -886,7 +886,7 @@
   answer: Agent 4
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Agent 4
   - Agent 1
@@ -897,7 +897,7 @@
   answer: "7"
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - "7"
   - "5"
@@ -907,7 +907,7 @@
   answer: Phoenix Wright
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Phoenix Wright
   - Winston Payne
@@ -917,7 +917,7 @@
   answer: Shoot 'Em Up
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Shoot 'Em Up
   - Point & Click
@@ -928,7 +928,7 @@
   answer: Yellow
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Yellow
   - Red
@@ -938,7 +938,7 @@
   answer: November 29th, 2016
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - November 29th, 2016
   - October 25th, 2016
@@ -949,7 +949,7 @@
   answer: Die Rise
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Die Rise
   - Mob Of The Dead
@@ -959,7 +959,7 @@
   answer: Final Fantasy III
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Final Fantasy III
   - Final Fantasy VI
@@ -969,7 +969,7 @@
   answer: Fluffy
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Fluffy
   - Baxter
@@ -980,7 +980,7 @@
   answer: Terri Brosius
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Terri Brosius
   - Jennifer Hale
@@ -991,7 +991,7 @@
   answer: "6"
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - "6"
   - "5"
@@ -1002,7 +1002,7 @@
   answer: Heavy
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Heavy
   - Medium
@@ -1012,7 +1012,7 @@
   answer: Honey Trees
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Honey Trees
   - Trading with an NPC
@@ -1023,7 +1023,7 @@
   answer: Yo-kai Watch
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Yo-kai Watch
   - Pokémon
@@ -1033,7 +1033,7 @@
   answer: Casey Mongillo
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - Casey Mongillo
   - Tara Strong
@@ -1043,7 +1043,7 @@
   answer: "2006"
   tags:
   - video games
-  - medium
+  difficulty: medium
   options:
   - "2006"
   - "2003"

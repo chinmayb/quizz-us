@@ -17,12 +17,12 @@
   answer: "1"
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: In which Indian city can the Taj Mahal be found?
   answer: Agra
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Agra
   - Mumbai
@@ -32,7 +32,7 @@
   answer: Lion
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Lion
   - Bull
@@ -42,17 +42,17 @@
   answer: Copenhagen
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: Guyana is in which continent?
   answer: South America
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: Which city is the capital of the United States of America?
   answer: Washington D.C
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Washington D.C
   - Seattle
@@ -62,7 +62,7 @@
   answer: Country
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Country
   - Region
@@ -72,7 +72,7 @@
   answer: Seoul
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Seoul
   - Pyongyang
@@ -82,7 +82,7 @@
   answer: Russia
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Russia
   - Canada
@@ -93,7 +93,7 @@
   answer: Asia
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Asia
   - Africa
@@ -103,17 +103,17 @@
   answer: Pacific
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: What is the Capital of the United States?
   answer: Washington, D.C.
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: On which continent does the Andes mountain range lie?
   answer: South America
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - South America
   - Europe
@@ -123,7 +123,7 @@
   answer: Brazil
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Brazil
   - Peru
@@ -133,12 +133,12 @@
   answer: Vatican City
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: What country has a horizontal bicolor red and white flag?
   answer: Monaco
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Monaco
   - Bahrain
@@ -148,7 +148,7 @@
   answer: Helsinki
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Helsinki
   - Jabraltar
@@ -158,7 +158,7 @@
   answer: Seattle
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Seattle
   - Los Angles
@@ -169,38 +169,38 @@
   answer: Constantinople
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: What is the nickname for the US state Delaware?
   answer: The First State
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: Where was the ancient city of Pompeii?
   answer: Italy
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: Which US state has the highest population?
   answer: California
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: The Alps are a mountain range on which continent?
   answer: Europe
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: If soccer is called football in England, what is American football called
     in England?
   answer: American football
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: Which area of Eastern Europe is famous for its association with vampires?
   answer: Transylvania
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Transylvania
   - Silesia
@@ -210,12 +210,12 @@
   answer: Kingston
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: Where would you find the "Spanish Steps"?
   answer: Rome, Italy
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Rome, Italy
   - Barcelona, Spain
@@ -225,7 +225,7 @@
   answer: China
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - China
   - Canada
@@ -235,17 +235,17 @@
   answer: "3"
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: Which ocean borders the west coast of the United States?
   answer: Pacific
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: Which European city is known as the "City of Light"?
   answer: Paris
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Paris
   - Rome
@@ -255,7 +255,7 @@
   answer: Cambridge
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Cambridge
   - Providence
@@ -265,7 +265,7 @@
   answer: Maori
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Maori
   - Vikings
@@ -276,7 +276,7 @@
   answer: Italy
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Italy
   - France
@@ -286,7 +286,7 @@
   answer: Dhaka
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Dhaka
   - Khulna
@@ -296,38 +296,38 @@
   answer: Bucharest
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: Which US state is also known as the "Lone Star State"?
   answer: Texas
   tags:
   - geography
-  - easy
+  difficulty: easy
 - question: What island in the Canary Islands was the scene of one of the worst air
     disasters in history with the collision of two jumbo jets?
   answer: Tenerife
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: How many time zones are in Russia?
   answer: "11"
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: What event led to Liechenstein adding a crown to its flag?
   answer: The 1936 Olympics
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: Which is the smallest country in the world?
   answer: Vatican City
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: What is the capital of Belarus?
   answer: Minsk
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Minsk
   - Warsaw
@@ -338,17 +338,17 @@
   answer: "12"
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: How many countries does Spain have a land border with?
   answer: "5"
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: The Gambia is a nation found on which continent?
   answer: Africa
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Africa
   - Asia
@@ -358,17 +358,17 @@
   answer: Marshall Islands
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: In which English county is the city of Portsmouth?
   answer: Hampshire
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: In which English county is Stonehenge?
   answer: Wiltshire
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Wiltshire
   - Somerset
@@ -378,32 +378,32 @@
   answer: Barbados
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: What tiny principality lies between Spain and France?
   answer: Andorra
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: What is the capital of the U.S. state Texas?
   answer: Austin
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: Which country has the abbreviation "CH"?
   answer: Switzerland
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: Kuala Lumpur is the capital of which country?
   answer: Malaysia
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: Where is the "Sonoran Desert" located?
   answer: North America
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - North America
   - South America
@@ -413,7 +413,7 @@
   answer: Quito
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Quito
   - Bogota
@@ -423,12 +423,12 @@
   answer: Alert, Canada
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: What is the largest lake in the African continent?
   answer: Lake Victoria
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Lake Victoria
   - Lake Tanganyika
@@ -438,38 +438,38 @@
   answer: Budapest
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: Which is the only US state located entirely within the Appalachia region?
   answer: West Virginia
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: Where is the world's oldest still operational space launch facility located?
   answer: Kazakhstan
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: The Principality of Sealand is an unrecognized micronation off the coast
     of what country?
   answer: The United Kingdom
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: Which English county will you find the University of East Anglia?
   answer: Norfolk
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: What city  has the busiest airport in the world?
   answer: Atlanta, Georgia USA
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: In Washington, D.C. what does the "C" stand for?
   answer: Columbia
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Columbia
   - Caledonia
@@ -479,12 +479,12 @@
   answer: Olympia
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: Which city is the capital of Switzerland?
   answer: Bern
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Bern
   - Zürich
@@ -494,17 +494,17 @@
   answer: New Zealand
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: Which state of the United States is the smallest?
   answer: Rhode Island
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: Which European city has the highest mileage of canals in the world?
   answer: Birmingham
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Birmingham
   - Venice
@@ -515,12 +515,12 @@
   answer: Fairfax County, Virginia
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: How many timezones does Russia have?
   answer: "11"
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - "11"
   - "6"
@@ -530,7 +530,7 @@
   answer: Ankara
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Ankara
   - Istanbul
@@ -541,32 +541,32 @@
   answer: Murcia
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: What is the highest mountain in the world?
   answer: Mt. Everest
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: On a London Underground map, what colour is the Circle Line?
   answer: Yellow
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: Which Canadian province has Charlottetown as its capital?
   answer: Prince Edward Island
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: The towns of Brugelette, Arlon and Ath are located in which country?
   answer: Belgium
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: The land mass of modern day Turkey is called what?
   answer: Anatolia
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Anatolia
   - Ismuth of Ottoma
@@ -576,12 +576,12 @@
   answer: Lima
   tags:
   - geography
-  - medium
+  difficulty: medium
 - question: How many federal states does Germany have?
   answer: "16"
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - "16"
   - "13"
@@ -591,7 +591,7 @@
   answer: California
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - California
   - Florida
@@ -601,7 +601,7 @@
   answer: Edinburgh
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Edinburgh
   - Glasgow
@@ -611,7 +611,7 @@
   answer: Toronto
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Toronto
   - Montreal
@@ -621,7 +621,7 @@
   answer: Sahara
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Sahara
   - Gobi
@@ -631,7 +631,7 @@
   answer: Canada
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Canada
   - Mexico
@@ -641,7 +641,7 @@
   answer: "200"
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - "200"
   - "100"
@@ -651,7 +651,7 @@
   answer: Red
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Red
   - White
@@ -661,7 +661,7 @@
   answer: Andorra
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Andorra
   - San Marino
@@ -671,7 +671,7 @@
   answer: Canada
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Canada
   - Russia
@@ -681,7 +681,7 @@
   answer: Wales
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Wales
   - England
@@ -691,7 +691,7 @@
   answer: Jakarta
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Jakarta
   - Bandung
@@ -701,7 +701,7 @@
   answer: Maine
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Maine
   - New York
@@ -711,7 +711,7 @@
   answer: Albany
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Albany
   - Buffalo
@@ -721,7 +721,7 @@
   answer: "4"
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - "4"
   - "5"
@@ -731,7 +731,7 @@
   answer: Two
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Two
   - One
@@ -741,7 +741,7 @@
   answer: Saint Petersburg
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Saint Petersburg
   - Minsk
@@ -751,7 +751,7 @@
   answer: Bronx
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Bronx
   - Queens
@@ -761,7 +761,7 @@
   answer: Guatemala
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - Guatemala
   - Laos
@@ -771,7 +771,7 @@
   answer: German
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - German
   - French
@@ -781,7 +781,7 @@
   answer: "2"
   tags:
   - geography
-  - easy
+  difficulty: easy
   options:
   - "2"
   - "1"
@@ -792,7 +792,7 @@
   answer: Michigan
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Michigan
   - Pennsylvania
@@ -802,7 +802,7 @@
   answer: Port of Rotterdam
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Port of Rotterdam
   - Port of Antwerp
@@ -812,7 +812,7 @@
   answer: Greenland
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Greenland
   - New Guinea
@@ -822,7 +822,7 @@
   answer: Brazil
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Brazil
   - United States
@@ -832,7 +832,7 @@
   answer: Mali
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Mali
   - Senegal
@@ -842,7 +842,7 @@
   answer: Ljubljana
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Ljubljana
   - Maribor
@@ -852,7 +852,7 @@
   answer: Carson City
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Carson City
   - Las Vegas
@@ -862,7 +862,7 @@
   answer: Sweden
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Sweden
   - Denmark
@@ -873,7 +873,7 @@
   answer: Switzerland
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Switzerland
   - United Kingdom
@@ -883,7 +883,7 @@
   answer: Nuuk
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Nuuk
   - Sisimiut
@@ -893,7 +893,7 @@
   answer: Western Australia
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Western Australia
   - Northern Territory
@@ -903,7 +903,7 @@
   answer: Canberra
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Canberra
   - Sydney
@@ -913,7 +913,7 @@
   answer: United Kingdom
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - United Kingdom
   - United States
@@ -923,7 +923,7 @@
   answer: Dakar
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Dakar
   - Nouakchott
@@ -933,7 +933,7 @@
   answer: Luxembourg
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Luxembourg
   - Montenegro
@@ -943,7 +943,7 @@
   answer: Dzongkha
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Dzongkha
   - Ladakhi
@@ -954,7 +954,7 @@
   answer: "103"
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - "103"
   - "10"
@@ -964,7 +964,7 @@
   answer: Peru
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Peru
   - Brazil
@@ -974,7 +974,7 @@
   answer: Santiago
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Santiago
   - Valparaíso
@@ -984,7 +984,7 @@
   answer: Indonesia
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Indonesia
   - Pakistan
@@ -994,7 +994,7 @@
   answer: Munich
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Munich
   - Berlin
@@ -1005,7 +1005,7 @@
   answer: Nepal
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Nepal
   - Panama
@@ -1015,7 +1015,7 @@
   answer: Volga
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - Volga
   - Danube
@@ -1025,7 +1025,7 @@
   answer: "5"
   tags:
   - geography
-  - medium
+  difficulty: medium
   options:
   - "5"
   - "4"

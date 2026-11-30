@@ -128,6 +128,7 @@ func TestParseQuizData_RejectsBadCustomQuestions(t *testing.T) {
 		"empty answer":          "- question: a\n  answer: \"\"\n",
 		"answer not in options": "- question: a\n  answer: z\n  options: [x, y]\n",
 		"bad yaml":              "- question: [\n",
+		"unknown difficulty":    "- question: a\n  answer: z\n  difficulty: impossible\n",
 	} {
 		root := t.TempDir()
 		writeYAML(t, filepath.Join(root, "custom"), "bad.yaml", content)
@@ -192,5 +193,43 @@ func TestShippedQuizData_HostCategoriesHaveMultipleChoice(t *testing.T) {
 		if n < 10 {
 			t.Errorf("category %q has %d multiple-choice questions, want at least 10", tag, n)
 		}
+	}
+}
+
+// Difficulty is a field, not a pseudo-category: no question may still carry it
+// as a tag, or "easy" would show up as a category.
+func TestShippedQuizData_DifficultyIsNotATag(t *testing.T) {
+	restoreQuizGlobals(t)
+	if err := ParseQuizData("../../quiz-data"); err != nil {
+		t.Fatal(err)
+	}
+	for _, d := range []string{"easy", "medium", "hard"} {
+		if ids := QuizDataByTag[d]; len(ids) > 0 {
+			t.Errorf("difficulty %q is still a tag on %d questions", d, len(ids))
+		}
+	}
+	withDifficulty := 0
+	for _, q := range QuizDataRefined {
+		if q.Difficulty != "" {
+			withDifficulty++
+		}
+	}
+	if withDifficulty < 1000 {
+		t.Errorf("only %d questions have a difficulty; the migration lost some", withDifficulty)
+	}
+}
+
+func TestParseQuizData_ReadsDifficulty(t *testing.T) {
+	restoreQuizGlobals(t)
+	root := t.TempDir()
+	writeYAML(t, filepath.Join(root, "custom"), "d.yaml", "- question: a\n  answer: x\n  difficulty: hard\n- question: b\n  answer: y\n")
+	if err := ParseQuizData(root); err != nil {
+		t.Fatal(err)
+	}
+	if got := QuizDataRefined["custom-d-1"].Difficulty; got != "hard" {
+		t.Errorf("difficulty = %q, want hard", got)
+	}
+	if got := QuizDataRefined["custom-d-2"].Difficulty; got != "" {
+		t.Errorf("an unset difficulty should stay empty, got %q", got)
 	}
 }

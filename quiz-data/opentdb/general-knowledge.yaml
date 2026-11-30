@@ -5,27 +5,27 @@
   answer: Mercury
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: Which canal connects the Mediterranean Sea with the Red Sea?
   answer: Suez Canal
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: Which restaurant's mascot is a clown?
   answer: McDonald's
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: What is the shape of the toy invented by Hungarian professor Ernő Rubik?
   answer: Cube
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: What is the nickname of the US state of California?
   answer: Golden State
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Golden State
   - Sunshine State
@@ -36,12 +36,12 @@
   answer: Catalan
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: What word represents the letter 'T' in the NATO phonetic alphabet?
   answer: Tango
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Tango
   - Target
@@ -51,23 +51,23 @@
   answer: "26"
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: Who played General Aladeen in The Dictator?
   answer: Sacha Baron Cohen
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: The Flag of the European Union has how many stars on it?
   answer: "12"
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: The American company "Campbell's" is most well known for making what food
     product?
   answer: Canned soups
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Canned soups
   - Chocolate
@@ -77,12 +77,12 @@
   answer: The Netherlands
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: What is the name of the company in Lethal Company?
   answer: The Company
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - The Company
   - Planet Scrap Co.
@@ -92,7 +92,7 @@
   answer: "12"
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - "12"
   - "6"
@@ -102,18 +102,18 @@
   answer: "2012"
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: Foie gras is a French delicacy typically made from what part of a duck
     or goose?
   answer: Liver
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: What machine element is located in the center of fidget spinners?
   answer: Bearings
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Bearings
   - Axles
@@ -124,13 +124,13 @@
   answer: United Kingdom
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: If you are traveling at a speed of 80 mph, how long will it take you to
     drive 80 miles?
   answer: 60 minutes
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - 60 minutes
   - 90 minutes
@@ -140,7 +140,7 @@
   answer: Soviet Union
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Soviet Union
   - Iran
@@ -150,7 +150,7 @@
   answer: Kentucky Fried Chicken
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Kentucky Fried Chicken
   - Kentucky Fresh Cheese
@@ -160,13 +160,13 @@
   answer: Federal
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: The “fairy” type made it’s debut in which generation of the Pokemon core
     series games?
   answer: 6th
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - 6th
   - 2nd
@@ -176,39 +176,39 @@
   answer: German
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: When someone is cowardly, they are said to have what color belly?
   answer: Yellow
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: What is the first book of the Old Testament?
   answer: Genesis
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: The likeness of which president is featured on the rare $2 bill of USA
     currency?
   answer: Thomas Jefferson
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: Red Vines is a brand of what type of candy?
   answer: Licorice
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: Area 51 is located in which US state?
   answer: Nevada
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: According to the Book of Genesis in the Old Testament, how many days did
     it take God to create the world?
   answer: Six
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Six
   - Seven
@@ -218,33 +218,33 @@
   answer: HTC
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: How many furlongs are there in a mile?
   answer: Eight
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: '"A3", "B1", and "Legal" are typical names of sizes for what object?'
   answer: Paper
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: What is the name of the alcoholic beverage made from potatoes or grains
     that originates from Poland and Russia?
   answer: Vodka
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: What is the French word for "fish"?
   answer: poisson
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: The New York Times slogan is, “All the News That’s Fit to…”
   answer: Print
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Print
   - Digest
@@ -254,7 +254,7 @@
   answer: Wales
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Wales
   - Moldova
@@ -264,12 +264,12 @@
   answer: Skin
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: What is H2O?
   answer: Water
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Water
   - Oxygen
@@ -279,18 +279,18 @@
   answer: Joseph Fry
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: What does the 'S' stand for in the abbreviation SIM, as in SIM card?
   answer: Subscriber
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: 'What is the name of the antagonist group in Danganronpa Another Episode:
     Ultra Despair Girls?'
   answer: Warriors of Hope
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Warriors of Hope
   - The Monokubs
@@ -300,18 +300,18 @@
   answer: New Zealand
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
 - question: What was the soft drink Pepsi originally introduced as?
   answer: Brad's Drink
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: What was the height of Kingda Ka, the tallest roller coaster in the world
     from 2005 to 2024?
   answer: 456 ft
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - 456 ft
   - 500 ft
@@ -321,47 +321,47 @@
   answer: Bergamot oil
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: What is a Burgee?
   answer: A flag
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: When was Hubba Bubba first introduced?
   answer: "1979"
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: What was the original name of the search engine "Google"?
   answer: BackRub
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: What do the Dutch call their language?
   answer: Nederlands
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: What alcoholic drink is mainly made from juniper berries?
   answer: Gin
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: Who invented Pastafarianism?
   answer: Bobby Henderson
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: Bob and Mike Bryan were well known brothers in which sport?
   answer: Tennis
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: In a standard set of playing cards, which is the only king without a moustache?
   answer: Hearts
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Hearts
   - Spades
@@ -371,7 +371,7 @@
   answer: Oxford
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Oxford
   - Cambridge
@@ -381,33 +381,33 @@
   answer: Southeast
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: What English word means to "think deeply"?
   answer: Contemplate
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: The phrase "accident waiting to happen" is an example of what type of
     figure of speech?
   answer: Idiom
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: What nation produces roughly 40% of the world’s vanilla?
   answer: Madagascar
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: What is a "dakimakura"?
   answer: A body pillow
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: Only 9% of US Households owned a television in
   answer: "1950"
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - "1950"
   - "1965"
@@ -417,13 +417,13 @@
   answer: "15"
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: What did the Spanish autonomous community of Catalonia ban in 2010, that
     took effect in 2012?
   answer: Bullfighting
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Bullfighting
   - Fiestas
@@ -433,12 +433,12 @@
   answer: The Netherlands
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: When did the website "Facebook" launch?
   answer: "2004"
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - "2004"
   - "2005"
@@ -448,13 +448,13 @@
   answer: Kip
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: Which American manufactured submachine gun was informally known by the
     American soldiers that used it as "Grease Gun"?
   answer: M3
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - M3
   - Colt 9mm
@@ -464,23 +464,23 @@
   answer: Daniel Ek
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: What is the romanized Russian word for "winter"?
   answer: Zima
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: The new One World Trade Center in Manhattan, New York City was designed
     by which architect?
   answer: David Childs
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: Amsterdam Centraal station is twinned with what station?
   answer: London Liverpool Street
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - London Liverpool Street
   - Frankfurt (Main) Hauptbahnhof
@@ -490,12 +490,12 @@
   answer: Thunder
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: What are the three starter Pokemon available in Pokemon Black and White?
   answer: Snivy, Tepig, Oshawott
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Snivy, Tepig, Oshawott
   - Snivy, Fennekin, Froakie
@@ -506,7 +506,7 @@
   answer: Peace
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Peace
   - Physics
@@ -516,7 +516,7 @@
   answer: 15 years
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - 15 years
   - 24 hours
@@ -526,12 +526,12 @@
   answer: Aquarius
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: The early part of which decade, did the Goth Subculture begin?
   answer: 1980s
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - 1980s
   - 1990s
@@ -542,12 +542,12 @@
   answer: 282 feet
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
 - question: What does the "G" mean in "G-Man"?
   answer: Government
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Government
   - Going
@@ -557,7 +557,7 @@
   answer: Four
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Four
   - Five
@@ -568,7 +568,7 @@
   answer: Cabbage Patch Kids
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Cabbage Patch Kids
   - Transformers
@@ -578,7 +578,7 @@
   answer: Straw
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Straw
   - Silk
@@ -588,7 +588,7 @@
   answer: Polska
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Polska
   - Pupcia
@@ -599,7 +599,7 @@
   answer: Key
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Key
   - Sword
@@ -609,7 +609,7 @@
   answer: Greenwich Mean Time
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Greenwich Mean Time
   - Global Meridian Time
@@ -619,7 +619,7 @@
   answer: groups of holes
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - groups of holes
   - swimming in deep water
@@ -630,7 +630,7 @@
   answer: Matthew Flinders
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Matthew Flinders
   - William Bourke
@@ -640,7 +640,7 @@
   answer: Emperor
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Emperor
   - King
@@ -650,7 +650,7 @@
   answer: George Washington
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - George Washington
   - Thomas Jefferson
@@ -660,7 +660,7 @@
   answer: Burro
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Burro
   - Caballo
@@ -671,7 +671,7 @@
   answer: Sodium
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Sodium
   - Carbon
@@ -681,7 +681,7 @@
   answer: Dogs
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Dogs
   - Birds
@@ -691,7 +691,7 @@
   answer: Stern
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Stern
   - Bow
@@ -701,7 +701,7 @@
   answer: Liver
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Liver
   - Gallbladder
@@ -711,7 +711,7 @@
   answer: Benjamin Franklin
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Benjamin Franklin
   - George Washington
@@ -721,7 +721,7 @@
   answer: A dance
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - A dance
   - A medical procedure
@@ -731,7 +731,7 @@
   answer: Islam
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Islam
   - Christianity
@@ -741,7 +741,7 @@
   answer: Eddie Murphy
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Eddie Murphy
   - Chris Rock
@@ -751,7 +751,7 @@
   answer: The Prince
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - The Prince
   - Fujio
@@ -762,7 +762,7 @@
   answer: Three
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Three
   - Four
@@ -772,7 +772,7 @@
   answer: Guadalupe Victoria
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Guadalupe Victoria
   - Benito Juárez
@@ -782,7 +782,7 @@
   answer: November 29, 1972
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - November 29, 1972
   - March 29, 2017
@@ -792,7 +792,7 @@
   answer: Japan
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Japan
   - China
@@ -803,7 +803,7 @@
   answer: Swiss Air
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Swiss Air
   - Air France
@@ -813,7 +813,7 @@
   answer: Twins
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Twins
   - Fish
@@ -824,7 +824,7 @@
   answer: Richard Branson
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Richard Branson
   - Alan Sugar
@@ -835,7 +835,7 @@
   answer: Spruce Goose
   tags:
   - general knowledge
-  - easy
+  difficulty: easy
   options:
   - Spruce Goose
   - Noah's Ark
@@ -845,7 +845,7 @@
   answer: The Guggenheim
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - The Guggenheim
   - Villa Savoye
@@ -855,7 +855,7 @@
   answer: Chocolate
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Chocolate
   - Potatoes
@@ -865,7 +865,7 @@
   answer: Mount Elbrus, Russia
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Mount Elbrus, Russia
   - Shkhara, Georgia
@@ -876,7 +876,7 @@
   answer: Acacia
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Acacia
   - Palm
@@ -886,7 +886,7 @@
   answer: Beijing
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Beijing
   - Kuala Lumpur
@@ -896,7 +896,7 @@
   answer: Three
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Three
   - Four
@@ -906,7 +906,7 @@
   answer: February
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - February
   - May
@@ -916,7 +916,7 @@
   answer: Brasil
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Brasil
   - Brazil
@@ -926,7 +926,7 @@
   answer: Carpe diem
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Carpe diem
   - Memento mori
@@ -936,7 +936,7 @@
   answer: Omega
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Omega
   - Mu
@@ -946,7 +946,7 @@
   answer: "1976"
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - "1976"
   - "1978"
@@ -956,7 +956,7 @@
   answer: Spain
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Spain
   - Russia
@@ -966,7 +966,7 @@
   answer: "2001"
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - "2001"
   - "2000"
@@ -977,7 +977,7 @@
   answer: Ad hominem
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Ad hominem
   - Post hoc ergo propter hoc
@@ -987,7 +987,7 @@
   answer: Catalan
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Catalan
   - Galician
@@ -997,7 +997,7 @@
   answer: Hairy
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Hairy
   - Rude
@@ -1007,7 +1007,7 @@
   answer: S
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - S
   - O
@@ -1017,7 +1017,7 @@
   answer: Clyde
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Clyde
   - Tay
@@ -1027,7 +1027,7 @@
   answer: Kilt
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Kilt
   - Skirt
@@ -1037,7 +1037,7 @@
   answer: Mike
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Mike
   - Matthew
@@ -1048,7 +1048,7 @@
   answer: World War II
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - World War II
   - Vietnam War
@@ -1058,7 +1058,7 @@
   answer: Tandoori
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Tandoori
   - Biryani
@@ -1068,7 +1068,7 @@
   answer: Philosophy
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Philosophy
   - Psychology
@@ -1078,7 +1078,7 @@
   answer: France
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - France
   - United Kingdom
@@ -1088,7 +1088,7 @@
   answer: Ampersand
   tags:
   - general knowledge
-  - medium
+  difficulty: medium
   options:
   - Ampersand
   - Interrobang

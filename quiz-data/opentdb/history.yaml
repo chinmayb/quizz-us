@@ -11,7 +11,7 @@
   answer: "1911"
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - "1911"
   - "1907"
@@ -21,7 +21,7 @@
   answer: Sumeria
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Sumeria
   - Babylon
@@ -31,12 +31,12 @@
   answer: Hideki Tojo
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: When did the Byzantine Empire collapse?
   answer: "1453"
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - "1453"
   - "1299"
@@ -46,7 +46,7 @@
   answer: Golf
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Golf
   - Football
@@ -56,45 +56,45 @@
   answer: "1912"
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: What battle was the longest in World War I, lasting approximately 303
     days?
   answer: Battle of Verdun
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: Who rode on horseback to warn the Minutemen that the British were coming
     during the U.S. Revolutionary War?
   answer: Paul Revere
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: The idea of Socialism was articulated and advanced by whom?
   answer: Karl Marx
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: In which war did the atomic bombings of Hiroshima and Nagasaki occur?
   answer: World War II
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: During WWII, in 1945, the United States dropped atomic bombs on the two
     Japanese cities of Hiroshima and what other city?
   answer: Nagasaki
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: How many manned moon landings have there been?
   answer: "6"
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: The collapse of the Soviet Union took place in which year?
   answer: "1991"
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - "1991"
   - "1992"
@@ -104,13 +104,13 @@
   answer: Poison
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: Which modern day country is the region that was known as Phrygia in ancient
     times?
   answer: Turkey
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Turkey
   - Syria
@@ -120,7 +120,7 @@
   answer: Jomo Kenyatta
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Jomo Kenyatta
   - Daniel Moi
@@ -130,7 +130,7 @@
   answer: George Washington
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - George Washington
   - James Madison
@@ -140,7 +140,7 @@
   answer: John Macdonald
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - John Macdonald
   - John Abbott
@@ -150,7 +150,7 @@
   answer: Constantinople
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Constantinople
   - Rome
@@ -160,7 +160,7 @@
   answer: 6 years
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - 6 years
   - 4 years
@@ -170,23 +170,23 @@
   answer: Cambodia
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: To what political party did Abraham Lincoln belong when elected POTUS?
   answer: Republican
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: How many Sister Ships were related to the TItanic?
   answer: "2"
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: Which famous world leader is famed for the saying, "Let them eat cake",
     yet is rumored that he/she never said it at all?
   answer: Marie Antoinette
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Marie Antoinette
   - Czar Nicholas II
@@ -196,7 +196,7 @@
   answer: "1929"
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - "1929"
   - "1932"
@@ -206,7 +206,7 @@
   answer: Alan Shephard
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Alan Shephard
   - Neil Armstrong
@@ -216,12 +216,12 @@
   answer: Croatia
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: What war did George Orwell famously volunteer for and nearly died in?
   answer: Spanish Civil War
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Spanish Civil War
   - World War I
@@ -231,12 +231,12 @@
   answer: God of War
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: What was William Frederick Cody better known as?
   answer: Buffalo Bill
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Buffalo Bill
   - Billy the Kid
@@ -247,7 +247,7 @@
   answer: Poland
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Poland
   - Czechoslovakia
@@ -258,7 +258,7 @@
   answer: John Blunt
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - John Blunt
   - Daniel Defoe
@@ -269,13 +269,13 @@
   answer: France
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: What was the name commonly given to the ancient trade routes that connected
     the East and West of Eurasia?
   answer: Silk Road
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Silk Road
   - Spice Road
@@ -285,7 +285,7 @@
   answer: Mark
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Mark
   - Frank
@@ -295,7 +295,7 @@
   answer: "1990"
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - "1990"
   - "1992"
@@ -305,7 +305,7 @@
   answer: Jean-Jacques Dessalines
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Jean-Jacques Dessalines
   - Toussaint Louverture
@@ -315,12 +315,12 @@
   answer: The Red Baron
   tags:
   - history
-  - easy
+  difficulty: easy
 - question: Which German field marshal was known as the `Desert Fox`?
   answer: Erwin Rommel
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Erwin Rommel
   - Ernst Busch
@@ -330,7 +330,7 @@
   answer: Harper's Ferry
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Harper's Ferry
   - Richmond
@@ -340,7 +340,7 @@
   answer: Georgia
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Georgia
   - Russia
@@ -350,12 +350,12 @@
   answer: Peace of Westphalia
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: Who famously coined the phrase "I think, therefore I am"?
   answer: Descartes
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Descartes
   - Plato
@@ -365,7 +365,7 @@
   answer: German
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - German
   - American
@@ -375,7 +375,7 @@
   answer: October 1, 1949
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - October 1, 1949
   - April 3, 1947
@@ -385,7 +385,7 @@
   answer: Mao Zedong
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Mao Zedong
   - Joseph Stalin
@@ -395,12 +395,12 @@
   answer: December 2nd 1804
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: Which U.S. President was famously 'attacked' by a swimming rabbit?
   answer: Jimmy Carter
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Jimmy Carter
   - Ronald Reagan
@@ -411,7 +411,7 @@
   answer: December 8, 1941
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - December 8, 1941
   - June 6, 1944
@@ -421,24 +421,24 @@
   answer: Franklin Roosevelt
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: When did Norway get its constitution?
   answer: "1814"
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: What is the name of the ship which was only a few miles away from the
     RMS Titanic when it struck an iceberg on April 14, 1912?
   answer: Californian
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: What was the name of the chemical that was dropped on Vietnam during the
     Vietnam war?
   answer: Agent Orange
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Agent Orange
   - Phosgene
@@ -449,17 +449,17 @@
   answer: The Flamingo
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: The Little Entente was an alliance formed against which nation?
   answer: Hungary
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: In which year was Constantinople conquered by the Turks?
   answer: "1453"
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - "1453"
   - "1435"
@@ -470,23 +470,23 @@
   answer: Polio
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: What nationality was sultan Saladin?
   answer: Kurdish
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: In which year did the First World War begin?
   answer: "1914"
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: Which American civilization is the source of the belief that the world
     would end or drastically change on December 21st, 2012?
   answer: The Mayans
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - The Mayans
   - The Incas
@@ -497,7 +497,7 @@
   answer: 5%
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - 5%
   - 1%
@@ -508,7 +508,7 @@
   answer: USS Hornet
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - USS Hornet
   - USS Enterprise
@@ -518,23 +518,23 @@
   answer: Robbing Trains
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: In what year did William the Conqueror take control of England?
   answer: "1066"
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: In 1961, an American B-52 aircraft crashed and nearly detonated two 4mt
     nuclear bombs over which US city?
   answer: Goldsboro, North Carolina
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: Who was the leader of the Communist Party of Yugoslavia ?
   answer: Josip Broz Tito
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Josip Broz Tito
   - Karadjordje Petrovic
@@ -544,7 +544,7 @@
   answer: 107 BCE
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - 107 BCE
   - 42 BCE
@@ -554,12 +554,12 @@
   answer: Ukraine
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: Who was Hannibal?
   answer: Carthaginian general
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Carthaginian general
   - British serial killer
@@ -569,7 +569,7 @@
   answer: The Napoleonic Wars
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - The Napoleonic Wars
   - The American War of 1812
@@ -579,7 +579,7 @@
   answer: "116"
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - "116"
   - "100"
@@ -589,12 +589,12 @@
   answer: Mao Zedong
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: When was the Grand Patriotic War in the USSR concluded?
   answer: May 9th, 1945
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - May 9th, 1945
   - September 2nd, 1945
@@ -604,28 +604,28 @@
   answer: "1901"
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: What was the name of the planned invasion of Japan towards the end of
     World War II?
   answer: Operation Downfall
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: What day did the Battle of Gettysburg begin?
   answer: July 1, 1863
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: When was "The Gadget", the first nuclear device to be detonated, tested?
   answer: July 16, 1945
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: Which country was an allied power in World War II?
   answer: Soviet Union
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Soviet Union
   - Italy
@@ -635,13 +635,13 @@
   answer: Maximilien Robespierre
   tags:
   - history
-  - medium
+  difficulty: medium
 - question: Where was Abraham Lincoln when he was assassinated by John Wilkes Booth
     in 1865?
   answer: At the theatre
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - At the theatre
   - On a boat
@@ -652,7 +652,7 @@
   answer: USS Pueblo
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - USS Pueblo
   - USS North Carolina
@@ -662,7 +662,7 @@
   answer: "1975"
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - "1975"
   - "1978"
@@ -672,7 +672,7 @@
   answer: "56"
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - "56"
   - "43"
@@ -683,7 +683,7 @@
   answer: New York City
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - New York City
   - Boston
@@ -694,7 +694,7 @@
   answer: Horse
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Horse
   - Goat
@@ -705,7 +705,7 @@
   answer: Argentina
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Argentina
   - Brazil
@@ -715,7 +715,7 @@
   answer: "1945"
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - "1945"
   - "1943"
@@ -725,7 +725,7 @@
   answer: "1721"
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - "1721"
   - "1726"
@@ -735,7 +735,7 @@
   answer: X
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - X
   - W
@@ -745,7 +745,7 @@
   answer: "1914"
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - "1914"
   - "1905"
@@ -755,7 +755,7 @@
   answer: March 15
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - March 15
   - March 14
@@ -765,7 +765,7 @@
   answer: "1990"
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - "1990"
   - "1994"
@@ -775,7 +775,7 @@
   answer: World War I
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - World War I
   - Crimean War
@@ -785,7 +785,7 @@
   answer: September 4, 1998
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - September 4, 1998
   - October 9, 1997
@@ -796,7 +796,7 @@
   answer: Hinduism
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Hinduism
   - Judaism
@@ -806,7 +806,7 @@
   answer: Afghanistan
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Afghanistan
   - China
@@ -817,7 +817,7 @@
   answer: San Francisco
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - San Francisco
   - New York
@@ -828,7 +828,7 @@
   answer: Hannibal
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - Hannibal
   - Garmanicus
@@ -838,7 +838,7 @@
   answer: July 1st, 1916
   tags:
   - history
-  - easy
+  difficulty: easy
   options:
   - July 1st, 1916
   - August 1st, 1916
@@ -849,7 +849,7 @@
   answer: "2004"
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - "2004"
   - "2006"
@@ -859,7 +859,7 @@
   answer: The Apology
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - The Apology
   - The Euthyphro
@@ -870,7 +870,7 @@
   answer: 100 Megatons
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - 100 Megatons
   - 200 Megatons
@@ -881,7 +881,7 @@
   answer: "1983"
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - "1983"
   - "1934"
@@ -891,7 +891,7 @@
   answer: "500"
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - "500"
   - "100"
@@ -901,7 +901,7 @@
   answer: General Electric
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - General Electric
   - Colt Firearms
@@ -911,7 +911,7 @@
   answer: Leif Erikson
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Leif Erikson
   - Christopher Columbus
@@ -921,7 +921,7 @@
   answer: "1836"
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - "1836"
   - "1838"
@@ -931,7 +931,7 @@
   answer: April 20, 1889
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - April 20, 1889
   - June 12, 1889
@@ -941,7 +941,7 @@
   answer: Aristotle
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Aristotle
   - Socrates
@@ -951,7 +951,7 @@
   answer: "1983"
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - "1983"
   - "1982"
@@ -961,7 +961,7 @@
   answer: Spain
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Spain
   - France
@@ -971,7 +971,7 @@
   answer: Airship Dock
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Airship Dock
   - Lightning Rod
@@ -981,7 +981,7 @@
   answer: Weimar Republic
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Weimar Republic
   - German Democratic Republic
@@ -992,7 +992,7 @@
   answer: AK-47
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - AK-47
   - RPK
@@ -1002,7 +1002,7 @@
   answer: France
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - France
   - Germany
@@ -1012,7 +1012,7 @@
   answer: Charles XII
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Charles XII
   - Per Albin Hansson
@@ -1023,7 +1023,7 @@
   answer: Harlem Renaissance
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - Harlem Renaissance
   - Inwood Renaissance
@@ -1034,7 +1034,7 @@
   answer: September 18, 1947
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - September 18, 1947
   - December 14, 1946
@@ -1044,7 +1044,7 @@
   answer: November 4, 1952
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - November 4, 1952
   - July 26, 1908
@@ -1054,7 +1054,7 @@
   answer: "1997"
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - "1997"
   - "1999"
@@ -1064,7 +1064,7 @@
   answer: "1962"
   tags:
   - history
-  - medium
+  difficulty: medium
   options:
   - "1962"
   - "1492"

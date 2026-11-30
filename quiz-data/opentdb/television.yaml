@@ -5,12 +5,12 @@
   answer: The Flash
   tags:
   - television
-  - easy
+  difficulty: easy
 - question: Who won Big Brother 2014 UK?
   answer: Helen Wood
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Helen Wood
   - Christopher Hall
@@ -20,7 +20,7 @@
   answer: Magnitude
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Magnitude
   - Star Burns
@@ -31,7 +31,7 @@
   answer: Lordgenome
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Lordgenome
   - Kingloname
@@ -41,7 +41,7 @@
   answer: Pencilvester
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Pencilvester
   - Beth Smith
@@ -51,7 +51,7 @@
   answer: "2013"
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - "2013"
   - "2014"
@@ -61,7 +61,7 @@
   answer: Walkers
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Walkers
   - Creepers
@@ -72,13 +72,13 @@
   answer: House Majority Whip
   tags:
   - television
-  - easy
+  difficulty: easy
 - question: In which state of America was the Fresh Prince of Bel-Air born and raised
     in?
   answer: Pennsylvania
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Pennsylvania
   - Florida
@@ -88,7 +88,7 @@
   answer: "2"
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - "2"
   - "10"
@@ -98,12 +98,12 @@
   answer: The Golden Girls
   tags:
   - television
-  - easy
+  difficulty: easy
 - question: In the TV show 'M*A*S*H', what was the nickname of Corporal Walter O'Reilly?
   answer: Radar
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Radar
   - Hawkeye
@@ -113,13 +113,13 @@
   answer: "10"
   tags:
   - television
-  - easy
+  difficulty: easy
 - question: In "Rick And Morty", who shot "Mr. Poopybutthole" in the episode "Total
     Rickall"?
   answer: Beth
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Beth
   - Rick
@@ -129,7 +129,7 @@
   answer: The Governor
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - The Governor
   - Negan
@@ -140,7 +140,7 @@
   answer: Seinfeld
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Seinfeld
   - Frasier
@@ -150,7 +150,7 @@
   answer: Petyr Baelish
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Petyr Baelish
   - Podrick Payne
@@ -160,7 +160,7 @@
   answer: Philip J. Fry
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Philip J. Fry
   - Fry J. Philip
@@ -170,7 +170,7 @@
   answer: Spot
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Spot
   - Mittens
@@ -180,7 +180,7 @@
   answer: Solar Kamehameha
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Solar Kamehameha
   - Super Kamehameha
@@ -191,7 +191,7 @@
   answer: Screech
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Screech
   - Zack
@@ -202,7 +202,7 @@
   answer: Duckburg
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Duckburg
   - Duckwing
@@ -212,7 +212,7 @@
   answer: Barry Allen
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Barry Allen
   - Oliver Queen
@@ -223,7 +223,7 @@
   answer: Blue Sky
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Blue Sky
   - Baby Blue
@@ -234,7 +234,7 @@
   answer: Finders Keepers
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Finders Keepers
   - Double Dare
@@ -244,7 +244,7 @@
   answer: Green
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Green
   - Blue
@@ -254,7 +254,7 @@
   answer: Terry Jones
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Terry Jones
   - Eric Idle
@@ -264,7 +264,7 @@
   answer: Essos
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Essos
   - Easteros
@@ -275,12 +275,12 @@
   answer: Lung Cancer
   tags:
   - television
-  - easy
+  difficulty: easy
 - question: What was the name of the police officer in the cartoon "Top Cat"?
   answer: Dibble
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Dibble
   - Barbrady
@@ -290,7 +290,7 @@
   answer: Dean
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Dean
   - Dave
@@ -300,13 +300,13 @@
   answer: Bryan Cranston
   tags:
   - television
-  - easy
+  difficulty: easy
 - question: In the TV show "Cheers", Sam Malone was a former relief pitcher for which
     baseball team?
   answer: Boston Red Sox
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Boston Red Sox
   - New York Mets
@@ -316,7 +316,7 @@
   answer: Michael Westen
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Michael Westen
   - Sam Axe
@@ -326,7 +326,7 @@
   answer: Borg
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Borg
   - Vulcan
@@ -336,12 +336,12 @@
   answer: "5"
   tags:
   - television
-  - easy
+  difficulty: easy
 - question: Which company has exclusive rights to air episodes of the "The Grand Tour"?
   answer: Amazon
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Amazon
   - Netflix
@@ -351,17 +351,17 @@
   answer: David Duchovny
   tags:
   - television
-  - easy
+  difficulty: easy
 - question: Who won the 10th season of Big Brother in the United States?
   answer: Dan Gheesling
   tags:
   - television
-  - easy
+  difficulty: easy
 - question: In Game of Thrones what is the name of Jon Snow's sword?
   answer: Longclaw
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Longclaw
   - Oathkeeper
@@ -372,7 +372,7 @@
   answer: 7 Meters
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - 7 Meters
   - 10 Meters
@@ -383,7 +383,7 @@
   answer: $5
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - $5
   - A Copy of Bonestorm 2
@@ -393,12 +393,12 @@
   answer: "1997"
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: Who plays the character of Dennis Reynolds on It's Always Sunny in Philadelphia?
   answer: Glenn Howerton
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Glenn Howerton
   - Rob McElhenney
@@ -408,17 +408,17 @@
   answer: The Cylons
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: What is the surname of the character Daryl in AMC's show The Walking Dead?
   answer: Dixon
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: The fictional movie 'Rochelle, Rochelle' features in which sitcom?
   answer: Seinfeld
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Seinfeld
   - Frasier
@@ -428,7 +428,7 @@
   answer: Pinwheel
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Pinwheel
   - MTVKids
@@ -438,7 +438,7 @@
   answer: Danny Elfman
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Danny Elfman
   - John Williams
@@ -448,12 +448,12 @@
   answer: Holly Flax
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: What was the name of Ross' pet monkey on "Friends"?
   answer: Marcel
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Marcel
   - Jojo
@@ -464,7 +464,7 @@
   answer: Pie-O-My
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Pie-O-My
   - Man o' war
@@ -474,17 +474,17 @@
   answer: Dexter
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: Who sang the theme song for the TV show 'Rawhide'?
   answer: Frankie Laine
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: What breed of dog is "Scooby Doo"?
   answer: Great Dane
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Great Dane
   - Pit bull
@@ -494,7 +494,7 @@
   answer: Dan Gheesling
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Dan Gheesling
   - Ian Terry
@@ -505,7 +505,7 @@
   answer: Laura Roslin
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Laura Roslin
   - William Adama
@@ -516,12 +516,12 @@
   answer: Michael Emerson
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: What is the name of the inspector in the series "On the Buses"?
   answer: Blakey
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Blakey
   - Harper
@@ -531,7 +531,7 @@
   answer: Alex
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Alex
   - Todd
@@ -541,7 +541,7 @@
   answer: "74"
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - "74"
   - "88"
@@ -551,12 +551,12 @@
   answer: Megatron Griffin
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: Cesar Romero played which iconic Batman villain from the 1960's TV show?
   answer: The Joker
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - The Joker
   - The Penguin
@@ -567,12 +567,12 @@
   answer: Frank Bruno
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: When did Spongebob Squarepants first air?
   answer: May 1, 1999
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - May 1, 1999
   - July 20, 2000
@@ -583,7 +583,7 @@
   answer: Jessica
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Jessica
   - Angela
@@ -593,7 +593,7 @@
   answer: "2"
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - "2"
   - "1"
@@ -603,12 +603,12 @@
   answer: "1983"
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: What is the setting of the show "Parks and Recreation"?
   answer: Pawnee, Indiana
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Pawnee, Indiana
   - Eagleton, Indiana
@@ -618,7 +618,7 @@
   answer: Bear McCreary
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Bear McCreary
   - Ramin Djawadi
@@ -629,13 +629,13 @@
   answer: Legends of Tomorrow
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: At which university do "The Big Bang Theory" characters Mr. Wolowitz and
     Drs. Cooper, Hofstadter and Koothrappali work?
   answer: Caltech
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Caltech
   - UCLA
@@ -645,7 +645,7 @@
   answer: Initial D
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Initial D
   - Wangan Midnight
@@ -656,7 +656,7 @@
   answer: JonTron
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - JonTron
   - Pewdiepie
@@ -667,7 +667,7 @@
   answer: The Green Slime
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - The Green Slime
   - The Robot Vs. The Aztec Mummy
@@ -677,17 +677,17 @@
   answer: Casey Kasem
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: In the Doctor Who universe, how many times can a time lord normally regenerate?
   answer: "12"
   tags:
   - television
-  - medium
+  difficulty: medium
 - question: What TV show is about a grandfather dragging his grandson around on adventures?
   answer: Rick & Morty
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Rick & Morty
   - Family Guy
@@ -697,7 +697,7 @@
   answer: Walter White
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Walter White
   - Saul Goodman
@@ -707,7 +707,7 @@
   answer: Jake
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Jake
   - John
@@ -718,7 +718,7 @@
   answer: LazyTown
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - LazyTown
   - Sofia the First
@@ -728,7 +728,7 @@
   answer: Guy Fieri
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Guy Fieri
   - Guy Martin
@@ -738,7 +738,7 @@
   answer: Drew
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Drew
   - Jerome
@@ -748,7 +748,7 @@
   answer: William Hartnell
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - William Hartnell
   - David Tennant
@@ -758,7 +758,7 @@
   answer: Eggo Waffles
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Eggo Waffles
   - Toast
@@ -769,7 +769,7 @@
   answer: Gallifrey
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Gallifrey
   - Sontar
@@ -779,7 +779,7 @@
   answer: Juan Joya Borga
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Juan Joya Borga
   - Gabriel Garcia Marquez
@@ -789,7 +789,7 @@
   answer: Torquay
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Torquay
   - Blackpool
@@ -800,7 +800,7 @@
   answer: Tiberius
   tags:
   - television
-  - easy
+  difficulty: easy
   options:
   - Tiberius
   - Trevor
@@ -811,7 +811,7 @@
   answer: Wolowizard
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Wolowizard
   - Sheldor
@@ -821,7 +821,7 @@
   answer: "2007"
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - "2007"
   - "2008"
@@ -832,7 +832,7 @@
   answer: Tilly
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Tilly
   - Tom
@@ -842,7 +842,7 @@
   answer: Chris Jericho
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Chris Jericho
   - Marty Jannetty
@@ -853,7 +853,7 @@
   answer: Pinhead
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Pinhead
   - Starfish
@@ -863,7 +863,7 @@
   answer: Panic Attack
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Panic Attack
   - Razer
@@ -873,7 +873,7 @@
   answer: "1994"
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - "1994"
   - "1993"
@@ -883,7 +883,7 @@
   answer: Triple H
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Triple H
   - Roman Reigns
@@ -893,7 +893,7 @@
   answer: Steven Moffatt
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Steven Moffatt
   - Phil Ford
@@ -903,7 +903,7 @@
   answer: David Tennant
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - David Tennant
   - William Hartnell
@@ -913,7 +913,7 @@
   answer: Fred Flintstone
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Fred Flintstone
   - Bugs Bunny
@@ -924,7 +924,7 @@
   answer: "1936"
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - "1936"
   - "1948"
@@ -934,7 +934,7 @@
   answer: Alan Tudyk
   tags:
   - television
-  - medium
+  difficulty: medium
   options:
   - Alan Tudyk
   - Adam Baldwin

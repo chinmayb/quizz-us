@@ -8,6 +8,7 @@ this directory. Same format as `../opentdb/`:
   answer: "Code Red Friday"
   tags: ["office", "trivia"]      # first tag is the category; new ones appear in the host picker
   # optional:
+  # difficulty: easy                  # easy | medium | hard; hosts will be able to filter on it
   # options: ["Code Red Friday", "Freeze Day", "No-Deploy Fri"]   # must include the answer
   # hints: ["Starts with 'Code'"]
 ```

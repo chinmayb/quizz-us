@@ -5,12 +5,12 @@
   answer: Kill 'Em All
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: '''The Safety Dance'' was the biggest hit single for which Canadian act?'
   answer: Men Without Hats
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Men Without Hats
   - Crash Test Dummies
@@ -20,12 +20,12 @@
   answer: Nickelback
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: Which genre of music is John Coltrane primarily associated with?
   answer: Jazz
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Jazz
   - Rock and Roll
@@ -35,7 +35,7 @@
   answer: "4"
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - "4"
   - "5"
@@ -45,7 +45,7 @@
   answer: Snow
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Snow
   - Rain
@@ -55,22 +55,22 @@
   answer: "4"
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: Who is the lead singer of the British pop rock band Coldplay?
   answer: Chris Martin
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: Brian May was the guitarist for which band?
   answer: Queen
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: Who is the musical artist who released the hit song, "Love Song," in 2007?
   answer: Sara Bareilles
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Sara Bareilles
   - Taylor Swift
@@ -80,7 +80,7 @@
   answer: Discovery
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Discovery
   - Homework
@@ -91,12 +91,12 @@
   answer: Bridge
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: What was Daft Punk's first studio album?
   answer: Homework
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Homework
   - Discovery
@@ -106,12 +106,12 @@
   answer: Eric Clapton
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: Who had a 1983 hit with the song 'Africa'?
   answer: Toto
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Toto
   - Foreigner
@@ -121,7 +121,7 @@
   answer: Stefan Burnett
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Stefan Burnett
   - Zach Hill
@@ -131,27 +131,27 @@
   answer: N.W.A
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: Ringo Starr of The Beatles mainly played what instrument?
   answer: Drums
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: When was Gangnam Style uploaded to YouTube?
   answer: "2012"
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: What Led Zeppelin album contains "Stairway to Heaven"?
   answer: Led Zeppelin IV
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: In an orchestra, what is the lowest member of the brass family?
   answer: Tuba
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Tuba
   - Trombone
@@ -161,12 +161,12 @@
   answer: Chris Martin
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: Which band released songs suchs as "Rio", "Girls on Film", and "The Reflex"?
   answer: Duran Duran
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Duran Duran
   - The Cure
@@ -176,7 +176,7 @@
   answer: Post Malone
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Post Malone
   - Billie Eilish
@@ -186,12 +186,12 @@
   answer: Bass Guitar
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: What is the name of Rivers Cuomo's wife?
   answer: Kyoko Ito
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Kyoko Ito
   - Yoko Ono
@@ -202,12 +202,12 @@
   answer: Reaper
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: The four strings on a violin are the G string, D string, A string, and...
   answer: E string
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - E string
   - C string
@@ -217,7 +217,7 @@
   answer: Pete Townshend
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Pete Townshend
   - Jimmy Page
@@ -228,12 +228,12 @@
   answer: Toronto
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: Kanye West at 2009 VMA's interrupted which celebrity?
   answer: Taylor Swift
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Taylor Swift
   - MF DOOM
@@ -244,7 +244,7 @@
   answer: Daft Punk
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Daft Punk
   - deadmau5
@@ -254,7 +254,7 @@
   answer: Jared Leto
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Jared Leto
   - Gerard Way
@@ -264,12 +264,12 @@
   answer: Germany
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: Which band recorded the album "Parallel Lines"?
   answer: Blondie
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Blondie
   - Paramore
@@ -280,7 +280,7 @@
   answer: Justin Bieber
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Justin Bieber
   - Selena Gomez
@@ -291,12 +291,12 @@
   answer: Heaven's
   tags:
   - music
-  - easy
+  difficulty: easy
 - question: Of which 90s boy band was Justin Timberlake a member?
   answer: '*NSYNC'
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - '*NSYNC'
   - Backstreet Boys
@@ -307,12 +307,12 @@
   answer: De La Soul
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Which European capital city gives its name to a 1981 song by Ultravox?
   answer: Vienna
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Vienna
   - Berlin
@@ -322,7 +322,7 @@
   answer: The Connells
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - The Connells
   - R.E.M.
@@ -332,12 +332,12 @@
   answer: Perturbator
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: When did Radiohead release their album "OK Computer"?
   answer: "1997"
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - "1997"
   - "1995"
@@ -347,34 +347,34 @@
   answer: George Gershwin
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: In which city did American rap producer DJ Khaled originate from?
   answer: Miami
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Which Queen song was covered by Brittany Murphy in the 2006 film "Happy
     Feet"?
   answer: Somebody to Love
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: La Fenice opera house is in which Italian city?
   answer: Venice
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Which novelty band was best known for their UK chart hits "Combine Harvester"
     and "I Am a Cider Drinker" in 1976?
   answer: The Wurzels
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: What country did Shirley Bassey originate from?
   answer: Wales
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Wales
   - America
@@ -385,99 +385,99 @@
   answer: Smokin'
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Which city is the American singer "Pitbull" from?
   answer: Miami
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Which country does the electronic music duo "The Knife" originate from?
   answer: Sweden
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: In what year was Tchaikovsky's 1812 Overture composed?
   answer: "1880"
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: What is the real name of prominent electronic musician Aphex Twin?
   answer: Richard D. James
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Which music artist made the songs "Heart", "It's a Sin", and "West End
     Girls"?
   answer: Pet Shop Boys
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Who was the oldest member of The Beatles?
   answer: Ringo Starr
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Which genre of Hip Hop does MC Frontalot rap?
   answer: Nerdcore
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: What was David Bowie's real surname?
   answer: Jones
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: The Proclaimers - I'm Gonna Be (500 Miles) reached what position on the
     US Hot 100 Charts in 1993?
   answer: 3rd
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Who is the lead singer of The Lumineers?
   answer: Wesley Schultz
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: EDM producer Marshmello performs live wearing clothes and a marshmallow
     mask of what colour?
   answer: White
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Which member of the British pop group "The Spice Girls" was known as Ginger
     Spice?
   answer: Geri Halliwell
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: How many members are in the Japanese rock band SCANDAL?
   answer: "4"
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: What animal is featured on the cover of English electronic music group
     The Prodigy's album, "The Fat of the Land"?
   answer: Crab
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Which artist released his third and final studio album 'Electric Ladyland'
     before his death in 1970?
   answer: Jimi Hendrix
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: From which album is the Gorillaz song, "On Melancholy Hill" featured in?
   answer: Plastic Beach
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Which alternative rock band released the critically-acclaimed album "OK
     Computer"?
   answer: Radiohead
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Radiohead
   - R.E.M.
@@ -487,28 +487,28 @@
   answer: J. Cole
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: What album did Gorillaz release in 2017?
   answer: Humanz
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: '"Lift Your Spirit" is an album by which artist?'
   answer: Aloe Blacc
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: How many studio albums have the heavy metal band, 'Metallica' released
     in the period between 1983 and 2016?
   answer: "10"
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: According to a Beatles song, who kept her face in a jar by the door?
   answer: Eleanor Rigby
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Eleanor Rigby
   - Loretta Martin
@@ -519,46 +519,46 @@
   answer: Bionicle
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: 'Which artist curated the official soundtrack for "The Hunger Games: Mockingjay
     - Part 1"?'
   answer: Lorde
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: What was Radiohead's first album?
   answer: Pablo Honey
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: What is the name of the 2016 studio album by the French electronic music
     duo Justice?
   answer: Woman
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Which member of "The Beatles" narrated episodes of "Thomas the Tank Engine"?
   answer: Ringo Starr
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Who is the primary lyricist for Canadian progressive rock band Rush?
   answer: Neil Peart
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: The co-creator of Gorillaz, Damon Albarn, is also the lead singer of what
     band?
   answer: Blur
   tags:
   - music
-  - medium
+  difficulty: medium
 - question: Which famous rapper is featured in Jack Ü (Skrillex and Diplo)'s 2015
     single called "Febreze"?
   answer: 2 Chainz
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - 2 Chainz
   - Kendrick Lamar
@@ -569,7 +569,7 @@
   answer: Blonde
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Blonde
   - Brunette
@@ -579,7 +579,7 @@
   answer: Cleopatra
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Cleopatra
   - Winter
@@ -590,7 +590,7 @@
   answer: Avicii
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Avicii
   - deadmau5
@@ -600,7 +600,7 @@
   answer: Tuba
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Tuba
   - Trumpet
@@ -610,7 +610,7 @@
   answer: String
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - String
   - Brass
@@ -620,7 +620,7 @@
   answer: Robbie Williams
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Robbie Williams
   - Justin Timberlake
@@ -630,7 +630,7 @@
   answer: Figaro
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Figaro
   - Angelo
@@ -640,7 +640,7 @@
   answer: Jamie Foxx
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Jamie Foxx
   - Alec Baldwin
@@ -650,7 +650,7 @@
   answer: John McVie
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - John McVie
   - Christine McVie
@@ -660,7 +660,7 @@
   answer: South Korea
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - South Korea
   - Japan
@@ -671,7 +671,7 @@
   answer: Baauer
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Baauer
   - RL Grime
@@ -681,7 +681,7 @@
   answer: Cinderella
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Cinderella
   - Belle
@@ -691,7 +691,7 @@
   answer: "5"
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - "5"
   - "3"
@@ -701,7 +701,7 @@
   answer: Dave Grohl
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Dave Grohl
   - Taylor Hawkins
@@ -711,7 +711,7 @@
   answer: "1999"
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - "1999"
   - "1998"
@@ -721,7 +721,7 @@
   answer: The Police
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - The Police
   - Def Leppard
@@ -732,7 +732,7 @@
   answer: M.I.A.
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - M.I.A.
   - K.I.A.
@@ -742,7 +742,7 @@
   answer: "2002"
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - "2002"
   - "2001"
@@ -752,7 +752,7 @@
   answer: Earth
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Earth
   - Venus
@@ -762,7 +762,7 @@
   answer: Dave Grohl
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Dave Grohl
   - Dave Mustaine
@@ -772,7 +772,7 @@
   answer: Thriller
   tags:
   - music
-  - easy
+  difficulty: easy
   options:
   - Thriller
   - Back in Black
@@ -782,7 +782,7 @@
   answer: Free Willy
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Free Willy
   - Sleepless in Seattle
@@ -792,7 +792,7 @@
   answer: Faith
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Faith
   - Songs from the Last Century
@@ -803,7 +803,7 @@
   answer: "1987"
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - "1987"
   - "1985"
@@ -814,7 +814,7 @@
   answer: Illmatic
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Illmatic
   - The Low End Theory
@@ -825,7 +825,7 @@
   answer: "1928"
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - "1928"
   - "1929"
@@ -835,7 +835,7 @@
   answer: Radiohead
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Radiohead
   - Nirvana
@@ -845,7 +845,7 @@
   answer: "1963"
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - "1963"
   - "1970"
@@ -856,7 +856,7 @@
   answer: The Commodores
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - The Commodores
   - The Temptations
@@ -866,7 +866,7 @@
   answer: True Survivor
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - True Survivor
   - True Fighter
@@ -877,7 +877,7 @@
   answer: Careless Whisper
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Careless Whisper
   - Wake Me Up Before You Go-Go
@@ -887,7 +887,7 @@
   answer: John Deacon
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - John Deacon
   - John Major
@@ -898,7 +898,7 @@
   answer: Starship
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Starship
   - Kansas
@@ -908,7 +908,7 @@
   answer: "88"
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - "88"
   - "24"
@@ -919,7 +919,7 @@
   answer: GZA
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - GZA
   - Ghostface Killah
@@ -930,7 +930,7 @@
   answer: Church
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Church
   - Mosque
@@ -940,7 +940,7 @@
   answer: The Tornados
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - The Tornados
   - The Ventures
@@ -950,7 +950,7 @@
   answer: Focus
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Focus
   - Pilot
@@ -961,7 +961,7 @@
   answer: Red Lobster
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Red Lobster
   - Outback Steakhouse
@@ -971,7 +971,7 @@
   answer: Canada
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Canada
   - United States
@@ -982,7 +982,7 @@
   answer: CN Tower
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - CN Tower
   - Allan Gardens
@@ -992,7 +992,7 @@
   answer: Daniel Johns
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Daniel Johns
   - Ben Gillies
@@ -1002,7 +1002,7 @@
   answer: Christopher Wallace
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Christopher Wallace
   - Calvin Cordozar Broadus Jr.
@@ -1012,7 +1012,7 @@
   answer: Mookie Blaylock
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Mookie Blaylock
   - Oil Can Boyd
@@ -1023,7 +1023,7 @@
   answer: NGHTMRE
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - NGHTMRE
   - LOUDPVCK
@@ -1034,7 +1034,7 @@
   answer: Levels
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Levels
   - Fade Into Darkness
@@ -1045,7 +1045,7 @@
   answer: Andrew Gold
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - Andrew Gold
   - Elton John
@@ -1056,7 +1056,7 @@
   answer: French horn
   tags:
   - music
-  - medium
+  difficulty: medium
   options:
   - French horn
   - Oboe

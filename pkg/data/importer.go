@@ -18,6 +18,9 @@ type QuizData struct {
 	Answer   string   `yaml:"answer"`
 	ImageSrc *url.URL `yaml:"imageSrc"`
 	Tags     []string `yaml:"tags"`
+	// Difficulty is optional: "easy", "medium" or "hard". Hosts will be able to
+	// filter on it; questions without one are never excluded.
+	Difficulty string `yaml:"difficulty"`
 	// Options are optional multiple-choice choices; one must equal Answer.
 	// Empty means the question is answered as free text.
 	Options []string `yaml:"options"`
@@ -121,6 +124,11 @@ func ParseQuizData(dir string) error {
 func validate(q QuizData) error {
 	if strings.TrimSpace(q.Question) == "" || strings.TrimSpace(q.Answer) == "" {
 		return fmt.Errorf("question and answer must not be empty")
+	}
+	switch q.Difficulty {
+	case "", "easy", "medium", "hard":
+	default:
+		return fmt.Errorf("difficulty %q must be easy, medium or hard", q.Difficulty)
 	}
 	if len(q.Options) == 0 {
 		return nil

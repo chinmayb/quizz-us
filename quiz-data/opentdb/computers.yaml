@@ -5,7 +5,7 @@
   answer: Luna
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Luna
   - Neptune
@@ -15,7 +15,7 @@
   answer: Austria
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Austria
   - Argentina
@@ -25,18 +25,18 @@
   answer: The Onion Router
   tags:
   - computers
-  - medium
+  difficulty: medium
 - question: 'Which coding language was the #1 programming language in terms of usage
     on GitHub in 2015?'
   answer: JavaScript
   tags:
   - computers
-  - medium
+  difficulty: medium
 - question: What is known as "the brain" of the Computer?
   answer: Central Processing Unit
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Central Processing Unit
   - Motherboard
@@ -47,7 +47,7 @@
   answer: "23"
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - "23"
   - "8"
@@ -58,7 +58,7 @@
   answer: Heat Sink
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Heat Sink
   - CPU Vent
@@ -69,7 +69,7 @@
   answer: 44.1 kHz
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - 44.1 kHz
   - 32.0 kHz
@@ -79,7 +79,7 @@
   answer: Content Delivery Network
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Content Delivery Network
   - Content Distribution Network
@@ -89,12 +89,12 @@
   answer: Graphics Processing Unit
   tags:
   - computers
-  - medium
+  difficulty: medium
 - question: Nvidia's headquarters are based in which Silicon Valley city?
   answer: Santa Clara
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Santa Clara
   - Palo Alto
@@ -104,7 +104,7 @@
   answer: '?:'
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - '?:'
   - ??
@@ -114,7 +114,7 @@
   answer: 1 MB
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - 1 MB
   - 1GB
@@ -124,7 +124,7 @@
   answer: "104"
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - "104"
   - "64"
@@ -134,7 +134,7 @@
   answer: Hewlett-Packard
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Hewlett-Packard
   - Howard Packmann
@@ -145,7 +145,7 @@
   answer: Year
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Year
   - Four Years
@@ -155,12 +155,12 @@
   answer: "200"
   tags:
   - computers
-  - medium
+  difficulty: medium
 - question: .rs is the top-level domain for what country?
   answer: Serbia
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Serbia
   - Romania
@@ -170,7 +170,7 @@
   answer: December 20, 1990
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - December 20, 1990
   - December 17, 1996
@@ -180,13 +180,13 @@
   answer: Jelly Bean
   tags:
   - computers
-  - medium
+  difficulty: medium
 - question: What does the DOS in Microsoft's first operating system "MS-DOS" stand
     for?
   answer: Disk Operating System
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Disk Operating System
   - Dumb Operating System
@@ -196,12 +196,12 @@
   answer: "2000"
   tags:
   - computers
-  - medium
+  difficulty: medium
 - question: Which operating system was released first?
   answer: Mac OS
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Mac OS
   - Windows
@@ -211,7 +211,7 @@
   answer: Intel 4004
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Intel 4004
   - Intel 486SX
@@ -221,7 +221,7 @@
   answer: Honeycomb
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Honeycomb
   - Eclair
@@ -231,7 +231,7 @@
   answer: Utah Teapot
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Utah Teapot
   - Pixar Teapot
@@ -241,7 +241,7 @@
   answer: "10"
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - "10"
   - "12"
@@ -252,12 +252,12 @@
   answer: New Mexico
   tags:
   - computers
-  - medium
+  difficulty: medium
 - question: Which programming language was developed by Sun Microsystems in 1995?
   answer: Java
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Java
   - Python
@@ -268,12 +268,12 @@
   answer: Taiwan
   tags:
   - computers
-  - medium
+  difficulty: medium
 - question: In computing terms, typically what does CLI stand for?
   answer: Command Line Interface
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Command Line Interface
   - Common Language Input
@@ -284,7 +284,7 @@
   answer: Overloading
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Overloading
   - Overriding
@@ -294,7 +294,7 @@
   answer: Shamir
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Shamir
   - Secure
@@ -304,7 +304,7 @@
   answer: Video Card
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Video Card
   - Hard Drive
@@ -314,7 +314,7 @@
   answer: Windows XP
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Windows XP
   - Windows 2000
@@ -324,7 +324,7 @@
   answer: Active Directory
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Active Directory
   - Alternative Drive
@@ -334,7 +334,7 @@
   answer: Amazon
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Amazon
   - eBay
@@ -344,7 +344,7 @@
   answer: Motorola 68000
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Motorola 68000
   - Zilog Z80
@@ -354,7 +354,7 @@
   answer: "2016"
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - "2016"
   - "2013"
@@ -364,7 +364,7 @@
   answer: "1024"
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - "1024"
   - "2400"
@@ -374,7 +374,7 @@
   answer: Think
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Think
   - Click
@@ -385,7 +385,7 @@
   answer: Bliss
   tags:
   - computers
-  - medium
+  difficulty: medium
   options:
   - Bliss
   - Azul

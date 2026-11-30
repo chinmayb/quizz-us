@@ -5,7 +5,7 @@
   answer: West Germany
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - West Germany
   - Soviet Union
@@ -15,12 +15,12 @@
   answer: Montreal Canadians
   tags:
   - sports
-  - easy
+  difficulty: easy
 - question: The Los Angeles Dodgers were originally from what U.S. city?
   answer: Brooklyn
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Brooklyn
   - Las Vegas
@@ -30,7 +30,7 @@
   answer: Patriots
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Patriots
   - Chiefs
@@ -40,7 +40,7 @@
   answer: Wayne Gretzky
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Wayne Gretzky
   - Mario Lemieux
@@ -51,7 +51,7 @@
   answer: Don Cherry
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Don Cherry
   - Don McKellar
@@ -61,7 +61,7 @@
   answer: Old Trafford
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Old Trafford
   - Anfield
@@ -71,7 +71,7 @@
   answer: Liverpool
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Liverpool
   - Real Madrid
@@ -81,7 +81,7 @@
   answer: France
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - France
   - Croatia
@@ -91,7 +91,7 @@
   answer: Portugal
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Portugal
   - Netherlands
@@ -101,7 +101,7 @@
   answer: "22"
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - "22"
   - "20"
@@ -112,7 +112,7 @@
   answer: Europe
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Europe
   - South America
@@ -122,7 +122,7 @@
   answer: "1908"
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - "1908"
   - "1945"
@@ -132,7 +132,7 @@
   answer: Turkey
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Turkey
   - Flamingo
@@ -142,7 +142,7 @@
   answer: Russia
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Russia
   - Germany
@@ -153,7 +153,7 @@
   answer: Cue
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Cue
   - Racquet
@@ -164,13 +164,13 @@
   answer: Brazil
   tags:
   - sports
-  - easy
+  difficulty: easy
 - question: Which African American is in part responsible for integrating  Major League
     baseball?
   answer: Jackie Robinson
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Jackie Robinson
   - Curt Flood
@@ -180,7 +180,7 @@
   answer: Seattle Sounders
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Seattle Sounders
   - Colorado Rapids
@@ -191,7 +191,7 @@
   answer: Leicester City
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Leicester City
   - Tottenham Hotspur
@@ -201,7 +201,7 @@
   answer: "2010"
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - "2010"
   - "2008"
@@ -211,7 +211,7 @@
   answer: Badminton
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Badminton
   - Table Tennis
@@ -221,7 +221,7 @@
   answer: Seth Rollins
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Seth Rollins
   - Braun Strowman
@@ -231,7 +231,7 @@
   answer: Lewis Hamilton
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Lewis Hamilton
   - Sebastian Vettel
@@ -242,7 +242,7 @@
   answer: "4"
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - "4"
   - "1"
@@ -253,7 +253,7 @@
   answer: "2009"
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - "2009"
   - "2010"
@@ -263,7 +263,7 @@
   answer: Germany
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Germany
   - Argentina
@@ -273,7 +273,7 @@
   answer: Eagle
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Eagle
   - Birdie
@@ -283,7 +283,7 @@
   answer: Quebec City
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Quebec City
   - Houston
@@ -293,7 +293,7 @@
   answer: Leicester City
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Leicester City
   - Northampton Town
@@ -303,7 +303,7 @@
   answer: Qatar
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Qatar
   - USA
@@ -313,7 +313,7 @@
   answer: Real Madrid C.F.
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Real Madrid C.F.
   - FC Bayern Munich
@@ -323,7 +323,7 @@
   answer: "25"
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - "25"
   - "19"
@@ -333,7 +333,7 @@
   answer: "0"
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - "0"
   - "5"
@@ -344,17 +344,17 @@
   answer: 1-7
   tags:
   - sports
-  - easy
+  difficulty: easy
 - question: Who is often called "the Maestro" in the men's tennis circuit?
   answer: Roger Federer
   tags:
   - sports
-  - easy
+  difficulty: easy
 - question: Which driver has been the Formula 1 world champion for a record 7 times?
   answer: Michael Schumacher
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Michael Schumacher
   - Ayrton Senna
@@ -364,13 +364,13 @@
   answer: Sunderland FC
   tags:
   - sports
-  - easy
+  difficulty: easy
 - question: What was the final score of the Germany vs. Brazil 2014 FIFA World Cup
     match?
   answer: 7 - 1
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - 7 - 1
   - 0 - 1
@@ -380,7 +380,7 @@
   answer: "1872"
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - "1872"
   - "1880"
@@ -390,7 +390,7 @@
   answer: August 21
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - August 21
   - August 23
@@ -401,7 +401,7 @@
   answer: Mike Tyson
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Mike Tyson
   - Roy Jones Jr.
@@ -411,7 +411,7 @@
   answer: Leicester City
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Leicester City
   - Liverpool
@@ -421,7 +421,7 @@
   answer: Tennis
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Tennis
   - Cricket
@@ -431,7 +431,7 @@
   answer: Nico Rosberg
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Nico Rosberg
   - Lewis Hamilton
@@ -441,7 +441,7 @@
   answer: Real Madrid C.F.
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Real Madrid C.F.
   - Atletico Madrid
@@ -451,7 +451,7 @@
   answer: "6"
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - "6"
   - "4"
@@ -461,13 +461,13 @@
   answer: Wayne Rooney
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: Which football manager won more trophies than any other during his tenure
     at English football club Manchester United?
   answer: Sir Alex Ferguson
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Sir Alex Ferguson
   - David Moyes
@@ -478,7 +478,7 @@
   answer: 84.39m
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - 84.39m
   - 100m
@@ -488,7 +488,7 @@
   answer: Black
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Black
   - White
@@ -499,7 +499,7 @@
   answer: Big Daddy
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Big Daddy
   - Giant Haystacks
@@ -509,17 +509,17 @@
   answer: Robert Parish
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: Who won the 2011 Stanley Cup?
   answer: Boston Bruins
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: Which country is hosting the 2022 FIFA World Cup?
   answer: Qatar
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Qatar
   - Uganda
@@ -530,12 +530,12 @@
   answer: Jules Bianchi
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: At which bridge does the annual Oxford and Cambridge boat race start?
   answer: Putney
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Putney
   - Hammersmith
@@ -545,18 +545,18 @@
   answer: Carlos Sainz Jr.
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: Which Formula One driver was nicknamed 'The Professor'?
   answer: Alain Prost
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: How many games did Arsenal FC go unbeaten during the 2003-2004 season
     of the English Premier League
   answer: "38"
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - "38"
   - "51"
@@ -566,22 +566,22 @@
   answer: Portugal
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: Hockey player Wayne Gretzky was born in what Canadian province?
   answer: Ontario
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: What country hosted the 2014 Winter Olympics?
   answer: Russia
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: How many scoring zones are there on a conventional dart board?
   answer: "82"
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - "82"
   - "62"
@@ -591,12 +591,12 @@
   answer: Gheorghe Hagi
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: Which German sportswear company's logo is the 'Formstripe'?
   answer: Puma
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Puma
   - Nike
@@ -606,7 +606,7 @@
   answer: Wayne Rooney
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Wayne Rooney
   - Sir Bobby Charlton
@@ -616,7 +616,7 @@
   answer: Daniel Ricciardo
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Daniel Ricciardo
   - Sebastian Vettel
@@ -627,7 +627,7 @@
   answer: Mercedes-AMG Petronas
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Mercedes-AMG Petronas
   - Scuderia Ferrari
@@ -637,7 +637,7 @@
   answer: Toronto Marlies
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Toronto Marlies
   - Toronto Rock
@@ -647,7 +647,7 @@
   answer: Russia
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Russia
   - South Korea
@@ -657,7 +657,7 @@
   answer: Cleveland Cavaliers
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Cleveland Cavaliers
   - Golden State Warriors
@@ -667,7 +667,7 @@
   answer: Germany
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Germany
   - United Kingdom
@@ -677,13 +677,13 @@
   answer: Chile
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: Who was the first footballer to score 200 goals in the English Premier
     League?
   answer: Alan Shearer
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Alan Shearer
   - Wayne Rooney
@@ -693,7 +693,7 @@
   answer: Saints
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Saints
   - Harlequins
@@ -703,13 +703,13 @@
   answer: Phil Taylor
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: The song "Three Lions" by the Lightning Seeds was made for which major
     football event in 1996?
   answer: European Championships
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - European Championships
   - World Cup
@@ -720,12 +720,12 @@
   answer: "13"
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: What year was hockey legend Wayne Gretzky born?
   answer: "1961"
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - "1961"
   - "1965"
@@ -735,17 +735,17 @@
   answer: Minneapolis
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: Who has played the most tournaments on the Brazilian national soccer team?
   answer: Cafu
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: In what sport does Fanny Chmelar compete for Germany?
   answer: Skiing
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Skiing
   - Swimming
@@ -756,12 +756,12 @@
   answer: Duck
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: What is the oldest team in Major League Baseball?
   answer: Atlanta Braves
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Atlanta Braves
   - Chicago Cubs
@@ -771,7 +771,7 @@
   answer: Madeira
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Madeira
   - Terceira
@@ -781,7 +781,7 @@
   answer: Golden State Warriors
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Golden State Warriors
   - Cleveland Cavaliers
@@ -791,12 +791,12 @@
   answer: Green
   tags:
   - sports
-  - medium
+  difficulty: medium
 - question: Which car manufacturer won the 2017 24 Hours of Le Mans?
   answer: Porsche
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Porsche
   - Toyota
@@ -806,7 +806,7 @@
   answer: Japan
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Japan
   - China
@@ -816,7 +816,7 @@
   answer: Fastball
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Fastball
   - Slowball
@@ -826,7 +826,7 @@
   answer: "1904"
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - "1904"
   - "1909"
@@ -836,7 +836,7 @@
   answer: Lewis Hamilton
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - Lewis Hamilton
   - Nico Rosberg
@@ -846,7 +846,7 @@
   answer: "11"
   tags:
   - sports
-  - easy
+  difficulty: easy
   options:
   - "11"
   - "10"
@@ -857,7 +857,7 @@
   answer: Michael Schumacher
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Michael Schumacher
   - Nicola Larini
@@ -867,7 +867,7 @@
   answer: Penrith Panthers
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Penrith Panthers
   - Melbourne Storm
@@ -877,7 +877,7 @@
   answer: Los Angeles Lakers
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Los Angeles Lakers
   - Boston Celtics
@@ -887,7 +887,7 @@
   answer: "61"
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - "61"
   - "65"
@@ -898,7 +898,7 @@
   answer: India
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - India
   - Australia
@@ -908,7 +908,7 @@
   answer: "99.94"
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - "99.94"
   - "100"
@@ -918,7 +918,7 @@
   answer: Porsche
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Porsche
   - Toyota
@@ -929,7 +929,7 @@
   answer: "1986"
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - "1986"
   - "1990"
@@ -939,7 +939,7 @@
   answer: Chile
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Chile
   - Argentina
@@ -949,7 +949,7 @@
   answer: Ohio State Buckeyes
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Ohio State Buckeyes
   - Alabama Crimson Tide
@@ -959,7 +959,7 @@
   answer: Arizona Cardinals
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Arizona Cardinals
   - Chicago Bears
@@ -969,7 +969,7 @@
   answer: Manchester United
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Manchester United
   - Barcelona
@@ -979,7 +979,7 @@
   answer: Patriots
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Patriots
   - Falcons
@@ -990,7 +990,7 @@
   answer: Jordan
   tags:
   - sports
-  - medium
+  difficulty: medium
   options:
   - Jordan
   - Benetton
