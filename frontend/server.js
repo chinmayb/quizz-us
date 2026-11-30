@@ -164,6 +164,12 @@ app.post('/games', async (req, res) => {
     }
 });
 
+// Invite links like /ABC123 load the SPA, which reads the code from the path.
+// Registered last so real files and API routes win.
+app.get('/:code([A-Za-z0-9]{6,8})', (req, res) => {
+    res.sendFile(path.join(__dirname, 'index-modular.html'));
+});
+
 // Start the server
 server.listen(PORT, () => {
     console.log('🚀 QuizUS Frontend Development Server started!');

@@ -3,6 +3,11 @@ const JoinGameForm = {
         isJoining: {
             type: Boolean,
             default: false
+        },
+        // Game code prefilled from an invite link (e.g. /ABC123)
+        initialCode: {
+            type: String,
+            default: ''
         }
     },
     
@@ -10,7 +15,7 @@ const JoinGameForm = {
     
     data() {
         return {
-            gameCode: '',
+            gameCode: (this.initialCode || '').toUpperCase(),
             playerName: '',
             errors: {
                 gameCode: '',

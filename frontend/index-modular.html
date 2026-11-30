@@ -64,6 +64,7 @@
         <join-game-form
             v-if="showJoinGameForm"
             :is-joining="isJoining"
+            :initial-code="prefillGameCode"
             @join-game="handleJoinGame"
             @cancel-join="hideJoinForm"
         ></join-game-form>
@@ -91,6 +92,9 @@
                     <h3>{{ isHost ? 'Waiting for players to join...' : 'Waiting for host to start the game...' }}</h3>
                     <div class="loading-spinner"></div>
                     <p>Game Code: <strong>{{ gameCode }}</strong></p>
+                    <button v-if="isHost" type="button" class="btn btn-secondary" @click="copyInviteLink">
+                        Copy invite link
+                    </button>
                     <p class="player-name-display">You: <strong>{{ playerName }}</strong></p>
                     
                     <!-- Player list -->
@@ -231,6 +235,8 @@
                     
                     // UI State
                     showJoinGameForm: false,
+                    prefillGameCode: '', // game code taken from an invite link
+                    suppressReconnect: false, // set when the server rejects us (e.g. bad code)
                     showHostGameForm: false,
                     isJoining: false,
                     isHosting: false,
@@ -281,6 +287,7 @@
                 // WebSocket Methods
                 connectWebSocket() {
                     this.connectionStatus = 'Connecting...';
+                    this.suppressReconnect = false;
                     this.showToast('info', 'Connecting to server...', 'ℹ️');
                     
                     try {
@@ -336,6 +343,9 @@
                     this.isConnected = false;
                     this.connectionStatus = 'Disconnected';
                     
+                    if (this.suppressReconnect) {
+                        return; // server rejected us; already told the user
+                    }
                     if (event.code !== 1000) {
                         this.showToast('warning', 'Connection lost. Reconnecting...', '⚠️');
                         this.handleReconnect();
@@ -426,6 +436,12 @@
                 handleGamePlayMessage(gamePlayData) {
                     console.log('Processing GamePlay message:', gamePlayData);
                     
+                    // Server-reported problem (e.g. unknown game code)
+                    if (gamePlayData.error) {
+                        this.handleServerError(gamePlayData.error.message);
+                        return;
+                    }
+                    
                     // Handle different types of GamePlay messages
                     if (gamePlayData.summary) {
                         this.handleGameSummary(gamePlayData.summary);
@@ -433,6 +449,37 @@
                         this.handleGameCommand(gamePlayData.command);
                     } else if (gamePlayData.action) {
                         this.handleGameAction(gamePlayData.action);
+                    }
+                },
+                
+                handleServerError(message) {
+                    // Don't try to reconnect: the server refused us on purpose
+                    this.suppressReconnect = true;
+                    this.disconnectWebSocket();
+                    this.currentView = 'home';
+                    this.gameCode = null;
+                    this.playerName = null;
+                    this.isHost = false;
+                    this.gameState = 'waiting';
+                    this.isJoining = false;
+                    this.isHosting = false;
+                    this.updateUrlToHome();
+                    this.showToast('error', message || 'Could not join the game.', '❌');
+                },
+                
+                async copyInviteLink() {
+                    const url = `${window.location.origin}/${this.gameCode}`;
+                    try {
+                        const isMobile = /Mobi|Android/i.test(navigator.userAgent);
+                        if (isMobile && navigator.share) {
+                            await navigator.share({ title: 'Join my QuizUS game', url });
+                            return;
+                        }
+                        await navigator.clipboard.writeText(url);
+                        this.showToast('success', 'Invite link copied', '🔗');
+                    } catch (e) {
+                        if (e && e.name === 'AbortError') return; // share sheet dismissed
+                        window.prompt('Copy this invite link:', url);
                     }
                 },
                 
@@ -510,12 +557,19 @@
                 
                 // UI Event Handlers
                 showJoinForm() {
+                    this.prefillGameCode = '';
                     this.showJoinGameForm = true;
                 },
                 
                 hideJoinForm() {
+                    const hadInviteCode = !!this.prefillGameCode;
                     this.showJoinGameForm = false;
                     this.isJoining = false;
+                    this.prefillGameCode = '';
+                    // Drop the invite code from the address bar if the player backs out
+                    if (hadInviteCode && this.currentView === 'home') {
+                        this.updateUrlToHome();
+                    }
                 },
                 
                 showHostForm() {
@@ -747,24 +801,27 @@
                 },
                 
                 handleDirectUrlAccess() {
-                    // Check if URL has a game code (e.g., /ABC123)
-                    const path = window.location.pathname;
-                    const pathParts = path.split('/').filter(p => p.length > 0);
+                    // Invite links look like /ABC123 or /?code=ABC123
+                    if (this.currentView !== 'home' || this.gameCode) {
+                        return; // already in a game
+                    }
+                    const params = new URLSearchParams(window.location.search);
+                    const pathParts = window.location.pathname.split('/').filter(p => p.length > 0);
+                    const raw = params.get('code') || (pathParts.length > 0 ? pathParts[0] : '');
+                    if (!raw) {
+                        return;
+                    }
                     
-                    if (pathParts.length > 0) {
-                        const potentialGameCode = pathParts[0].toUpperCase();
-                        
-                        // Basic validation: game codes are typically 4-8 uppercase alphanumeric
-                        if (potentialGameCode.length >= 4 && /^[A-Z0-9]+$/.test(potentialGameCode)) {
-                            console.log('Direct URL access detected for game:', potentialGameCode);
-                            
-                            // Show join form with pre-filled game code
-                            this.showToast('info', `Enter your name to join game ${potentialGameCode}`, '🎮');
-                            // You could auto-populate the game code here if you modify the JoinGameForm
-                        } else {
-                            // Invalid game code format, go to home
-                            this.updateUrlToHome();
-                        }
+                    const potentialGameCode = raw.toUpperCase();
+                    // Game codes are 6 alphanumeric characters (the form accepts up to 8)
+                    if (/^[A-Z0-9]{6,8}$/.test(potentialGameCode)) {
+                        console.log('Direct URL access detected for game:', potentialGameCode);
+                        // Open the Join form with the code prefilled; the player only adds a name
+                        this.prefillGameCode = potentialGameCode;
+                        this.showJoinGameForm = true;
+                    } else {
+                        // Invalid game code format, go to home
+                        this.updateUrlToHome();
                     }
                 }
             },
