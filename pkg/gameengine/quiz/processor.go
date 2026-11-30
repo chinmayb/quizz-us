@@ -40,6 +40,28 @@ type GameSettings struct {
 	MultipleChoice bool
 }
 
+// maxFreeTextAttempts caps wrong guesses per player per question in free-text
+// games, so the per-answer feedback can't be used to brute-force the answer.
+// Multiple-choice games allow a single attempt.
+const maxFreeTextAttempts = 3
+
+// questionDuration returns the per-question answer window, falling back to the
+// default when the settings leave it unset.
+func (g *Game) questionDuration() time.Duration {
+	if g.Settings.QuestionDuration > 0 {
+		return g.Settings.QuestionDuration
+	}
+	return defaultGameSettings().QuestionDuration
+}
+
+// maxAttempts is how many wrong answers a player may submit per question.
+func (g *Game) maxAttempts() int {
+	if g.Settings.MultipleChoice {
+		return 1
+	}
+	return maxFreeTextAttempts
+}
+
 func defaultGameSettings() GameSettings {
 	return GameSettings{
 		QuestionDuration: 30 * time.Second,
@@ -328,8 +350,23 @@ func (g *Game) Play(ctx context.Context, code string) error {
 }
 
 func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) error {
-	ticker := time.NewTicker(time.Second * 30)
-	defer ticker.Stop()
+	dur := g.questionDuration()
+	timer := time.NewTimer(dur)
+	defer timer.Stop()
+	// deadline is when answers to the current question stop being accepted.
+	// It is enforced server-side, independent of any client countdown.
+	deadline := time.Now().Add(dur)
+	// resetWindow restarts the answer window for a freshly broadcast question.
+	resetWindow := func() {
+		if !timer.Stop() {
+			select {
+			case <-timer.C:
+			default:
+			}
+		}
+		timer.Reset(dur)
+		deadline = time.Now().Add(dur)
+	}
 	time.Sleep(1 * time.Second)
 	log.Debug("Begining game")
 
@@ -338,20 +375,21 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 		return err
 	}
 	answeredCorrectly := make(map[string]bool)
-	// usedWrongAttempt marks players who answered wrongly in a multiple-choice
-	// game; they get exactly one attempt per question.
-	usedWrongAttempt := make(map[string]bool)
+	// wrongAttempts counts wrong answers per player for the current question.
+	wrongAttempts := make(map[string]int)
+	resetWindow()
 
 	for {
 		select {
-		case <-ticker.C:
+		case <-timer.C:
 			log.Info("sending the next question")
 			currentQuestion, err = g.revealThenNextQuestion(ctx, code, currentQuestion, quizengine)
 			if err != nil {
 				return err
 			}
 			answeredCorrectly = make(map[string]bool)
-			usedWrongAttempt = make(map[string]bool)
+			wrongAttempts = make(map[string]int)
+			resetWindow()
 
 		case playerobj := <-g.GamePro.AnswerChan:
 			ans := playerobj.AnswerFromPlayer
@@ -361,17 +399,21 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 			if currentQuestion == nil || ans == nil || ans.Id != currentQuestion.Id {
 				continue
 			}
-			if usedWrongAttempt[pid] {
-				continue // multiple choice allows one attempt per question
+			if time.Now().After(deadline) {
+				continue // answer window closed; enforced server-side
+			}
+			if _, err := GetPlayer(code, pid); err != nil {
+				continue // only registered players may answer
+			}
+			if wrongAttempts[pid] >= g.maxAttempts() {
+				continue // out of attempts for this question
 			}
 			correct := quizengine.ValidateAnswer(ctx, ans)
 			// Tell the player right away so the outcome is shown.
 			sendAnswerFeedback(code, pid, ans, correct)
 			if !correct {
 				log.Info("Wrong answer", "player", pid)
-				if g.Settings.MultipleChoice {
-					usedWrongAttempt[pid] = true
-				}
+				wrongAttempts[pid]++
 				continue
 			}
 			if answeredCorrectly[pid] {
@@ -400,7 +442,8 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 				return err
 			}
 			answeredCorrectly = make(map[string]bool)
-			usedWrongAttempt = make(map[string]bool)
+			wrongAttempts = make(map[string]int)
+			resetWindow()
 
 		case <-g.GamePro.IsGameEnded:
 			if err := broadCastResult(ctx, code); err != nil {

@@ -411,13 +411,11 @@ func (p *PlayServer) Play(stream pb.Games_PlayServer) error {
 			// shouldnt send the same
 			log.Info("Player joined", "player", in.GetId(), "name", in.GetName())
 
-			// Games are normally created via the CreateGame RPC. Fall back to
-			// creating one on first JOIN if it does not exist yet (backward compat).
+			// Games are created via the CreateGame RPC. Reject joins to unknown
+			// codes so a typo or stale link doesn't spawn a rogue game.
 			if _, gameExists := quiz.GetGame(code); !gameExists {
-				if _, err := initGame(stream.Context(), in.GetCode(), in.GetId(), nil); err != nil {
-					log.Error("failed to initialize game", "err", err)
-					return err
-				}
+				log.Warn("join for unknown game", "code", code)
+				return status.Errorf(codes.NotFound, "Game %s not found. Check the code and try again.", code)
 			}
 
 			// Bind this stream's player identity for logging/disconnect handling.

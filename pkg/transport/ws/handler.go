@@ -4,6 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
+	"io"
 	log "log/slog"
 	"net/http"
 	"os"
@@ -12,6 +13,8 @@ import (
 	"github.com/gorilla/websocket"
 
 	pb "github.com/chinmayb/quizz-us/gen/go/api"
+	"google.golang.org/grpc/codes"
+	"google.golang.org/grpc/status"
 	"google.golang.org/protobuf/encoding/protojson"
 )
 
@@ -130,6 +133,13 @@ func WSHandler(ctx context.Context, log log.Logger, client pb.GamesClient) *http
 			for {
 				resp, err := stream.Recv()
 				if err != nil {
+					// Tell the client why the stream ended when it's a user-facing
+					// problem (e.g. unknown game code), before closing.
+					if msg, ok := clientFacingStreamError(err); ok {
+						if writeErr := writeWebSocketError(ws, msg); writeErr != nil {
+							log.Error("failed to send stream error to websocket client", "reason", writeErr)
+						}
+					}
 					if writeErr := ws.WriteMessage(websocket.CloseMessage, []byte("gRPC stream closed")); writeErr != nil {
 						log.Error("WebSocket close message error", "reason", writeErr)
 					}
@@ -292,6 +302,24 @@ func actionToString(action pb.GamePlayAction) string {
 		return name
 	}
 	return "UNKNOWN"
+}
+
+// clientFacingStreamError returns the message to show a player when the gRPC
+// stream ends with an error. Only a safe set of status codes is forwarded so
+// internal errors are never leaked to the browser.
+func clientFacingStreamError(err error) (string, bool) {
+	if err == nil || errors.Is(err, io.EOF) {
+		return "", false
+	}
+	st, ok := status.FromError(err)
+	if !ok {
+		return "", false
+	}
+	switch st.Code() {
+	case codes.NotFound, codes.InvalidArgument, codes.PermissionDenied, codes.FailedPrecondition:
+		return st.Message(), true
+	}
+	return "", false
 }
 
 func writeWebSocketError(ws *websocket.Conn, message string) error {
