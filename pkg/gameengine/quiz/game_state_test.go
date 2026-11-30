@@ -2,6 +2,7 @@ package quiz
 
 import (
 	"context"
+	"fmt"
 	"testing"
 	"time"
 
@@ -125,4 +126,27 @@ func resetGameRegistryForStateTests() {
 	GameRegistry.mu.Lock()
 	defer GameRegistry.mu.Unlock()
 	GameRegistry.games = make(map[string]*Game)
+}
+
+func TestAddPlayerIfRoom_CapsPlayers(t *testing.T) {
+	const code = "CAPTEST"
+	AddGame(code, NewGameProcessor(nil, nil))
+	t.Cleanup(func() { RemoveGame(code) })
+
+	for i := 0; i < MaxPlayers; i++ {
+		p := &PlayerObj{Player: &pb.Player{Id: fmt.Sprintf("p%d", i)}}
+		if err := AddPlayerIfRoom(code, p); err != nil {
+			t.Fatalf("player %d should fit: %v", i, err)
+		}
+	}
+	extra := &PlayerObj{Player: &pb.Player{Id: "extra"}}
+	if err := AddPlayerIfRoom(code, extra); err != ErrGameFull {
+		t.Fatalf("got %v, want ErrGameFull", err)
+	}
+	if _, err := GetPlayer(code, "extra"); err == nil {
+		t.Fatal("rejected player must not be registered")
+	}
+	if err := AddPlayerIfRoom("NOPE", extra); err == nil {
+		t.Fatal("unknown game should error")
+	}
 }

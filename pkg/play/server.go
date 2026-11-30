@@ -431,7 +431,10 @@ func (p *PlayServer) Play(stream pb.Games_PlayServer) error {
 				_, playerCancel := context.WithCancel(stream.Context())
 				playObj.SetCancelFunc(playerCancel)
 
-				quiz.AddPlayerToRegistry(code, playObj)
+				if err := quiz.AddPlayerIfRoom(code, playObj); err != nil {
+					log.Warn("join rejected", "code", code, "err", err)
+					return status.Errorf(codes.FailedPrecondition, "This game is full (max %d players).", quiz.MaxPlayers)
+				}
 			}
 
 			session := &playerSession{

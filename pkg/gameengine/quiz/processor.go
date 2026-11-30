@@ -227,6 +227,32 @@ func AddPlayerToRegistry(gameID string, playerObj *PlayerObj) {
 	}
 }
 
+// MaxPlayers caps how many players a single game accepts.
+const MaxPlayers = 25
+
+// ErrGameFull is returned when a game already has MaxPlayers players.
+var ErrGameFull = fmt.Errorf("game is full (max %d players)", MaxPlayers)
+
+// AddPlayerIfRoom registers a new player unless the game is full. The check and
+// the insert share one lock so concurrent joins can't overshoot the cap.
+func AddPlayerIfRoom(gameID string, playerObj *PlayerObj) error {
+	if playerObj == nil {
+		return nil
+	}
+	GameRegistry.mu.Lock()
+	defer GameRegistry.mu.Unlock()
+
+	game, ok := GameRegistry.games[gameID]
+	if !ok {
+		return fmt.Errorf("game not found")
+	}
+	if len(game.players) >= MaxPlayers {
+		return ErrGameFull
+	}
+	game.players[playerObj.Player.Id] = playerObj
+	return nil
+}
+
 func AddGame(gameID string, processor *Game) (exists bool) {
 	GameRegistry.mu.Lock()
 	defer GameRegistry.mu.Unlock()
