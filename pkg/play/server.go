@@ -372,6 +372,13 @@ if p1/p2:
 if host:
 1) p1 actions + begin the game
 */
+// errGameNotFound is returned for in-game requests to a game that no longer
+// exists (e.g. after a server restart). NotFound is forwarded to the client,
+// which then leaves the dead game instead of silently doing nothing.
+func errGameNotFound(code string) error {
+	return status.Errorf(codes.NotFound, "Game %s not found. It may have ended; create a new game or check the code.", code)
+}
+
 func (p *PlayServer) Play(stream pb.Games_PlayServer) error {
 	qForPlayChan := make(chan *data.QuizData)
 	playObj := &quiz.PlayerObj{
@@ -401,7 +408,7 @@ func (p *PlayServer) Play(stream pb.Games_PlayServer) error {
 		if in.GetAction() == pb.GamePlayAction_HEARTBEAT {
 			_, ok := quiz.GetGame(code)
 			if !ok {
-				return fmt.Errorf("game ID not found")
+				return errGameNotFound(code)
 			}
 			continue
 		}
@@ -453,7 +460,7 @@ func (p *PlayServer) Play(stream pb.Games_PlayServer) error {
 		if in.GetAction() == pb.GamePlayAction_BEGIN {
 			p, ok := quiz.GetGame(code)
 			if !ok {
-				return fmt.Errorf("game ID not found")
+				return errGameNotFound(code)
 			}
 			if p.HostID != in.GetId() {
 				return fmt.Errorf("only the host can begin the game")
@@ -483,7 +490,7 @@ func (p *PlayServer) Play(stream pb.Games_PlayServer) error {
 			log.Info("Received answer from player", "answer", p.AnswerFromPlayer)
 			proc, ok := quiz.GetGame(code)
 			if !ok {
-				return fmt.Errorf("game ID not found")
+				return errGameNotFound(code)
 			}
 			proc.GamePro.AnswerChan <- p
 		}

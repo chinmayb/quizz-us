@@ -234,6 +234,7 @@
                     // UI State
                     showJoinGameForm: false,
                     prefillGameCode: '', // game code taken from an invite link
+                    rejoinOnOpen: false,      // re-send JOIN once a reconnect succeeds
                     suppressReconnect: false, // set when the server rejects us (e.g. bad code)
                     showHostGameForm: false,
                     isJoining: false,
@@ -311,6 +312,15 @@
                     this.reconnectAttempts = 0;
                     this.connectionStatus = 'Connected';
                     this.showToast('success', 'Connected to server', '✅');
+
+                    // After a dropped connection, rejoin the running game on the new stream.
+                    if (this.rejoinOnOpen && this.gameCode && this.playerName) {
+                        this.rejoinOnOpen = false;
+                        this.sendGamePlayAction('JOIN', {
+                            playerName: this.playerName,
+                            gameCode: this.gameCode
+                        });
+                    }
                     
                     // Generate a unique player ID if not already set
                     if (!this.playerId) {
@@ -345,6 +355,8 @@
                         return; // server rejected us; already told the user
                     }
                     if (event.code !== 1000) {
+                        // The new socket is a fresh stream: it must JOIN again to be rejoined.
+                        this.rejoinOnOpen = !!(this.gameCode && this.playerName);
                         this.showToast('warning', 'Connection lost. Reconnecting...', '⚠️');
                         this.handleReconnect();
                     } else {
