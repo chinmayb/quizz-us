@@ -140,7 +140,7 @@ func WSHandler(ctx context.Context, log log.Logger, client pb.GamesClient) *http
 							log.Error("failed to send stream error to websocket client", "reason", writeErr)
 						}
 					}
-					if writeErr := ws.WriteMessage(websocket.CloseMessage, []byte("gRPC stream closed")); writeErr != nil {
+					if writeErr := ws.WriteMessage(websocket.CloseMessage, websocket.FormatCloseMessage(websocket.CloseNormalClosure, "gRPC stream closed")); writeErr != nil {
 						log.Error("WebSocket close message error", "reason", writeErr)
 					}
 					return
