@@ -15,6 +15,7 @@ const HostGameForm = {
             // value is the option id; tags are the question tags in quiz-data/
             // it selects (an option can club several tags together)
             categoryOptions: [
+                { value: 'general-knowledge', label: 'General Knowledge', tags: ['general knowledge'] },
                 { value: 'science-tech', label: 'Science & Technology', tags: ['computers', 'technology'] },
                 { value: 'history', label: 'History', tags: ['history'] },
                 { value: 'sports', label: 'Sports', tags: ['sports'] }
