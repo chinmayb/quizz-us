@@ -4,6 +4,7 @@ import (
 	"context"
 	"fmt"
 	log "log/slog"
+	"maps"
 	"sync"
 	"time"
 
@@ -83,7 +84,8 @@ func GetGame(code string) (*Game, bool) {
 	return game, exists
 }
 
-// get all the players for the current game with code
+// GetAllPlayers returns a snapshot of the game's players. It is a copy, so
+// callers can range over it while players join or leave.
 func GetAllPlayers(code string) (PlayersMap, error) {
 	GameRegistry.mu.RLock()
 	defer GameRegistry.mu.RUnlock()
@@ -92,7 +94,7 @@ func GetAllPlayers(code string) (PlayersMap, error) {
 	if !exists {
 		return nil, fmt.Errorf("game not found")
 	}
-	return game.players, nil
+	return maps.Clone(game.players), nil
 }
 
 // ResultChannels returns a lock-protected snapshot of every connected player's

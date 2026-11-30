@@ -3,6 +3,8 @@ package quiz
 import (
 	"context"
 	"errors"
+	"fmt"
+	"sync"
 	"testing"
 	"time"
 
@@ -209,4 +211,31 @@ func TestRejoinPlayer(t *testing.T) {
 			}
 		})
 	}
+}
+
+// Joins during a broadcast must not crash the server with Go's fatal
+// "concurrent map iteration and map write".
+func TestGetAllPlayers_SafeAgainstConcurrentJoins(t *testing.T) {
+	registerGame(t, "RACE")
+	stop := make(chan struct{})
+	var wg sync.WaitGroup
+	wg.Add(1)
+	go func() {
+		defer wg.Done()
+		for i := 0; ; i++ {
+			select {
+			case <-stop:
+				return
+			default:
+				AddPlayerToRegistry("RACE", newPlayer(fmt.Sprintf("p%d", i%50), pb.PlayerStatus_PLAYING))
+			}
+		}
+	}()
+	for i := 0; i < 5000; i++ {
+		players, _ := GetAllPlayers("RACE")
+		for range players {
+		}
+	}
+	close(stop)
+	wg.Wait()
 }
