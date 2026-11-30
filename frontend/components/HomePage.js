@@ -5,10 +5,10 @@ const HomePage = {
         <div class="home-page">
             <div class="shape-mark" aria-hidden="true"><i></i><i></i><i></i></div>
             <h1 class="main-title">Quiz with friends.</h1>
-            <p class="subtitle">Host a room, share the code, and everyone answers together on their own screen.</p>
+            <p class="subtitle">Got a game code? Jump in and answer together with everyone, each on your own screen.</p>
             <div class="action-buttons">
-                <button class="btn btn-host" @click="$emit('host-game')">Host</button>
-                <button class="btn btn-join" @click="$emit('join-game')">Join</button>
+                <button class="btn btn-primary" @click="$emit('join-game')">Join a game</button>
+                <button class="btn-tertiary" @click="$emit('host-game')">or host your own</button>
             </div>
         </div>
     `

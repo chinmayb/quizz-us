@@ -1,17 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400&display=swap');
 
-/* Bauhaus-minimal: putty stone ground, ink text, taupe fills for every highlight.
-   No red or black fills. Dividers are two short dashes, one at each end. */
+/* Bauhaus-minimal: warm cream ground, ink text, sunny-yellow fills (indigo at night).
+   Dividers are two short dashes, one at each end. */
 
 :root {
     --font: 'DM Sans', -apple-system, 'Segoe UI', sans-serif;
     --font-display: 'Plus Jakarta Sans', 'DM Sans', -apple-system, 'Segoe UI', sans-serif;
-    --bg:     #D8D1C9;
-    --panel:  #988E83;
-    --deep:   #82786E;
-    --text:   #141413;
-    --muted:  #5F5850;
-    --rule:   #B9B0A5;
+    --bg:     #FFFBF0;
+    --panel:  #FFD15C;
+    --deep:   #FFB938;
+    --text:   #1B1A17;
+    --muted:  #6A604C;
+    --rule:   #EADFC4;
     --d:  linear-gradient(var(--text), var(--text));
     --dw: 22px 2px;
     color-scheme: light;
@@ -19,15 +19,15 @@
 
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-        --bg: #22201D; --panel: #6B635A; --deep: #7C7369;
-        --text: #EFEAE2; --muted: #A8A196; --rule: #3A3733;
+        --bg: #181A2E; --panel: #4254D6; --deep: #5B6CF0;
+        --text: #F3F1FF; --muted: #A9ADD0; --rule: #2C3050;
         color-scheme: dark;
     }
 }
 
 :root[data-theme="dark"] {
-    --bg: #22201D; --panel: #6B635A; --deep: #7C7369;
-    --text: #EFEAE2; --muted: #A8A196; --rule: #3A3733;
+    --bg: #181A2E; --panel: #4254D6; --deep: #5B6CF0;
+    --text: #F3F1FF; --muted: #A9ADD0; --rule: #2C3050;
     color-scheme: dark;
 }
 
@@ -59,16 +59,20 @@ input, select, button, textarea { font-family: inherit; }
 
 .theme-toggle {
     position: fixed;
+    top: 1rem;
     right: 1rem;
-    bottom: 1rem;
     z-index: 1000;
-    font: 500 0.95rem var(--font);
+    width: 2.5rem;
+    height: 2.5rem;
+    display: grid;
+    place-items: center;
     color: var(--text);
-    background: var(--bg);
+    background: transparent;
     border: 2px solid var(--text);
-    padding: 0.6em 1.1em;
+    border-radius: 50%;
     cursor: pointer;
 }
+.theme-toggle svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .theme-toggle:hover { background: var(--panel); }
 
 /* ─── Buttons ────────────────────────────────────── */
@@ -133,7 +137,7 @@ input, select, button, textarea { font-family: inherit; }
 
 .main-title { font-size: clamp(2.2rem, 8.5vw, 4rem); line-height: 1.1; }
 .subtitle { color: var(--muted); max-width: 30em; margin-top: 1.5rem; }
-.action-buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.25rem; }
+.action-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; margin-top: 2.25rem; }
 
 /* ─── Modals: join + host ────────────────────────── */
 
