@@ -148,13 +148,23 @@
 
                 <!-- Final standings -->
                 <div v-if="gameState === 'finished'" class="game-finished">
+                    <div v-if="confetti.length" class="confetti" aria-hidden="true">
+                        <span v-for="c in confetti" :key="c.id" class="confetti__piece" :style="c.style"></span>
+                    </div>
                     <h3 class="game-finished__title">Game over</h3>
+                    <div v-if="winners.length" class="winner-banner" role="status">
+                        <span class="winner-banner__trophy" aria-hidden="true">🏆</span>
+                        <span class="winner-banner__text">{{ winnerText }}</span>
+                    </div>
+                    <p v-else class="winner-banner__none">No points scored, so no winner this time.</p>
                     <div class="scoreboard">
                         <ol class="scoreboard__list">
                             <li v-for="(p, i) in scoreboard" :key="p.id"
-                                :class="['scoreboard__item', { 'is-you': p.id === playerId }]">
+                                :class="['scoreboard__item', { 'is-you': p.id === playerId, 'is-winner': isWinner(p) }]">
                                 <span class="scoreboard__rank">{{ i + 1 }}</span>
-                                <span class="scoreboard__name">{{ p.name }}<em v-if="p.id === playerId"> (you)</em></span>
+                                <span class="scoreboard__name">
+                                    <span v-if="isWinner(p)" class="scoreboard__crown" aria-label="Winner">👑</span>{{ p.name }}<em v-if="p.id === playerId"> (you)</em>
+                                </span>
                                 <span class="scoreboard__score">{{ p.score || 0 }}</span>
                             </li>
                         </ol>
@@ -220,6 +230,7 @@
                     isHost: false, // Track if current user is the host
                     gameState: 'waiting', // 'waiting', 'playing', 'finished'
                     players: [], // List of all players in the game
+                    confetti: [], // pieces for the winner celebration
                     
                     // Current question data
                     currentQuestion: null,
@@ -261,6 +272,22 @@
                 scoreboard() {
                     return [...this.players].sort((a, b) => (b.score || 0) - (a.score || 0)
                         || String(a.name).localeCompare(String(b.name)));
+                },
+
+                // Everyone sharing the top score (ties allowed); empty if nobody scored.
+                winners() {
+                    const top = Math.max(0, ...this.players.map(p => p.score || 0));
+                    return top > 0 ? this.players.filter(p => (p.score || 0) === top) : [];
+                },
+
+                winnerText() {
+                    const w = this.winners;
+                    if (w.length === 1) {
+                        return w[0].id === this.playerId ? 'You won!' : `${w[0].name} wins!`;
+                    }
+                    const names = w.map(p => p.name);
+                    const youWon = w.some(p => p.id === this.playerId);
+                    return `${youWon ? 'You tied for the win with ' + names.filter(n => n !== this.playerName).join(' & ') : 'Tie between ' + names.join(' & ')}`;
                 },
 
                 wsUrl() {
@@ -508,7 +535,9 @@
                     
                     // Handle game over status
                     if (summary.status === 'GAME_OVER') {
+                        const firstTime = this.gameState !== 'finished';
                         this.gameState = 'finished';
+                        if (firstTime && this.winners.length) this.launchConfetti();
                     }
                 },
                 
@@ -713,10 +742,32 @@
                     this.showToast('info', 'Starting game...', '�');
                 },
                 
+                isWinner(p) {
+                    return this.winners.some(w => w.id === p.id);
+                },
+
+                // A short burst of confetti pieces; pure CSS animation, no assets.
+                launchConfetti() {
+                    const colors = ['#FFD15C', '#FFB938', '#5B6CF0', '#4254D6', '#F3F1FF', '#FF6B8A'];
+                    this.confetti = Array.from({ length: 40 }, (_, i) => ({
+                        id: i,
+                        style: {
+                            left: `${Math.random() * 100}%`,
+                            background: colors[i % colors.length],
+                            animationDelay: `${Math.random() * 0.8}s`,
+                            animationDuration: `${2.4 + Math.random() * 1.6}s`,
+                            '--drift': `${Math.round((Math.random() - 0.5) * 120)}px`,
+                            '--spin': `${Math.round(360 + Math.random() * 540)}deg`
+                        }
+                    }));
+                    setTimeout(() => { this.confetti = []; }, 5500);
+                },
+
                 // Clear everything that belongs to the previous game so a new host or
                 // join in the same tab starts with an empty lobby.
                 resetGameState() {
                     this.players = [];
+                    this.confetti = [];
                     this.gameState = 'waiting';
                     this.currentQuestion = null;
                     this.currentQuestionNumber = 0;

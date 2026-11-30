@@ -356,7 +356,34 @@ select.form-input { cursor: pointer; }
 .scoreboard__score { font-weight: 700; }
 .scoreboard__item:first-child .scoreboard__score { background: var(--panel); padding: 0 0.5em; }
 
-.game-finished { width: 100%; }
+.game-finished { width: 100%; position: relative; }
+
+.winner-banner {
+    display: flex; align-items: center; gap: 0.9rem;
+    margin-bottom: 1.5rem; padding: 1rem 1.25rem;
+    background: var(--panel); color: var(--text);
+    animation: winner-pop 0.5s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+.winner-banner__trophy { font-size: 2.4rem; line-height: 1; }
+.winner-banner__text { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; }
+.winner-banner__none { color: var(--muted); margin-bottom: 1.5rem; }
+.scoreboard__crown { margin-right: 0.4em; }
+.scoreboard__item.is-winner { font-weight: 700; }
+@keyframes winner-pop { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+.confetti { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 50; }
+.confetti__piece {
+    position: absolute; top: -12px; width: 9px; height: 14px; opacity: 0;
+    animation-name: confetti-fall; animation-timing-function: linear; animation-fill-mode: forwards;
+}
+@keyframes confetti-fall {
+    0%   { opacity: 1; transform: translate(0, 0) rotate(0); }
+    100% { opacity: 0.9; transform: translate(var(--drift), 105vh) rotate(var(--spin)); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .confetti { display: none; }
+    .winner-banner { animation: none; }
+}
 .game-finished__title { font-size: 1.35rem; font-weight: 400; letter-spacing: 0.08em; margin-bottom: 1.25rem; }
 
 /* ─── Toast ──────────────────────────────────────── */
