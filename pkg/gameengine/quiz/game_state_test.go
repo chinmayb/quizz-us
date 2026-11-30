@@ -1,7 +1,6 @@
 package quiz
 
 import (
-	"context"
 	"fmt"
 	"testing"
 	"time"
@@ -10,143 +9,88 @@ import (
 )
 
 func TestNewGameProcessor_DefaultState(t *testing.T) {
-	game := NewGameProcessor(make(chan GamePro, 1), make(chan PlayerObj, 1))
-
-	if game.Status != GameStatusNotStarted {
-		t.Fatalf("expected default status NOT_STARTED, got %v", game.Status)
+	g := NewGameProcessor(nil, nil)
+	tests := []struct {
+		name      string
+		got, want any
+	}{
+		{"status", g.Status, GameStatusNotStarted},
+		{"start time unset", g.StartTime.IsZero(), true},
+		{"question duration", g.Settings.QuestionDuration, 30 * time.Second},
+		{"target score", g.Settings.TargetScore, int32(10)},
+		{"categories", len(g.Settings.Categories), 0},
 	}
-	if !game.StartTime.IsZero() {
-		t.Fatalf("expected zero StartTime before game starts, got %v", game.StartTime)
-	}
-	if game.Settings.QuestionDuration != 30*time.Second {
-		t.Fatalf("expected default question duration 30s, got %v", game.Settings.QuestionDuration)
-	}
-	if game.Settings.TargetScore != 10 {
-		t.Fatalf("expected default target score 10, got %d", game.Settings.TargetScore)
-	}
-	if len(game.Settings.Categories) != 0 {
-		t.Fatalf("expected empty default categories, got %d", len(game.Settings.Categories))
-	}
-}
-
-func TestGameStatusTransitions(t *testing.T) {
-	game := NewGameProcessor(make(chan GamePro, 1), make(chan PlayerObj, 1))
-
-	startedAt := time.Now()
-	game.markStarted(startedAt)
-	if game.Status != GameStatusInProgress {
-		t.Fatalf("expected IN_PROGRESS after start, got %v", game.Status)
-	}
-	if !game.StartTime.Equal(startedAt) {
-		t.Fatalf("expected StartTime to be set to %v, got %v", startedAt, game.StartTime)
-	}
-
-	game.markFinished()
-	if game.Status != GameStatusFinished {
-		t.Fatalf("expected FINISHED after markFinished, got %v", game.Status)
+	for _, tc := range tests {
+		if tc.got != tc.want {
+			t.Errorf("%s: got %v, want %v", tc.name, tc.got, tc.want)
+		}
 	}
 }
 
-func TestMarkStarted_WithZeroTimeSetsNow(t *testing.T) {
-	game := NewGameProcessor(make(chan GamePro, 1), make(chan PlayerObj, 1))
-
-	before := time.Now()
-	game.markStarted(time.Time{})
-	after := time.Now()
-
-	if game.Status != GameStatusInProgress {
-		t.Fatalf("expected IN_PROGRESS after markStarted with zero time, got %v", game.Status)
+func TestMarkStarted(t *testing.T) {
+	at := time.Now().Add(-time.Hour)
+	tests := []struct {
+		name     string
+		arg      time.Time
+		wantFrom time.Time // StartTime must be within [wantFrom, wantTo]
+		wantTo   time.Time
+	}{
+		{"uses the given time", at, at, at},
+		{"zero time means now", time.Time{}, time.Now(), time.Now().Add(time.Minute)},
 	}
-	if game.StartTime.IsZero() {
-		t.Fatal("expected StartTime to be set when markStarted receives zero time")
-	}
-	if game.StartTime.Before(before) || game.StartTime.After(after) {
-		t.Fatalf("expected StartTime between %v and %v, got %v", before, after, game.StartTime)
+	for _, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			g := NewGameProcessor(nil, nil)
+			g.markStarted(tc.arg)
+			if g.Status != GameStatusInProgress {
+				t.Fatalf("status = %v, want IN_PROGRESS", g.Status)
+			}
+			if g.StartTime.Before(tc.wantFrom) || g.StartTime.After(tc.wantTo) {
+				t.Fatalf("StartTime %v outside [%v, %v]", g.StartTime, tc.wantFrom, tc.wantTo)
+			}
+		})
 	}
 }
 
 func TestBroadCastResult_MarksFinishedAndBroadcastsSummary(t *testing.T) {
-	resetGameRegistryForStateTests()
-	t.Cleanup(resetGameRegistryForStateTests)
+	p1, p2 := newPlayer("p1", pb.PlayerStatus_PLAYING), newPlayer("p2", pb.PlayerStatus_PLAYING)
+	p1.Player.Score, p2.Player.Score = 3, 5
+	g := registerGame(t, "RESULT", p1, p2)
+	g.Status = GameStatusInProgress
 
-	const code = "STATE-RESULT"
+	broadCastResult("RESULT")
 
-	p1Result := make(chan *pb.GamePlay, 1)
-	p2Result := make(chan *pb.GamePlay, 1)
-
-	game := &Game{
-		Status: GameStatusInProgress,
-		players: PlayersMap{
-			"p1": {
-				Player: &pb.Player{Id: "p1", Name: "Alice", Score: 3},
-				Result: p1Result,
-			},
-			"p2": {
-				Player: &pb.Player{Id: "p2", Name: "Bob", Score: 5},
-				Result: p2Result,
-			},
-		},
+	if g.Status != GameStatusFinished {
+		t.Fatalf("status = %v, want FINISHED", g.Status)
 	}
-
-	GameRegistry.mu.Lock()
-	GameRegistry.games[code] = game
-	GameRegistry.mu.Unlock()
-
-	if err := broadCastResult(context.Background(), code); err != nil {
-		t.Fatalf("broadCastResult returned error: %v", err)
-	}
-
-	if game.Status != GameStatusFinished {
-		t.Fatalf("expected game status FINISHED after broadCastResult, got %v", game.Status)
-	}
-
-	assertSummary := func(ch <-chan *pb.GamePlay) {
+	for _, p := range []*PlayerObj{p1, p2} {
 		select {
-		case msg := <-ch:
-			if msg == nil || msg.GetSummary() == nil {
-				t.Fatal("expected summary message, got nil")
-			}
-			summary := msg.GetSummary()
-			if summary.GetStatus() != pb.GamePlayStatus_GAME_OVER {
-				t.Fatalf("expected GAME_OVER status, got %v", summary.GetStatus())
-			}
-			if len(summary.GetPlayers()) != 2 {
-				t.Fatalf("expected 2 players in summary, got %d", len(summary.GetPlayers()))
+		case msg := <-p.Result:
+			s := msg.GetSummary()
+			if s.GetStatus() != pb.GamePlayStatus_GAME_OVER || len(s.GetPlayers()) != 2 {
+				t.Fatalf("%s got %v, want a GAME_OVER summary of 2 players", p.Player.Id, s)
 			}
 		case <-time.After(time.Second):
-			t.Fatal("timed out waiting for summary broadcast")
+			t.Fatalf("%s got no summary", p.Player.Id)
 		}
 	}
-
-	assertSummary(p1Result)
-	assertSummary(p2Result)
-}
-
-func resetGameRegistryForStateTests() {
-	GameRegistry.mu.Lock()
-	defer GameRegistry.mu.Unlock()
-	GameRegistry.games = make(map[string]*Game)
 }
 
 func TestAddPlayerIfRoom_CapsPlayers(t *testing.T) {
-	const code = "CAPTEST"
-	AddGame(code, NewGameProcessor(nil, nil))
-	t.Cleanup(func() { RemoveGame(code) })
-
+	registerGame(t, "CAP")
 	for i := 0; i < MaxPlayers; i++ {
-		p := &PlayerObj{Player: &pb.Player{Id: fmt.Sprintf("p%d", i)}}
-		if err := AddPlayerIfRoom(code, p); err != nil {
+		if err := AddPlayerIfRoom("CAP", newPlayer(fmt.Sprintf("p%d", i), pb.PlayerStatus_PLAYING)); err != nil {
 			t.Fatalf("player %d should fit: %v", i, err)
 		}
 	}
-	extra := &PlayerObj{Player: &pb.Player{Id: "extra"}}
-	if err := AddPlayerIfRoom(code, extra); err != ErrGameFull {
+	extra := newPlayer("extra", pb.PlayerStatus_PLAYING)
+	if err := AddPlayerIfRoom("CAP", extra); err != ErrGameFull {
 		t.Fatalf("got %v, want ErrGameFull", err)
 	}
-	if _, err := GetPlayer(code, "extra"); err == nil {
-		t.Fatal("rejected player must not be registered")
+	if _, err := GetPlayer("CAP", "extra"); err == nil {
+		t.Fatal("a rejected player must not be registered")
 	}
 	if err := AddPlayerIfRoom("NOPE", extra); err == nil {
-		t.Fatal("unknown game should error")
+		t.Fatal("an unknown game should error")
 	}
 }

@@ -15,8 +15,8 @@ import (
 // & validating answers
 type QuizEnginer interface {
 
-	// Retuns a channel of unique questions to the given request
-	ProduceQuestions(ctx context.Context, req any) (chan *data.QuizData, chan error)
+	// NextQuestion returns a random question from the pool.
+	NextQuestion() (*data.QuizData, error)
 
 	// Validates the answer that is present in answer channel
 	ValidateAnswer(ctx context.Context, ans *data.QuizData) bool
@@ -80,23 +80,17 @@ func candidateQuestionIDs(categories []string) []string {
 	return all
 }
 
-// ProduceQuestions produce unique question
-func (q *quizengine) ProduceQuestions(ctx context.Context, req any) (chan *data.QuizData, chan error) {
-	questn := make(chan *data.QuizData)
-	ids := q.ids
-	if len(ids) == 0 {
-		errs := make(chan error, 1)
-		errs <- fmt.Errorf("no questions available")
-		return questn, errs
+// NextQuestion draws a random question. Options are stripped unless the game
+// is multiple choice; the stored question keeps them.
+func (q *quizengine) NextQuestion() (*data.QuizData, error) {
+	if len(q.ids) == 0 {
+		return nil, fmt.Errorf("no questions available")
 	}
-	go func() {
-		quizD := data.QuizDataRefined[ids[rand.Intn(len(ids))]]
-		if !q.multipleChoice {
-			quizD.Options = nil // a copy; the stored question keeps its options
-		}
-		questn <- &quizD
-	}()
-	return questn, nil
+	quizD := data.QuizDataRefined[q.ids[rand.Intn(len(q.ids))]]
+	if !q.multipleChoice {
+		quizD.Options = nil // a copy
+	}
+	return &quizD, nil
 }
 
 func (q *quizengine) ValidateAnswer(ctx context.Context, qui *data.QuizData) bool {

@@ -2,6 +2,7 @@ package quiz
 
 import (
 	"context"
+	"errors"
 	"testing"
 	"time"
 
@@ -9,509 +10,203 @@ import (
 	"github.com/chinmayb/quizz-us/pkg/data"
 )
 
+// stubQuizEngine serves one fixed question and accepts every answer.
 type stubQuizEngine struct {
 	question *data.QuizData
+	err      error
 }
 
-func (s *stubQuizEngine) ProduceQuestions(context.Context, any) (chan *data.QuizData, chan error) {
-	qChan := make(chan *data.QuizData, 1)
-	qChan <- s.question
-	return qChan, nil
+func (s *stubQuizEngine) NextQuestion() (*data.QuizData, error) { return s.question, s.err }
+
+func (s *stubQuizEngine) ValidateAnswer(context.Context, *data.QuizData) bool { return true }
+
+func resetRegistry() {
+	GameRegistry.mu.Lock()
+	defer GameRegistry.mu.Unlock()
+	GameRegistry.games = make(map[string]*Game)
 }
 
-func (s *stubQuizEngine) ValidateAnswer(context.Context, *data.QuizData) bool {
-	return true
-}
-
-func TestOnlyHostCanBeginGame(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	const code = "HOSTTEST"
-	const hostID = "host-player"
-	const nonHostID = "other-player"
-
-	gameChan := make(chan GamePro, 1)
-	ansChan := make(chan PlayerObj, 1)
-	game := NewGameProcessor(gameChan, ansChan)
-	game.Code = code
-	game.HostID = hostID
-	AddGame(code, game)
-
-	g, ok := GetGame(code)
-	if !ok {
-		t.Fatal("game not found after AddGame")
-	}
-	if g.HostID != hostID {
-		t.Fatalf("expected HostID %q, got %q", hostID, g.HostID)
-	}
-	if g.HostID == nonHostID {
-		t.Fatalf("non-host %q should not be able to begin the game", nonHostID)
+func newPlayer(id string, status pb.PlayerStatus) *PlayerObj {
+	return &PlayerObj{
+		Player:            &pb.Player{Id: id, Name: id, Status: status},
+		QuestionForPlayer: make(chan *data.QuizData, 10),
+		Result:            make(chan *pb.GamePlay, 50),
 	}
 }
 
-func TestBroadCastQuestionFansOutToAllPlayers(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
+// registerGame registers a game holding the given players; the registry is
+// cleared when the test ends.
+func registerGame(t *testing.T, code string, players ...*PlayerObj) *Game {
+	t.Helper()
+	resetRegistry()
+	t.Cleanup(resetRegistry)
+	g := &Game{Code: code, players: PlayersMap{}}
+	for _, p := range players {
+		g.players[p.Player.Id] = p
+	}
+	GameRegistry.mu.Lock()
+	GameRegistry.games[code] = g
+	GameRegistry.mu.Unlock()
+	return g
+}
 
-	code := "TESTCODE"
+func TestBroadCastQuestion(t *testing.T) {
 	question := &data.QuizData{Id: "42", Question: "Life?", Answer: "Yes"}
-
-	// prepare players
-	players := map[string]*PlayerObj{
-		"p1": {Player: &pb.Player{Id: "p1"}, QuestionForPlayer: make(chan *data.QuizData, 1)},
-		"p2": {Player: &pb.Player{Id: "p2"}, QuestionForPlayer: make(chan *data.QuizData, 1)},
-		"p3": {Player: &pb.Player{Id: "p3"}, QuestionForPlayer: make(chan *data.QuizData, 1)},
+	tests := []struct {
+		name    string
+		players []*PlayerObj
+		engine  *stubQuizEngine
+		want    []string // player ids that must receive the question
+		wantErr bool
+	}{
+		{"every connected player gets the same question",
+			[]*PlayerObj{newPlayer("p1", pb.PlayerStatus_PLAYING), newPlayer("p2", pb.PlayerStatus_PLAYING), newPlayer("p3", pb.PlayerStatus_PLAYING)},
+			&stubQuizEngine{question: question}, []string{"p1", "p2", "p3"}, false},
+		{"disconnected players are skipped",
+			[]*PlayerObj{newPlayer("on", pb.PlayerStatus_PLAYING), newPlayer("off", pb.PlayerStatus_DISCONNECTED)},
+			&stubQuizEngine{question: question}, []string{"on"}, false},
+		{"an engine error is returned",
+			[]*PlayerObj{newPlayer("p1", pb.PlayerStatus_PLAYING)},
+			&stubQuizEngine{err: errors.New("no questions available")}, nil, true},
 	}
+	for _, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			registerGame(t, "BQ", tc.players...)
 
-	GameRegistry.mu.Lock()
-	GameRegistry.games[code] = &Game{players: players}
-	GameRegistry.mu.Unlock()
-
-	engine := &stubQuizEngine{question: question}
-
-	if _, err := broadCastQuestion(context.Background(), code, engine); err != nil {
-		t.Fatalf("broadCastQuestion returned error: %v", err)
-	}
-
-	received := make([]*data.QuizData, 0, len(players))
-	for id, pl := range players {
-		select {
-		case q := <-pl.QuestionForPlayer:
-			if q == nil {
-				t.Fatalf("player %s received nil question", id)
+			got, err := broadCastQuestion("BQ", tc.engine)
+			if (err != nil) != tc.wantErr {
+				t.Fatalf("err = %v, wantErr %v", err, tc.wantErr)
 			}
-			if q != question {
-				t.Fatalf("player %s received different question pointer", id)
+			if tc.wantErr {
+				return
 			}
-			received = append(received, q)
-		case <-time.After(time.Second):
-			t.Fatalf("player %s did not receive question", id)
-		}
-	}
+			if got != question || GetLastQuestion("BQ") != question {
+				t.Fatal("the broadcast question must be returned and remembered as the last question")
+			}
 
-	if len(received) != len(players) {
-		t.Fatalf("expected %d questions, got %d", len(players), len(received))
-	}
-
-	for i := 1; i < len(received); i++ {
-		if received[i].Id != received[0].Id {
-			t.Fatalf("player %d received different question id %s vs %s", i, received[i].Id, received[0].Id)
-		}
-	}
-}
-
-func TestResultChannelAllocated(t *testing.T) {
-	result := make(chan *pb.GamePlay)
-	playObj := &PlayerObj{
-		QuestionForPlayer: make(chan *data.QuizData),
-		Result:            result,
-		Player:            &pb.Player{},
-	}
-	if playObj.Result == nil {
-		t.Fatal("expected Result channel to be allocated, got nil")
+			wantSet := map[string]bool{}
+			for _, id := range tc.want {
+				wantSet[id] = true
+			}
+			for _, p := range tc.players {
+				select {
+				case q := <-p.QuestionForPlayer:
+					if !wantSet[p.Player.Id] || q != question {
+						t.Fatalf("player %s got an unexpected question %v", p.Player.Id, q)
+					}
+				case <-time.After(150 * time.Millisecond):
+					if wantSet[p.Player.Id] {
+						t.Fatalf("player %s did not receive the question", p.Player.Id)
+					}
+				}
+			}
+		})
 	}
 }
 
-func TestRemovePlayerFromRegistry_MissingGame(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	RemovePlayerFromRegistry("nonexistent-game", "player-1")
-}
-
-func TestDisconnectPlayer_SetsStatus(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	code := "DC-STATUS"
-	playerID := "player-dc"
-
-	player := &PlayerObj{
-		Player:            &pb.Player{Id: playerID, Status: pb.PlayerStatus_PLAYING},
-		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GamePlay, 1),
+func TestMissingGameOrPlayerIsNoop(t *testing.T) {
+	registerGame(t, "EXISTS")
+	tests := map[string]func(){
+		"remove player from unknown game": func() { RemovePlayerFromRegistry("nope", "p1") },
+		"disconnect in unknown game":      func() { DisconnectPlayer("nope", "p1") },
+		"disconnect unknown player":       func() { DisconnectPlayer("EXISTS", "ghost") },
 	}
-
-	GameRegistry.mu.Lock()
-	GameRegistry.games[code] = &Game{players: PlayersMap{playerID: player}}
-	GameRegistry.mu.Unlock()
-
-	DisconnectPlayer(code, playerID)
-
-	got, err := GetPlayer(code, playerID)
-	if err != nil {
-		t.Fatalf("GetPlayer: %v", err)
+	for name, fn := range tests {
+		t.Run(name, func(t *testing.T) { fn() }) // must not panic
 	}
-	if got.Player.Status != pb.PlayerStatus_DISCONNECTED {
-		t.Fatalf("expected status DISCONNECTED (%d), got %d", pb.PlayerStatus_DISCONNECTED, got.Player.Status)
+	if GetLastQuestion("nope") != nil {
+		t.Fatal("unknown game has no last question")
 	}
 }
 
-func TestDisconnectPlayer_CancelsContext(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	code := "DC-CANCEL"
-	playerID := "player-cancel"
-
+func TestDisconnectPlayer(t *testing.T) {
 	ctx, cancel := context.WithCancel(context.Background())
+	p := newPlayer("p1", pb.PlayerStatus_PLAYING)
+	p.cancelCtx = cancel
+	registerGame(t, "DC", p)
 
-	player := &PlayerObj{
-		Player:            &pb.Player{Id: playerID, Status: pb.PlayerStatus_PLAYING},
-		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GamePlay, 1),
-		cancelCtx:         cancel,
+	DisconnectPlayer("DC", "p1")
+
+	if p.Player.Status != pb.PlayerStatus_DISCONNECTED {
+		t.Fatalf("status = %v, want DISCONNECTED", p.Player.Status)
 	}
-
-	GameRegistry.mu.Lock()
-	GameRegistry.games[code] = &Game{players: PlayersMap{playerID: player}}
-	GameRegistry.mu.Unlock()
-
-	DisconnectPlayer(code, playerID)
-
 	select {
 	case <-ctx.Done():
-		// success — cancel func was called
 	case <-time.After(time.Second):
-		t.Fatal("expected context to be cancelled after DisconnectPlayer")
+		t.Fatal("the player's context was not cancelled")
 	}
 }
 
-func TestBroadcastSkipsDisconnected(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	code := "DC-SKIP"
-	question := &data.QuizData{Id: "99", Question: "Skip?", Answer: "Yes"}
-
-	playing := &PlayerObj{
-		Player:            &pb.Player{Id: "p-playing", Status: pb.PlayerStatus_PLAYING},
-		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GamePlay, 1),
+func TestIncrementPlayerScore(t *testing.T) {
+	tests := []struct {
+		name, code, player string
+		wantScore          int32
+		wantOK             bool
+	}{
+		{"adds a point", "INC", "p1", 3, true},
+		{"unknown game", "NOPE", "p1", 0, false},
+		{"unknown player", "INC", "ghost", 0, false},
 	}
-	disconnected := &PlayerObj{
-		Player:            &pb.Player{Id: "p-disconnected", Status: pb.PlayerStatus_DISCONNECTED},
-		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GamePlay, 1),
-	}
+	for _, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			p := newPlayer("p1", pb.PlayerStatus_PLAYING)
+			p.Player.Score = 2
+			registerGame(t, "INC", p)
 
-	GameRegistry.mu.Lock()
-	GameRegistry.games[code] = &Game{
-		players: PlayersMap{
-			"p-playing":      playing,
-			"p-disconnected": disconnected,
-		},
-	}
-	GameRegistry.mu.Unlock()
-
-	engine := &stubQuizEngine{question: question}
-	if _, err := broadCastQuestion(context.Background(), code, engine); err != nil {
-		t.Fatalf("broadCastQuestion: %v", err)
-	}
-
-	// PLAYING player should receive
-	select {
-	case q := <-playing.QuestionForPlayer:
-		if q.Id != question.Id {
-			t.Fatalf("playing player got wrong question: %s", q.Id)
-		}
-	case <-time.After(time.Second):
-		t.Fatal("playing player did not receive question")
-	}
-
-	// DISCONNECTED player should NOT receive
-	select {
-	case <-disconnected.QuestionForPlayer:
-		t.Fatal("disconnected player should NOT receive a question")
-	case <-time.After(200 * time.Millisecond):
-		// success — no message sent
+			score, ok := incrementPlayerScore(tc.code, tc.player)
+			if score != tc.wantScore || ok != tc.wantOK {
+				t.Fatalf("got (%d, %v), want (%d, %v)", score, ok, tc.wantScore, tc.wantOK)
+			}
+		})
 	}
 }
 
-func TestDisconnectPlayer_MissingGame(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	// Should not panic
-	DisconnectPlayer("nonexistent-game", "player-1")
-}
-
-func TestScoreTrackedInRegistry(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	code := "SCORE01"
-	playerID := "player-score"
-
-	player := &PlayerObj{
-		Player:            &pb.Player{Id: playerID, Score: 0},
-		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GamePlay, 1),
-	}
-
-	GameRegistry.mu.Lock()
-	GameRegistry.games[code] = &Game{
-		players: PlayersMap{playerID: player},
-	}
-	GameRegistry.mu.Unlock()
-
-	updatePlayerScore(code, playerID, 3)
-
-	got, err := GetPlayer(code, playerID)
-	if err != nil {
-		t.Fatalf("GetPlayer: %v", err)
-	}
-	if got.Player.Score != 3 {
-		t.Fatalf("expected score 3, got %d", got.Player.Score)
-	}
-}
-
-func TestLastQuestionTracking(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	code := "LASTQ01"
-	question := &data.QuizData{Id: "99", Question: "Test?", Answer: "Yes"}
-
-	player := &PlayerObj{
-		Player:            &pb.Player{Id: "p1"},
-		QuestionForPlayer: make(chan *data.QuizData, 1),
-	}
-
-	GameRegistry.mu.Lock()
-	GameRegistry.games[code] = &Game{
-		players: PlayersMap{"p1": player},
-	}
-	GameRegistry.mu.Unlock()
-
-	engine := &stubQuizEngine{question: question}
-	if _, err := broadCastQuestion(context.Background(), code, engine); err != nil {
-		t.Fatalf("broadCastQuestion returned error: %v", err)
-	}
-
-	select {
-	case <-player.QuestionForPlayer:
-	case <-time.After(time.Second):
-		t.Fatal("player did not receive question")
-	}
-
-	got := GetLastQuestion(code)
-	if got == nil {
-		t.Fatal("expected GetLastQuestion to return non-nil, got nil")
-	}
-	if got != question {
-		t.Fatalf("expected GetLastQuestion to return the same pointer, got different")
-	}
-}
-
-func TestGetLastQuestion_NoGame(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	got := GetLastQuestion("nonexistent-game-xyz")
-	if got != nil {
-		t.Fatalf("expected nil for nonexistent game, got %v", got)
-	}
-}
-
-func TestRejoinPlayer_DisconnectedPlayer(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	code := "REJOIN-DC"
-	playerID := "player-dc"
+func TestRejoinPlayer(t *testing.T) {
 	lastQ := &data.QuizData{Id: "q1", Question: "What?", Answer: "That"}
-
-	oldQ := make(chan *data.QuizData, 1)
-	oldResult := make(chan *pb.GamePlay, 1)
-
-	player := &PlayerObj{
-		Player:            &pb.Player{Id: playerID, Score: 5, Status: pb.PlayerStatus_DISCONNECTED},
-		QuestionForPlayer: oldQ,
-		Result:            oldResult,
+	tests := []struct {
+		name          string
+		code, player  string
+		status        pb.PlayerStatus
+		score         int32
+		wantOK        bool
+		wantLastQ     *data.QuizData
+		wantScoreKept bool
+	}{
+		{"a disconnected player resumes with score and last question", "RJ", "p1", pb.PlayerStatus_DISCONNECTED, 5, true, lastQ, true},
+		{"a playing player replaces their old stream", "RJ", "p1", pb.PlayerStatus_PLAYING, 0, true, lastQ, true},
+		{"unknown game", "NOPE", "p1", pb.PlayerStatus_PLAYING, 0, false, nil, false},
+		{"unknown player", "RJ", "ghost", pb.PlayerStatus_PLAYING, 0, false, nil, false},
 	}
+	for _, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			oldCtx, oldCancel := context.WithCancel(context.Background())
+			p := newPlayer("p1", tc.status)
+			p.Player.Score = tc.score
+			p.cancelCtx = oldCancel
+			g := registerGame(t, "RJ", p)
+			g.lastQuestion = lastQ
 
-	game := &Game{players: PlayersMap{playerID: player}}
-	game.lastQMu.Lock()
-	game.lastQuestion = lastQ
-	game.lastQMu.Unlock()
+			newQ, newResult := make(chan *data.QuizData, 1), make(chan *pb.GamePlay, 1)
+			_, newCancel := context.WithCancel(context.Background())
+			gotQ, ok := RejoinPlayer(tc.code, tc.player, newQ, newResult, newCancel)
 
-	GameRegistry.mu.Lock()
-	GameRegistry.games[code] = game
-	GameRegistry.mu.Unlock()
-
-	newQ := make(chan *data.QuizData, 1)
-	newResult := make(chan *pb.GamePlay, 1)
-	_, newCancel := context.WithCancel(context.Background())
-
-	gotQ, ok := RejoinPlayer(code, playerID, newQ, newResult, newCancel)
-	if !ok {
-		t.Fatal("expected RejoinPlayer to return true")
-	}
-
-	if player.Player.Status != pb.PlayerStatus_PLAYING {
-		t.Fatalf("expected PLAYING, got %d", player.Player.Status)
-	}
-	if player.Player.Score != 5 {
-		t.Fatalf("expected score 5, got %d", player.Player.Score)
-	}
-	if player.QuestionForPlayer != newQ {
-		t.Fatal("QuestionForPlayer channel was not replaced")
-	}
-	if player.Result != newResult {
-		t.Fatal("Result channel was not replaced")
-	}
-	if gotQ == nil {
-		t.Fatal("expected lastQ to be returned, got nil")
-	}
-	if gotQ.Id != lastQ.Id {
-		t.Fatalf("expected lastQ Id %s, got %s", lastQ.Id, gotQ.Id)
-	}
-}
-
-func TestRejoinPlayer_PlayingPlayer_KicksOld(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	code := "REJOIN-KICK"
-	playerID := "player-kick"
-
-	oldCtx, oldCancel := context.WithCancel(context.Background())
-
-	player := &PlayerObj{
-		Player:            &pb.Player{Id: playerID, Status: pb.PlayerStatus_PLAYING},
-		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GamePlay, 1),
-		cancelCtx:         oldCancel,
-	}
-
-	GameRegistry.mu.Lock()
-	GameRegistry.games[code] = &Game{players: PlayersMap{playerID: player}}
-	GameRegistry.mu.Unlock()
-
-	newQ := make(chan *data.QuizData, 1)
-	newResult := make(chan *pb.GamePlay, 1)
-	_, newCancel := context.WithCancel(context.Background())
-
-	_, ok := RejoinPlayer(code, playerID, newQ, newResult, newCancel)
-	if !ok {
-		t.Fatal("expected RejoinPlayer to return true")
-	}
-
-	// Old cancel should have been called
-	select {
-	case <-oldCtx.Done():
-	case <-time.After(time.Second):
-		t.Fatal("expected old context to be cancelled")
-	}
-
-	if player.QuestionForPlayer != newQ {
-		t.Fatal("QuestionForPlayer channel was not replaced")
-	}
-	if player.Result != newResult {
-		t.Fatal("Result channel was not replaced")
-	}
-}
-
-func TestRejoinPlayer_NotFound(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	newQ := make(chan *data.QuizData, 1)
-	newResult := make(chan *pb.GamePlay, 1)
-	_, newCancel := context.WithCancel(context.Background())
-
-	gotQ, ok := RejoinPlayer("none", "p1", newQ, newResult, newCancel)
-	if ok {
-		t.Fatal("expected RejoinPlayer to return false for missing game")
-	}
-	if gotQ != nil {
-		t.Fatal("expected nil lastQ for missing game")
-	}
-
-	GameRegistry.mu.Lock()
-	GameRegistry.games["exists"] = &Game{players: PlayersMap{}}
-	GameRegistry.mu.Unlock()
-
-	gotQ, ok = RejoinPlayer("exists", "nonexistent-player", newQ, newResult, newCancel)
-	if ok {
-		t.Fatal("expected RejoinPlayer to return false for missing player")
-	}
-	if gotQ != nil {
-		t.Fatal("expected nil lastQ for missing player")
-	}
-}
-
-func TestRejoinPlayer_ScorePreserved(t *testing.T) {
-	t.Cleanup(func() {
-		GameRegistry.mu.Lock()
-		GameRegistry.games = make(map[string]*Game)
-		GameRegistry.mu.Unlock()
-	})
-
-	code := "REJOIN-SCORE"
-	playerID := "player-score"
-
-	player := &PlayerObj{
-		Player:            &pb.Player{Id: playerID, Score: 7, Status: pb.PlayerStatus_DISCONNECTED},
-		QuestionForPlayer: make(chan *data.QuizData, 1),
-		Result:            make(chan *pb.GamePlay, 1),
-	}
-
-	GameRegistry.mu.Lock()
-	GameRegistry.games[code] = &Game{players: PlayersMap{playerID: player}}
-	GameRegistry.mu.Unlock()
-
-	newQ := make(chan *data.QuizData, 1)
-	newResult := make(chan *pb.GamePlay, 1)
-	_, newCancel := context.WithCancel(context.Background())
-
-	_, ok := RejoinPlayer(code, playerID, newQ, newResult, newCancel)
-	if !ok {
-		t.Fatal("expected RejoinPlayer to return true")
-	}
-
-	if player.Player.Score != 7 {
-		t.Fatalf("expected score 7, got %d", player.Player.Score)
+			if ok != tc.wantOK || gotQ != tc.wantLastQ {
+				t.Fatalf("got (%v, %v), want (%v, %v)", gotQ, ok, tc.wantLastQ, tc.wantOK)
+			}
+			if !tc.wantOK {
+				return
+			}
+			if p.Player.Status != pb.PlayerStatus_PLAYING || p.Player.Score != tc.score {
+				t.Fatalf("status %v score %d, want PLAYING and score %d kept", p.Player.Status, p.Player.Score, tc.score)
+			}
+			if p.QuestionForPlayer != newQ || p.Result != newResult {
+				t.Fatal("channels were not replaced")
+			}
+			select {
+			case <-oldCtx.Done():
+			case <-time.After(time.Second):
+				t.Fatal("the old stream's context was not cancelled")
+			}
+		})
 	}
 }

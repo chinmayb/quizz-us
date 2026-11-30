@@ -16,10 +16,6 @@ var GameRegistry = GameRegistryObj{
 	games: make(map[string]*Game),
 }
 
-type GameProcessor interface {
-	Process(context.Context) error
-}
-
 type GamePro struct {
 	Code string
 }
@@ -180,19 +176,6 @@ func DisconnectPlayer(gameID string, playerID string) {
 
 	if cancelFn != nil {
 		cancelFn()
-	}
-}
-
-func updatePlayerScore(gameID string, playerID string, score int32) {
-	GameRegistry.mu.Lock()
-	defer GameRegistry.mu.Unlock()
-
-	game, ok := GameRegistry.games[gameID]
-	if !ok {
-		return
-	}
-	if p, ok := game.players[playerID]; ok {
-		p.Player.Score = score
 	}
 }
 
@@ -360,7 +343,6 @@ func (g *Game) markFinished() {
 type gameProcessor struct {
 	AnswerChan          chan PlayerObj
 	areAllAnsweredRight chan bool
-	IsGameEnded         chan bool
 	BeginGame           chan GamePro
 }
 
@@ -371,10 +353,8 @@ func (g *Game) Process(ctx context.Context) error {
 		// TODO crashes needs to be handled from a reconciler if a game is running & stuck for a while
 		case gameObj := <-g.GamePro.BeginGame:
 			// check code and verify
-			if p, ok := GetGame(gameObj.Code); !ok {
+			if _, ok := GetGame(gameObj.Code); !ok {
 				return fmt.Errorf("no playing registry found")
-			} else {
-				log.Info("Processor", "object", p)
 			}
 			g.markStarted(time.Now())
 			if err := g.Play(ctx, gameObj.Code); err != nil {
@@ -441,7 +421,7 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 	time.Sleep(1 * time.Second)
 	log.Debug("Begining game")
 
-	currentQuestion, err := broadCastQuestion(ctx, code, quizengine)
+	currentQuestion, err := broadCastQuestion(code, quizengine)
 	if err != nil {
 		return err
 	}
@@ -495,7 +475,8 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 				// The first player to reach the target wins; the GAME_OVER
 				// summary carries the final scores, so skip the scoreboard update.
 				log.Info("Target score reached, ending game", "player", pid, "score", score)
-				return broadCastResult(ctx, code)
+				broadCastResult(code)
+				return nil
 			}
 			broadCastScores(code)
 			advanceIfEveryoneDone()
@@ -508,11 +489,6 @@ func (g *Game) play(ctx context.Context, code string, quizengine QuizEnginer) er
 			answeredCorrectly = make(map[string]bool)
 			wrongAttempts = make(map[string]int)
 			resetWindow()
-
-		case <-g.GamePro.IsGameEnded:
-			if err := broadCastResult(ctx, code); err != nil {
-				return err
-			}
 
 		case <-ctx.Done():
 			log.Info("context done")
@@ -528,31 +504,27 @@ var revealPause = 4 * time.Second
 // revealThenNextQuestion shows the answer to the current question, waits
 // revealPause so players can read it, then broadcasts the next question.
 func (g *Game) revealThenNextQuestion(ctx context.Context, code string, current *data.QuizData, q QuizEnginer) (*data.QuizData, error) {
-	broadCastAnswerReveal(ctx, code, current)
+	broadCastAnswerReveal(code, current)
 	select {
 	case <-time.After(revealPause):
 	case <-ctx.Done():
 		return current, nil
 	}
-	return broadCastQuestion(ctx, code, q)
+	return broadCastQuestion(code, q)
 }
 
-func broadCastQuestion(ctx context.Context, code string, q QuizEnginer) (*data.QuizData, error) {
-	players, _ := GetAllPlayers(code)
-	quizdata, errs := q.ProduceQuestions(ctx, nil)
-	var question *data.QuizData
-	select {
-	case question = <-quizdata:
-	case err := <-errs:
-		return nil, fmt.Errorf("error in play %v", err)
+func broadCastQuestion(code string, q QuizEnginer) (*data.QuizData, error) {
+	question, err := q.NextQuestion()
+	if err != nil {
+		return nil, fmt.Errorf("error in play: %w", err)
 	}
 	if game, ok := GetGame(code); ok {
 		game.lastQMu.Lock()
 		game.lastQuestion = question
 		game.lastQMu.Unlock()
 	}
-	for _, player := range players {
-		p := player
+	players, _ := GetAllPlayers(code)
+	for _, p := range players {
 		if p.Player.Status == pb.PlayerStatus_DISCONNECTED {
 			continue
 		}
@@ -599,41 +571,18 @@ func RejoinPlayer(gameID string, playerID string, newQ chan *data.QuizData, newR
 	return lastQ, true
 }
 
-func broadCastAnswerReveal(_ context.Context, code string, question *data.QuizData) {
-	players, _ := GetAllPlayers(code)
-	reveal := &pb.GamePlay{
+func broadCastAnswerReveal(code string, question *data.QuizData) {
+	broadcast(code, &pb.GamePlay{
 		Cmd: &pb.GamePlay_Command{Command: &pb.GamePlayCommand{
 			Id:            question.Id,
 			CorrectAnswer: question.Answer,
 		}},
-	}
-	for _, player := range players {
-		p := player
-		if p.Player.Status == pb.PlayerStatus_DISCONNECTED {
-			continue
-		}
-		go func(pl *PlayerObj) {
-			pl.Result <- reveal
-		}(p)
-	}
+	})
 }
 
-// sendAnswerFeedback tells one player whether their answer was right.
-func sendAnswerFeedback(code, playerID string, ans *data.QuizData, correct bool) {
-	player, err := GetPlayer(code, playerID)
-	if err != nil || player == nil || player.Result == nil {
-		return
-	}
-	ch := player.Result
-	msg := &pb.GamePlay{
-		Id:   playerID,
-		Code: code,
-		Cmd: &pb.GamePlay_Command{Command: &pb.GamePlayCommand{
-			Id:           ans.Id,
-			PlayerAnswer: ans.Answer,
-			Correct:      correct,
-		}},
-	}
+// sendAsync delivers msg without blocking the game; a stuck player's message
+// is dropped after 2s instead of leaking the goroutine.
+func sendAsync(ch chan *pb.GamePlay, msg *pb.GamePlay) {
 	go func() {
 		select {
 		case ch <- msg:
@@ -642,61 +591,49 @@ func sendAnswerFeedback(code, playerID string, ans *data.QuizData, correct bool)
 	}()
 }
 
-// broadCastScores sends every player the current scoreboard.
+// broadcast sends msg to every connected player.
+func broadcast(code string, msg *pb.GamePlay) {
+	players, _ := GetAllPlayers(code)
+	for _, p := range players {
+		if p.Player.Status != pb.PlayerStatus_DISCONNECTED {
+			sendAsync(p.Result, msg)
+		}
+	}
+}
+
+func sendAnswerFeedback(code, playerID string, ans *data.QuizData, correct bool) {
+	player, err := GetPlayer(code, playerID)
+	if err != nil || player.Result == nil {
+		return
+	}
+	sendAsync(player.Result, &pb.GamePlay{
+		Id:   playerID,
+		Code: code,
+		Cmd: &pb.GamePlay_Command{Command: &pb.GamePlayCommand{
+			Id:           ans.Id,
+			PlayerAnswer: ans.Answer,
+			Correct:      correct,
+		}},
+	})
+}
+
 func broadCastScores(code string) {
+	broadcast(code, summaryMessage(code, pb.GamePlayStatus_ON_GOING))
+}
+
+// summaryMessage is the scoreboard for a game with the given status.
+func summaryMessage(code string, status pb.GamePlayStatus) *pb.GamePlay {
 	players, _ := GetAllPlayers(code)
 	list := make([]*pb.Player, 0, len(players))
 	for _, p := range players {
 		list = append(list, &pb.Player{Id: p.Player.Id, Name: p.Player.Name, Score: p.Player.Score})
 	}
-	msg := &pb.GamePlay{
-		Cmd: &pb.GamePlay_Summary{Summary: &pb.GameSummary{
-			Players: list,
-			Status:  pb.GamePlayStatus_ON_GOING,
-		}},
-	}
-	for _, player := range players {
-		if player.Player.Status == pb.PlayerStatus_DISCONNECTED {
-			continue
-		}
-		ch := player.Result
-		go func() {
-			select {
-			case ch <- msg:
-			case <-time.After(2 * time.Second):
-			}
-		}()
-	}
+	return &pb.GamePlay{Cmd: &pb.GamePlay_Summary{Summary: &pb.GameSummary{Players: list, Status: status}}}
 }
 
-func broadCastResult(_ context.Context, code string) error {
-	players, _ := GetAllPlayers(code)
-
+func broadCastResult(code string) {
 	if game, ok := GetGame(code); ok {
 		game.markFinished()
 	}
-
-	playerList := make([]*pb.Player, 0, len(players))
-	for _, p := range players {
-		playerList = append(playerList, &pb.Player{
-			Id:    p.Player.Id,
-			Name:  p.Player.Name,
-			Score: p.Player.Score,
-		})
-	}
-
-	result := &pb.GamePlay{
-		Cmd: &pb.GamePlay_Summary{Summary: &pb.GameSummary{
-			Players: playerList,
-			Status:  pb.GamePlayStatus_GAME_OVER,
-		}},
-	}
-
-	for _, player := range players {
-		p := player
-		go func(pl *PlayerObj) {
-			pl.Result <- result
-		}(p)
-	}
-	return nil
+	broadcast(code, summaryMessage(code, pb.GamePlayStatus_GAME_OVER))
 }
