@@ -152,8 +152,13 @@ func (s *playerSession) runOutboundLoop(playerID string) {
 				}
 			}
 			if activeCount == 0 {
-				s.log.Info("no active players left, removing the game")
-				quiz.RemoveGame(s.code)
+				if len(players) == 0 { // everyone left on purpose
+					s.log.Info("no players left, removing the game")
+					quiz.RemoveGame(s.code)
+				} else { // dropped connections: allow a rejoin
+					s.log.Info("no active players, removing the game unless someone rejoins", "grace", quiz.AbandonedGameGrace)
+					quiz.RemoveGameIfAbandoned(s.code)
+				}
 				return
 			}
 

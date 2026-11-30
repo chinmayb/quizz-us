@@ -147,6 +147,37 @@ func RemoveGame(gameID string) {
 	delete(GameRegistry.games, gameID)
 }
 
+// AbandonedGameGrace is how long a game whose players have all dropped is
+// kept, so a refresh or network blip can rejoin it.
+var AbandonedGameGrace = 45 * time.Second
+
+// RemoveGameIfAbandoned removes the game after AbandonedGameGrace unless a
+// player has reconnected by then.
+func RemoveGameIfAbandoned(gameID string) {
+	GameRegistry.mu.RLock()
+	game := GameRegistry.games[gameID]
+	GameRegistry.mu.RUnlock()
+	if game == nil {
+		return
+	}
+	time.AfterFunc(AbandonedGameGrace, func() {
+		GameRegistry.mu.Lock()
+		defer GameRegistry.mu.Unlock()
+		if GameRegistry.games[gameID] != game { // already gone, or the code was reused
+			return
+		}
+		for _, p := range game.players {
+			if p.Player.Status != pb.PlayerStatus_DISCONNECTED {
+				return
+			}
+		}
+		if game.cancelFn != nil {
+			game.cancelFn()
+		}
+		delete(GameRegistry.games, gameID)
+	})
+}
+
 func RemovePlayerFromRegistry(gameID string, playerID string) {
 	GameRegistry.mu.Lock()
 	defer GameRegistry.mu.Unlock()

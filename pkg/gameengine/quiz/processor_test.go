@@ -239,3 +239,34 @@ func TestGetAllPlayers_SafeAgainstConcurrentJoins(t *testing.T) {
 	close(stop)
 	wg.Wait()
 }
+
+func TestRemoveGameIfAbandoned(t *testing.T) {
+	old := AbandonedGameGrace
+	AbandonedGameGrace = 60 * time.Millisecond
+	t.Cleanup(func() { AbandonedGameGrace = old })
+
+	tests := []struct {
+		name     string
+		act      func(p *PlayerObj) // what happens during the grace period
+		wantGone bool
+	}{
+		{"nobody returns", func(*PlayerObj) {}, true},
+		{"the player rejoins in time", func(p *PlayerObj) {
+			RejoinPlayer("AB", "p1", p.QuestionForPlayer, p.Result, func() {})
+		}, false},
+	}
+	for _, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			p := newPlayer("p1", pb.PlayerStatus_DISCONNECTED)
+			registerGame(t, "AB", p)
+
+			RemoveGameIfAbandoned("AB")
+			tc.act(p)
+			time.Sleep(200 * time.Millisecond)
+
+			if _, ok := GetGame("AB"); ok == tc.wantGone {
+				t.Fatalf("game present = %v, want %v", ok, !tc.wantGone)
+			}
+		})
+	}
+}

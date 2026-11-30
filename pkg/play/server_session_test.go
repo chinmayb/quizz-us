@@ -2,6 +2,7 @@ package play
 
 import (
 	"context"
+	"fmt"
 	"io"
 	"log/slog"
 	"sync"
@@ -175,35 +176,55 @@ func TestPlayerSession_SendsQuestionThenStops(t *testing.T) {
 	}
 }
 
-func TestPlayerSession_DisconnectRemovesEmptyGame(t *testing.T) {
-	const code = "SESS-DC"
-	player := registerGameWithPlayer(t, code, "p1", pb.PlayerStatus_PLAYING)
+func TestPlayerSession_LastPlayerLeaving(t *testing.T) {
+	old := quiz.AbandonedGameGrace
+	quiz.AbandonedGameGrace = 100 * time.Millisecond
+	t.Cleanup(func() { quiz.AbandonedGameGrace = old })
 
-	ctx, cancel := context.WithCancel(context.Background())
-	stream := newFakePlayStream(ctx)
-	session := &playerSession{
-		log:    slog.Default(),
-		stream: stream,
-		player: player,
-		code:   code,
-		ticker: time.NewTicker(time.Hour),
+	tests := []struct {
+		name          string
+		leaveFirst    bool // the player explicitly leaves (END) before the stream closes
+		goneImmediate bool
+	}{
+		{"a dropped connection keeps the game for the grace period", false, false},
+		{"leaving on purpose removes the game right away", true, true},
 	}
+	for i, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			code := fmt.Sprintf("SESS-DC-%d", i)
+			player := registerGameWithPlayer(t, code, "p1", pb.PlayerStatus_PLAYING)
+			if tc.leaveFirst {
+				quiz.RemovePlayerFromRegistry(code, "p1")
+			}
 
-	done := make(chan struct{})
-	go func() {
-		session.runOutboundLoop("p1")
-		close(done)
-	}()
+			ctx, cancel := context.WithCancel(context.Background())
+			session := &playerSession{
+				log:    slog.Default(),
+				stream: newFakePlayStream(ctx),
+				player: player,
+				code:   code,
+				ticker: time.NewTicker(time.Hour),
+			}
+			done := make(chan struct{})
+			go func() { session.runOutboundLoop("p1"); close(done) }()
+			cancel()
+			select {
+			case <-done:
+			case <-time.After(2 * time.Second):
+				t.Fatal("outbound loop did not exit after context cancel")
+			}
 
-	cancel()
-	select {
-	case <-done:
-	case <-time.After(2 * time.Second):
-		t.Fatal("outbound loop did not exit after context cancel")
-	}
-
-	if _, ok := quiz.GetGame(code); ok {
-		t.Fatal("expected game to be removed after last active player disconnected")
+			if _, ok := quiz.GetGame(code); ok == tc.goneImmediate {
+				t.Fatalf("game present right after disconnect = %v, want %v", ok, !tc.goneImmediate)
+			}
+			if tc.goneImmediate {
+				return
+			}
+			time.Sleep(400 * time.Millisecond)
+			if _, ok := quiz.GetGame(code); ok {
+				t.Fatal("the abandoned game should be removed once the grace period passes")
+			}
+		})
 	}
 }
 
