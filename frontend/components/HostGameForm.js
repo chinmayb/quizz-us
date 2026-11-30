@@ -12,12 +12,12 @@ const HostGameForm = {
         return {
             playerName: '',
             gameKindId: 'quiz',
-            // value is the question tag in quiz-data/
+            // value is the option id; tags are the question tags in quiz-data/
+            // it selects (an option can club several tags together)
             categoryOptions: [
-                { value: 'computers', label: 'Science: Computers' },
-                { value: 'history', label: 'History' },
-                { value: 'sports', label: 'Sports' },
-                { value: 'technology', label: 'Technology' }
+                { value: 'science-tech', label: 'Science & Technology', tags: ['computers', 'technology'] },
+                { value: 'history', label: 'History', tags: ['history'] },
+                { value: 'sports', label: 'Sports', tags: ['sports'] }
             ],
             selectedCategories: [],
             // 'text' = type the answer, 'choice' = pick from options
@@ -215,7 +215,11 @@ const HostGameForm = {
             this.$emit('start-host', {
                 playerName: this.playerName.trim(),
                 gameKindId: this.gameKindId,
-                categories: [...this.selectedCategories],
+                categories: [...new Set(
+                    this.categoryOptions
+                        .filter(o => this.selectedCategories.includes(o.value))
+                        .flatMap(o => o.tags)
+                )],
                 multipleChoice: this.answerMode === 'choice',
                 questionDurationSeconds: this.questionDurationSeconds,
                 targetScore: this.targetScore
